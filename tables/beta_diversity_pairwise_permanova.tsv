@@ -1,0 +1,13 @@
+Distance	Group1	Group2	F	R2	p_value	p_adj_BH
+Bray-Curtis	Kings Bay (Ny-Ålesund)	Gruvebadet Atmospheric Lab	2.99137739159939	0.332694009084106	0.0321	0.04815
+Bray-Curtis	Kings Bay (Ny-Ålesund)	Airport (Hamnerabben)	3.60076720652576	0.310390437323854	0.0058	0.0174
+Bray-Curtis	Kings Bay (Ny-Ålesund)	Coal Mining Area	1.9469665635879	0.217611919051045	0.0798	0.0798
+Bray-Curtis	Gruvebadet Atmospheric Lab	Airport (Hamnerabben)	1.63747680506382	0.169907211003967	0.0725	0.0798
+Bray-Curtis	Gruvebadet Atmospheric Lab	Coal Mining Area	2.75758203167052	0.282609156932542	0.0167	0.0334
+Bray-Curtis	Airport (Hamnerabben)	Coal Mining Area	3.16962414627029	0.260453741888299	0.0022	0.0132
+Jaccard	Kings Bay (Ny-Ålesund)	Gruvebadet Atmospheric Lab	1.86978399985997	0.237590256593223	0.0279	0.04185
+Jaccard	Kings Bay (Ny-Ålesund)	Airport (Hamnerabben)	2.02627310296445	0.202096340500175	0.0051	0.0153
+Jaccard	Kings Bay (Ny-Ålesund)	Coal Mining Area	1.59314137304289	0.185396853593106	0.0723	0.08676
+Jaccard	Gruvebadet Atmospheric Lab	Airport (Hamnerabben)	1.07956284861282	0.118900311238856	0.2743	0.2743
+Jaccard	Gruvebadet Atmospheric Lab	Coal Mining Area	2.051375627428	0.226636890553056	0.0177	0.0354
+Jaccard	Airport (Hamnerabben)	Coal Mining Area	2.13013574815013	0.191384525431702	0.005	0.0153

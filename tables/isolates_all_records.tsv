@@ -1,0 +1,1100 @@
+Serial_No	Sample_Number	Colony_ID	Margin	Colour	Elevation	Texture	Shape	Soluble_Pigment	Reverse_Soluble_Pigment	Group	Location	In_microbiome
+1	S1	S1-1	Curled	White	Crateriform	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+2	S1	S1-2	Entire	Brown	Raised	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+3	S1	S1-3	Curled	Red	Umbonate	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+4	S1	S1-4	Filamentous	Red	Flat	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+5	S1	S1-5	Curled	Brown	Flat	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+6	S1	S1-6	Undulate	Orange	Flat	Mucoid	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+7	S1	S1-7	Lobate	Orange	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+8	S1	S1-8	Filamentous	Red	Crateriform	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+9	S1	S1-9	Curled	White	Umbonate	Rough	Filamentous	No	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+10	S1	S1-10	Undulate	Yellow	Raised	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+11	S1	S1-11	Lobate	Cream	Crateriform	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+12	S1	S1-12	Undulate	White	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+13	S1	S1-13	Filamentous	Pink	Umbonate	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+14	S1	S1-14	Curled	Pink	Umbonate	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+15	S1	S1-15	Filamentous	White	Flat	Smooth	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+16	S1	S1-16	Lobate	Yellow	Crateriform	Rough	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+17	S1	S1-17	Undulate	White	Convex	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+18	S1	S1-18	Entire	Orange	Umbonate	Rough	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+19	S1	S1-19	Curled	White	Convex	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+20	S1	S1-20	Entire	Yellow	Flat	Rough	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+21	S1	S1-21	Undulate	Brown	Crateriform	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+22	S1	S1-22	Entire	Yellow	Flat	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+23	S1	S1-23	Entire	Brown	Raised	Smooth	Punctiform	No	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+24	S1	S1-24	Curled	White	Umbonate	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+25	S1	S1-25	Undulate	Red	Umbonate	Smooth	Irregular	No	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+26	S1	S1-26	Entire	Brown	Flat	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+27	S1	S1-27	Undulate	Brown	Raised	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+28	S4	S4-1	Curled	White	Convex	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+29	S4	S4-2	Lobate	Brown	Convex	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+30	S4	S4-3	Curled	Cream	Flat	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+31	S4	S4-4	Curled	Brown	Crateriform	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+32	S4	S4-5	Lobate	Orange	Flat	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+33	S4	S4-6	Lobate	Yellow	Umbonate	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+34	S4	S4-7	Filamentous	Brown	Raised	Wrinkled	Circular	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+35	S4	S4-8	Entire	Cream	Umbonate	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+36	S4	S4-9	Filamentous	Pink	Flat	Smooth	Circular	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+37	S4	S4-10	Lobate	Red	Convex	Rough	Punctiform	No	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+38	S4	S4-11	Entire	Orange	Crateriform	Wrinkled	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+39	S4	S4-12	Undulate	Yellow	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+40	S4	S4-13	Entire	White	Umbonate	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+41	S4	S4-14	Lobate	Cream	Convex	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+42	S4	S4-15	Lobate	Yellow	Convex	Mucoid	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+43	S4	S4-16	Filamentous	Brown	Convex	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+44	S4	S4-17	Curled	White	Umbonate	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+45	S4	S4-18	Filamentous	Red	Umbonate	Smooth	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+46	S4	S4-19	Filamentous	Brown	Flat	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+47	S4	S4-20	Entire	Orange	Convex	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+48	S4	S4-21	Curled	Red	Flat	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+49	S4	S4-22	Lobate	White	Raised	Mucoid	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+50	S4	S4-23	Filamentous	Brown	Convex	Rough	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+51	S4	S4-24	Lobate	Yellow	Convex	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+52	S4	S4-25	Lobate	Brown	Umbonate	Mucoid	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+53	S4	S4-26	Lobate	Brown	Convex	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+54	S4	S4-27	Filamentous	Yellow	Flat	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+55	S4	S4-28	Entire	Pink	Crateriform	Dry	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+56	S4	S4-29	Entire	Cream	Flat	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+57	S4	S4-30	Filamentous	Cream	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+58	S4	S4-31	Lobate	Orange	Crateriform	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+59	S5	S5-1	Undulate	Red	Crateriform	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+60	S5	S5-2	Entire	Red	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+61	S5	S5-3	Undulate	Yellow	Convex	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+62	S5	S5-4	Undulate	Cream	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+63	S5	S5-5	Entire	Cream	Flat	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+64	S5	S5-6	Entire	Orange	Raised	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+65	S5	S5-7	Lobate	Brown	Raised	Dry	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+66	S5	S5-8	Filamentous	Cream	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+67	S5	S5-9	Entire	Red	Convex	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+68	S5	S5-10	Curled	Yellow	Raised	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+69	S5	S5-11	Lobate	Red	Raised	Rough	Circular	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+70	S5	S5-12	Curled	Orange	Convex	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+71	S5	S5-13	Filamentous	Yellow	Flat	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+72	S5	S5-14	Entire	Yellow	Umbonate	Mucoid	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+73	S5	S5-15	Filamentous	Cream	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+74	S5	S5-16	Filamentous	Cream	Convex	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+75	S5	S5-17	Entire	Pink	Raised	Smooth	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+76	S5	S5-18	Undulate	Red	Convex	Mucoid	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+77	S5	S5-19	Curled	Pink	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+78	S5	S5-20	Curled	Pink	Convex	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+79	S5	S5-21	Curled	Yellow	Umbonate	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+80	S5	S5-22	Filamentous	Pink	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+81	S5	S5-23	Undulate	White	Umbonate	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+82	S5	S5-24	Entire	White	Convex	Rough	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+83	S5	S5-25	Lobate	Red	Crateriform	Wrinkled	Circular	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+84	S5	S5-26	Undulate	White	Umbonate	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+85	S5	S5-27	Filamentous	Red	Raised	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+86	S5	S5-28	Entire	Red	Umbonate	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+87	S5	S5-29	Entire	Yellow	Convex	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+88	S6	S6-1	Filamentous	Red	Convex	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+89	S6	S6-2	Entire	Cream	Crateriform	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+90	S6	S6-3	Filamentous	Red	Umbonate	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+91	S6	S6-4	Curled	Cream	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+92	S6	S6-5	Curled	Orange	Raised	Smooth	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+93	S6	S6-6	Curled	Orange	Crateriform	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+94	S6	S6-7	Undulate	Cream	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+95	S6	S6-8	Lobate	Cream	Convex	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+96	S6	S6-9	Undulate	Yellow	Flat	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+97	S6	S6-10	Lobate	Cream	Raised	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+98	S6	S6-11	Entire	Red	Crateriform	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+99	S6	S6-12	Curled	Orange	Crateriform	Rough	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+100	S6	S6-13	Filamentous	Pink	Flat	Wrinkled	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+101	S6	S6-14	Filamentous	Brown	Convex	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+102	S6	S6-15	Entire	Red	Umbonate	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+103	S6	S6-16	Entire	Brown	Crateriform	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+104	S6	S6-17	Lobate	Red	Convex	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+105	S6	S6-18	Filamentous	White	Crateriform	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+106	S6	S6-19	Entire	Pink	Flat	Smooth	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+107	S6	S6-20	Filamentous	Cream	Raised	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+108	S6	S6-21	Filamentous	Orange	Umbonate	Rough	Circular	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+109	S6	S6-22	Entire	Cream	Convex	Mucoid	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+110	S6	S6-23	Curled	White	Flat	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+111	S6	S6-24	Curled	Pink	Convex	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+112	S6	S6-25	Undulate	Orange	Flat	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+113	S6	S6-26	Undulate	Red	Convex	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+114	S6	S6-27	Lobate	Brown	Crateriform	Rough	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+115	S7	S7-1	Lobate	Yellow	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+116	S7	S7-2	Undulate	Orange	Flat	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+117	S7	S7-3	Curled	White	Convex	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+118	S7	S7-4	Entire	Yellow	Raised	Wrinkled	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+119	S7	S7-5	Lobate	Cream	Flat	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+120	S7	S7-6	Curled	Pink	Raised	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+121	S7	S7-7	Undulate	Pink	Crateriform	Wrinkled	Filamentous	No	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+122	S7	S7-8	Entire	Red	Convex	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+123	S7	S7-9	Curled	White	Umbonate	Wrinkled	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+124	S7	S7-10	Filamentous	Pink	Crateriform	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+125	S7	S7-11	Lobate	Pink	Umbonate	Wrinkled	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+126	S7	S7-12	Undulate	White	Flat	Dry	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+127	S7	S7-13	Undulate	Brown	Convex	Mucoid	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+128	S7	S7-14	Entire	Brown	Convex	Wrinkled	Irregular	No	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+129	S7	S7-15	Curled	Brown	Umbonate	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+130	S7	S7-16	Undulate	Cream	Convex	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+131	S7	S7-17	Entire	White	Umbonate	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+132	S7	S7-18	Undulate	Orange	Crateriform	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+133	S7	S7-19	Lobate	White	Umbonate	Wrinkled	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+134	S7	S7-20	Curled	Pink	Crateriform	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+135	S7	S7-21	Filamentous	Red	Convex	Wrinkled	Filamentous	No	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+136	S7	S7-22	Lobate	Red	Umbonate	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+137	S7	S7-23	Filamentous	Red	Convex	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+138	S7	S7-24	Entire	Yellow	Raised	Wrinkled	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+139	S7	S7-25	Filamentous	Yellow	Flat	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+140	S7	S7-26	Undulate	Red	Crateriform	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+141	S7	S7-27	Entire	Red	Crateriform	Smooth	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+142	S7	S7-28	Filamentous	Cream	Flat	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+143	S8	S8-1	Entire	Brown	Convex	Dry	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+144	S8	S8-2	Undulate	Orange	Convex	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+145	S8	S8-3	Entire	Pink	Umbonate	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+146	S8	S8-4	Entire	Brown	Flat	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+147	S8	S8-5	Lobate	White	Raised	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+148	S8	S8-6	Filamentous	Red	Raised	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+149	S8	S8-7	Curled	Red	Umbonate	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+150	S8	S8-8	Undulate	Yellow	Crateriform	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+151	S8	S8-9	Filamentous	Red	Raised	Dry	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+152	S8	S8-10	Lobate	Brown	Raised	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+153	S8	S8-11	Entire	White	Crateriform	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+154	S8	S8-12	Lobate	Cream	Flat	Smooth	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+155	S8	S8-13	Lobate	Orange	Crateriform	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+156	S8	S8-14	Curled	Red	Raised	Mucoid	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+157	S8	S8-15	Lobate	Pink	Convex	Rough	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+158	S8	S8-16	Entire	Pink	Crateriform	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+159	S8	S8-17	Entire	Red	Raised	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+160	S8	S8-18	Filamentous	White	Convex	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+161	S8	S8-19	Entire	Cream	Raised	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+162	S8	S8-20	Lobate	Brown	Crateriform	Wrinkled	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+163	S8	S8-21	Lobate	Cream	Raised	Smooth	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+164	S8	S8-22	Lobate	Red	Raised	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+165	S8	S8-23	Lobate	Yellow	Raised	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+166	S8	S8-24	Filamentous	Pink	Convex	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+167	S8	S8-25	Undulate	Yellow	Convex	Wrinkled	Filamentous	No	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+168	S8	S8-26	Lobate	Orange	Convex	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+169	S8	S8-27	Entire	Pink	Crateriform	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+170	S8	S8-28	Filamentous	Orange	Convex	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+201	S10	S10-1	Entire	Red	Raised	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+202	S10	S10-2	Lobate	White	Crateriform	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+203	S10	S10-3	Undulate	Yellow	Convex	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+204	S10	S10-4	Filamentous	White	Flat	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+205	S10	S10-5	Undulate	Red	Crateriform	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+206	S10	S10-6	Filamentous	Pink	Raised	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+207	S10	S10-7	Entire	Cream	Raised	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+208	S10	S10-8	Entire	White	Crateriform	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+209	S10	S10-9	Filamentous	Pink	Umbonate	Smooth	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+210	S10	S10-10	Lobate	Brown	Umbonate	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+211	S10	S10-11	Lobate	Pink	Convex	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+212	S10	S10-12	Lobate	Brown	Flat	Smooth	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+213	S10	S10-13	Undulate	Cream	Umbonate	Mucoid	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+214	S10	S10-14	Curled	Cream	Crateriform	Smooth	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+215	S10	S10-15	Lobate	Red	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+216	S10	S10-16	Lobate	Red	Umbonate	Dry	Filamentous	No	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+217	S10	S10-17	Undulate	Red	Crateriform	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+218	S10	S10-18	Curled	White	Convex	Mucoid	Circular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+219	S10	S10-19	Lobate	Orange	Umbonate	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+220	S10	S10-20	Lobate	Red	Raised	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+221	S10	S10-21	Lobate	Red	Umbonate	Dry	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+222	S10	S10-22	Entire	White	Convex	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+223	S10	S10-23	Lobate	Pink	Convex	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+224	S10	S10-24	Lobate	Orange	Crateriform	Mucoid	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+225	S10	S10-25	Lobate	Pink	Flat	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+226	S10	S10-26	Entire	Cream	Flat	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+227	S10	S10-27	Curled	White	Umbonate	Wrinkled	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+228	S10	S10-28	Entire	Orange	Umbonate	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+229	S10	S10-29	Entire	Orange	Convex	Rough	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+230	S10	S10-30	Curled	Orange	Crateriform	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+231	S10	S10-31	Filamentous	Pink	Convex	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+232	S10	S10-32	Filamentous	Brown	Raised	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+233	S10	S10-33	Undulate	Cream	Crateriform	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+234	S10	S10-34	Filamentous	White	Raised	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+235	S10	S10-35	Filamentous	Cream	Raised	Wrinkled	Circular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+236	S10	S10-36	Lobate	Orange	Flat	Smooth	Circular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+237	S10	S10-37	Curled	Yellow	Raised	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+238	S10	S10-38	Filamentous	Yellow	Raised	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+239	S10	S10-39	Undulate	Orange	Flat	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+240	S10	S10-40	Undulate	Brown	Convex	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+241	S10	S10-41	Lobate	Yellow	Flat	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+242	S10	S10-42	Entire	Brown	Umbonate	Rough	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+243	S12	S12-1	Entire	Red	Crateriform	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+244	S12	S12-2	Curled	Orange	Crateriform	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+245	S12	S12-3	Entire	Pink	Convex	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+246	S12	S12-4	Lobate	White	Convex	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+247	S12	S12-5	Lobate	Pink	Raised	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+248	S12	S12-6	Filamentous	Brown	Crateriform	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+249	S12	S12-7	Filamentous	Yellow	Raised	Rough	Circular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+250	S12	S12-8	Lobate	Yellow	Umbonate	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+251	S12	S12-9	Lobate	Cream	Flat	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+252	S12	S12-10	Undulate	White	Raised	Mucoid	Circular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+253	S12	S12-11	Entire	Pink	Raised	Mucoid	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+254	S12	S12-12	Undulate	Yellow	Flat	Dry	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+255	S12	S12-13	Undulate	Red	Crateriform	Rough	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+256	S12	S12-14	Entire	Cream	Raised	Rough	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+257	S12	S12-15	Undulate	Cream	Crateriform	Wrinkled	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+258	S12	S12-16	Filamentous	Red	Umbonate	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+259	S12	S12-17	Undulate	Red	Umbonate	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+260	S12	S12-18	Filamentous	Pink	Crateriform	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+261	S12	S12-19	Undulate	Yellow	Raised	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+262	S12	S12-20	Filamentous	Orange	Raised	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+263	S12	S12-21	Entire	Orange	Crateriform	Smooth	Filamentous	No	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+264	S12	S12-22	Lobate	Red	Convex	Smooth	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+265	S12	S12-23	Curled	White	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+266	S12	S12-24	Curled	Red	Umbonate	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+267	S12	S12-25	Undulate	Yellow	Convex	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+268	S12	S12-26	Entire	Brown	Flat	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+269	S12	S12-27	Entire	Cream	Flat	Mucoid	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+270	S12	S12-28	Curled	Brown	Convex	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+271	S12	S12-29	Entire	Brown	Convex	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+272	S12	S12-30	Curled	Orange	Convex	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+273	S12	S12-31	Lobate	Brown	Flat	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+274	S12	S12-32	Curled	Orange	Flat	Dry	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+275	S12	S12-33	Entire	Red	Umbonate	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+276	S12	S12-34	Curled	Brown	Umbonate	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+277	S12	S12-35	Filamentous	Orange	Crateriform	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+278	S12	S12-36	Undulate	Red	Flat	Smooth	Circular	No	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+279	S12	S12-37	Filamentous	White	Flat	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+280	S12	S12-38	Entire	Red	Convex	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+281	S12	S12-39	Lobate	Orange	Convex	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+282	S12	S12-40	Undulate	Yellow	Umbonate	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+283	S12	S12-41	Lobate	Brown	Convex	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Gruvebadet Atmospheric Lab	TRUE
+284	S13	S13-1	Filamentous	Brown	Crateriform	Rough	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+285	S13	S13-2	Entire	Orange	Crateriform	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+286	S13	S13-3	Entire	Brown	Umbonate	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+287	S13	S13-4	Lobate	Brown	Crateriform	Wrinkled	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+288	S13	S13-5	Curled	Cream	Flat	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+289	S13	S13-6	Undulate	Red	Crateriform	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+290	S13	S13-7	Undulate	Yellow	Convex	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+291	S13	S13-8	Undulate	Cream	Raised	Rough	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+292	S13	S13-9	Filamentous	Brown	Flat	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+293	S13	S13-10	Undulate	Orange	Umbonate	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+294	S13	S13-11	Filamentous	Cream	Raised	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+295	S13	S13-12	Curled	Yellow	Convex	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+296	S13	S13-13	Undulate	Red	Umbonate	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+297	S13	S13-14	Curled	Red	Crateriform	Smooth	Circular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+298	S13	S13-15	Undulate	Cream	Umbonate	Dry	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+299	S13	S13-16	Lobate	Pink	Crateriform	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+300	S13	S13-17	Entire	Brown	Umbonate	Smooth	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+301	S13	S13-18	Curled	Cream	Raised	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+302	S13	S13-19	Entire	White	Flat	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+303	S13	S13-20	Lobate	Cream	Raised	Mucoid	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+304	S13	S13-21	Filamentous	Red	Raised	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+305	S13	S13-22	Undulate	Orange	Raised	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+306	S13	S13-23	Entire	Pink	Umbonate	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+307	S13	S13-24	Lobate	Yellow	Flat	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+308	S13	S13-25	Undulate	Cream	Raised	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+309	S13	S13-26	Filamentous	White	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+310	S13	S13-27	Curled	Brown	Flat	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+311	S13	S13-28	Undulate	Brown	Umbonate	Smooth	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+312	S13	S13-29	Curled	Pink	Convex	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+313	S13	S13-30	Entire	White	Umbonate	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+314	S13	S13-31	Undulate	Brown	Convex	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+315	S13	S13-32	Entire	Yellow	Crateriform	Rough	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+316	S14	S14-1	Entire	Orange	Convex	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+317	S14	S14-2	Lobate	Yellow	Flat	Rough	Irregular	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+318	S14	S14-3	Lobate	Cream	Convex	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+319	S14	S14-4	Entire	Pink	Flat	Dry	Irregular	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+320	S14	S14-5	Filamentous	White	Raised	Mucoid	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+321	S14	S14-6	Entire	White	Convex	Smooth	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+322	S14	S14-7	Curled	Yellow	Crateriform	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+323	S14	S14-8	Filamentous	Red	Flat	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+324	S14	S14-9	Undulate	Pink	Crateriform	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+325	S14	S14-10	Filamentous	White	Crateriform	Rough	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+326	S14	S14-11	Curled	Brown	Raised	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+327	S14	S14-12	Lobate	Cream	Flat	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+328	S14	S14-13	Undulate	Yellow	Crateriform	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+329	S14	S14-14	Filamentous	Pink	Crateriform	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+330	S14	S14-15	Filamentous	Cream	Convex	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+331	S14	S14-16	Lobate	Red	Flat	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+332	S14	S14-17	Curled	Orange	Convex	Rough	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+333	S14	S14-18	Undulate	Orange	Umbonate	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+334	S14	S14-19	Undulate	Red	Crateriform	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+335	S14	S14-20	Undulate	Orange	Flat	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+336	S14	S14-21	Curled	Brown	Convex	Dry	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+337	S14	S14-22	Filamentous	Red	Crateriform	Dry	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+338	S14	S14-23	Lobate	Yellow	Umbonate	Dry	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+339	S14	S14-24	Filamentous	Cream	Raised	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+340	S14	S14-25	Filamentous	Pink	Raised	Dry	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+341	S14	S14-26	Curled	Pink	Flat	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+342	S14	S14-27	Entire	Yellow	Crateriform	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+343	S14	S14-28	Undulate	White	Crateriform	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+344	S14	S14-29	Curled	Yellow	Convex	Rough	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+345	S14	S14-30	Lobate	Yellow	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+346	S14	S14-31	Entire	Cream	Flat	Smooth	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+347	S14	S14-32	Filamentous	Yellow	Umbonate	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+348	S14	S14-33	Entire	Cream	Crateriform	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+349	S14	S14-34	Curled	Orange	Crateriform	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+350	S14	S14-35	Curled	Yellow	Umbonate	Wrinkled	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+351	S14	S14-36	Filamentous	Orange	Umbonate	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+352	S14	S14-37	Curled	Pink	Convex	Smooth	Circular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+353	S14	S14-38	Filamentous	Cream	Convex	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+354	S14	S14-39	Curled	Brown	Umbonate	Smooth	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+355	S14	S14-40	Filamentous	White	Flat	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+356	S14	S14-41	Lobate	Orange	Raised	Mucoid	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+357	S15	S15-1	Curled	White	Convex	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+358	S15	S15-2	Entire	White	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+359	S15	S15-3	Undulate	Orange	Umbonate	Smooth	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+360	S15	S15-4	Curled	Orange	Flat	Mucoid	Circular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+361	S15	S15-5	Filamentous	Cream	Flat	Smooth	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+362	S15	S15-6	Curled	Red	Umbonate	Smooth	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+363	S15	S15-7	Undulate	Cream	Umbonate	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+364	S15	S15-8	Curled	Yellow	Crateriform	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+365	S15	S15-9	Entire	White	Convex	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+366	S15	S15-10	Curled	Orange	Crateriform	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+367	S15	S15-11	Entire	Red	Umbonate	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+368	S15	S15-12	Lobate	Pink	Crateriform	Wrinkled	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+369	S15	S15-13	Filamentous	Orange	Convex	Rough	Circular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+370	S15	S15-14	Undulate	Yellow	Crateriform	Wrinkled	Irregular	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+371	S15	S15-15	Undulate	Red	Flat	Mucoid	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+372	S15	S15-16	Filamentous	Red	Flat	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+373	S15	S15-17	Lobate	Cream	Convex	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+374	S15	S15-18	Undulate	Pink	Convex	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+375	S15	S15-19	Curled	Yellow	Raised	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+376	S15	S15-20	Entire	Pink	Flat	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+377	S15	S15-21	Entire	Red	Raised	Wrinkled	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+378	S15	S15-22	Entire	Pink	Flat	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+379	S15	S15-23	Filamentous	Pink	Umbonate	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+380	S15	S15-24	Filamentous	Red	Convex	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+381	S15	S15-25	Undulate	Orange	Convex	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+382	S15	S15-26	Filamentous	Red	Convex	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+383	S15	S15-27	Lobate	Brown	Convex	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+384	S15	S15-28	Undulate	Orange	Flat	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+385	S15	S15-29	Undulate	Pink	Crateriform	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+386	S15	S15-30	Lobate	Orange	Convex	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+387	S15	S15-31	Curled	Brown	Umbonate	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+388	S15	S15-32	Filamentous	White	Raised	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+389	S15	S15-33	Undulate	Cream	Raised	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+390	S15	S15-34	Filamentous	Cream	Raised	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+391	S15	S15-35	Filamentous	Yellow	Crateriform	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+392	S15	S15-36	Curled	Red	Umbonate	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+393	S15	S15-37	Undulate	Brown	Umbonate	Dry	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+394	S15	S15-38	Undulate	White	Flat	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+395	S15	S15-39	Undulate	Red	Umbonate	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+396	S15	S15-40	Lobate	Orange	Crateriform	Wrinkled	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+397	S15	S15-41	Lobate	White	Umbonate	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+398	S15	S15-42	Filamentous	Red	Convex	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+399	S16	S16-1	Undulate	Yellow	Umbonate	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+400	S16	S16-2	Lobate	Orange	Convex	Wrinkled	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+401	S16	S16-3	Lobate	Yellow	Flat	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+402	S16	S16-4	Lobate	Orange	Raised	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+403	S16	S16-5	Entire	Red	Raised	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+404	S16	S16-6	Filamentous	White	Convex	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+405	S16	S16-7	Lobate	White	Flat	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+406	S16	S16-8	Undulate	Red	Convex	Smooth	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+407	S16	S16-9	Curled	Brown	Raised	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+408	S16	S16-10	Filamentous	Red	Convex	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+409	S16	S16-11	Entire	White	Convex	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+410	S16	S16-12	Curled	Cream	Flat	Dry	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+411	S16	S16-13	Entire	Orange	Crateriform	Wrinkled	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+412	S16	S16-14	Undulate	Pink	Raised	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+413	S16	S16-15	Entire	Yellow	Flat	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+414	S16	S16-16	Filamentous	Orange	Convex	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+415	S16	S16-17	Curled	Cream	Umbonate	Rough	Circular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+416	S16	S16-18	Undulate	Red	Convex	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+417	S16	S16-19	Curled	Brown	Raised	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+418	S16	S16-20	Lobate	Pink	Convex	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+419	S16	S16-21	Undulate	Yellow	Convex	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+420	S16	S16-22	Filamentous	Brown	Convex	Rough	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+421	S16	S16-23	Lobate	Red	Flat	Smooth	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+422	S16	S16-24	Filamentous	Orange	Umbonate	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+423	S16	S16-25	Entire	Red	Raised	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+424	S16	S16-26	Curled	Yellow	Umbonate	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+425	S16	S16-27	Curled	White	Flat	Wrinkled	Rhizoid	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+426	S16	S16-28	Filamentous	White	Flat	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+427	S16	S16-29	Undulate	Pink	Raised	Wrinkled	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+428	S16	S16-30	Undulate	Yellow	Umbonate	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+429	S16	S16-31	Lobate	Red	Raised	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+430	S16	S16-32	Undulate	Orange	Convex	Mucoid	Irregular	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+431	S17	S17-1	Curled	Pink	Raised	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+432	S17	S17-2	Undulate	White	Convex	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+433	S17	S17-3	Entire	Cream	Flat	Rough	Punctiform	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+434	S17	S17-4	Lobate	Brown	Flat	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+435	S17	S17-5	Undulate	Yellow	Convex	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+436	S17	S17-6	Lobate	Yellow	Flat	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+437	S17	S17-7	Entire	Yellow	Raised	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+438	S17	S17-8	Filamentous	Orange	Umbonate	Smooth	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+439	S17	S17-9	Entire	White	Crateriform	Mucoid	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+440	S17	S17-10	Filamentous	Orange	Flat	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+441	S17	S17-11	Lobate	Brown	Umbonate	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+442	S17	S17-12	Filamentous	Pink	Crateriform	Wrinkled	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+443	S17	S17-13	Entire	Cream	Umbonate	Dry	Circular	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+444	S17	S17-14	Entire	Yellow	Crateriform	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+445	S17	S17-15	Curled	Cream	Flat	Smooth	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+446	S17	S17-16	Undulate	White	Flat	Rough	Irregular	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+447	S17	S17-17	Curled	White	Flat	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+448	S17	S17-18	Entire	Yellow	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+449	S17	S17-19	Curled	Yellow	Umbonate	Wrinkled	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+450	S17	S17-20	Filamentous	Orange	Umbonate	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+451	S17	S17-21	Lobate	Yellow	Umbonate	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+452	S17	S17-22	Undulate	Pink	Umbonate	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+453	S17	S17-23	Filamentous	Cream	Raised	Rough	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+454	S17	S17-24	Entire	Cream	Crateriform	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+455	S17	S17-25	Undulate	Brown	Raised	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+456	S17	S17-26	Lobate	Pink	Flat	Dry	Filamentous	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+457	S17	S17-27	Curled	Cream	Convex	Wrinkled	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+458	S17	S17-28	Entire	Cream	Crateriform	Wrinkled	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+459	S17	S17-29	Lobate	Yellow	Flat	Mucoid	Rhizoid	No	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+460	S17	S17-30	Lobate	Pink	Raised	Smooth	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+461	S17	S17-31	Undulate	Yellow	Raised	Dry	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+462	S18	S18-1	Curled	Orange	Flat	Mucoid	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+463	S18	S18-2	Curled	Cream	Umbonate	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+464	S18	S18-3	Entire	Cream	Umbonate	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+465	S18	S18-4	Lobate	Cream	Crateriform	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+466	S18	S18-5	Lobate	Yellow	Flat	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+467	S18	S18-6	Undulate	Pink	Convex	Wrinkled	Filamentous	Yes	No	Psychrotolerant (cold-incubated)	Airport (Hamnerabben)	TRUE
+468	S20	S20-1	Curled	Brown	Flat	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+469	S20	S20-2	Filamentous	Brown	Crateriform	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+470	S20	S20-3	Undulate	Red	Raised	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+471	S20	S20-4	Filamentous	Yellow	Flat	Dry	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+472	S20	S20-5	Undulate	Brown	Crateriform	Smooth	Circular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+473	S20	S20-6	Undulate	Red	Raised	Smooth	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+474	S20	S20-7	Filamentous	Orange	Crateriform	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+475	S21	S21-1	Filamentous	Red	Crateriform	Mucoid	Filamentous	No	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+476	S21	S21-2	Lobate	Cream	Convex	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+477	S21	S21-3	Entire	Cream	Convex	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+478	S21	S21-4	Lobate	Yellow	Raised	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+479	S21	S21-5	Curled	Pink	Convex	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+480	S21	S21-6	Entire	White	Flat	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+481	S21	S21-7	Filamentous	Red	Crateriform	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+482	S22	S22-1	Curled	Orange	Flat	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+483	S22	S22-2	Entire	Yellow	Umbonate	Smooth	Rhizoid	No	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+484	S22	S22-3	Entire	Orange	Flat	Wrinkled	Circular	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+485	S22	S22-4	Entire	White	Umbonate	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+486	S22	S22-5	Entire	Brown	Raised	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+487	S22	S22-6	Entire	Pink	Convex	Smooth	Circular	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+488	S22	S22-7	Lobate	Brown	Raised	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+489	S22	S22-8	Filamentous	Cream	Flat	Mucoid	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+490	S23	S23-1	Filamentous	Orange	Umbonate	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+491	S23	S23-2	Lobate	White	Umbonate	Dry	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+492	S23	S23-3	Lobate	Cream	Raised	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+493	S23	S23-4	Lobate	Cream	Flat	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+494	S23	S23-5	Lobate	White	Raised	Mucoid	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+495	S23	S23-6	Lobate	White	Flat	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+496	S23	S23-7	Curled	Red	Raised	Dry	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+497	S23	S23-8	Entire	White	Flat	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+498	S25	S25-1	Lobate	White	Raised	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+499	S25	S25-2	Entire	Cream	Flat	Wrinkled	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+500	S25	S25-3	Curled	White	Convex	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+501	S25	S25-4	Lobate	White	Raised	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+502	S25	S25-5	Curled	Orange	Flat	Dry	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+503	S25	S25-6	Lobate	Brown	Flat	Rough	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+504	S25	S25-7	Lobate	Yellow	Flat	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+505	S25	S25-8	Undulate	White	Umbonate	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+506	S25	S25-9	Undulate	Cream	Flat	Smooth	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+507	S25	S25-10	Entire	Brown	Raised	Wrinkled	Irregular	No	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+508	S25	S25-11	Filamentous	White	Umbonate	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+509	S25	S25-12	Undulate	Orange	Umbonate	Dry	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+510	S25	S25-13	Filamentous	Red	Convex	Mucoid	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+511	S25	S25-14	Filamentous	Brown	Convex	Smooth	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+512	S25	S25-15	Undulate	Pink	Raised	Rough	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+513	S25	S25-16	Curled	Cream	Flat	Smooth	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+514	S25	S25-17	Filamentous	Cream	Crateriform	Mucoid	Irregular	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+515	S25	S25-18	Curled	Red	Convex	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+516	S25	S25-19	Filamentous	Yellow	Raised	Dry	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+517	S25	S25-20	Entire	White	Umbonate	Mucoid	Irregular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+518	S25	S25-21	Undulate	Red	Flat	Mucoid	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+519	S25	S25-22	Undulate	White	Flat	Rough	Circular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+520	S25	S25-23	Filamentous	Red	Convex	Smooth	Circular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+521	S25	S25-24	Undulate	Yellow	Flat	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+522	S25	S25-25	Lobate	Pink	Crateriform	Wrinkled	Circular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+523	S25	S25-26	Entire	Pink	Crateriform	Rough	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+524	S25	S25-27	Undulate	Brown	Umbonate	Mucoid	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+525	S25	S25-28	Filamentous	Yellow	Convex	Wrinkled	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+526	S25	S25-29	Filamentous	Red	Crateriform	Mucoid	Irregular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+527	S25	S25-30	Filamentous	White	Flat	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+528	S25	S25-31	Lobate	White	Umbonate	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+529	S25	S25-32	Undulate	Yellow	Raised	Rough	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+530	S25	S25-33	Entire	White	Flat	Wrinkled	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+531	S25	S25-34	Filamentous	Red	Raised	Wrinkled	Circular	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+532	S25	S25-35	Undulate	Pink	Umbonate	Wrinkled	Rhizoid	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+533	S25	S25-36	Undulate	Red	Flat	Mucoid	Rhizoid	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+534	S25	S25-37	Curled	Brown	Crateriform	Wrinkled	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+535	S25	S25-38	Entire	Brown	Crateriform	Wrinkled	Circular	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+536	S25	S25-39	Entire	Pink	Flat	Rough	Punctiform	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+537	S25	S25-40	Filamentous	Orange	Crateriform	Smooth	Filamentous	Yes	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+538	S25	S25-41	Lobate	Pink	Convex	Rough	Punctiform	No	Yes	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+539	S25	S25-42	Lobate	Cream	Flat	Mucoid	Punctiform	Yes	No	Psychrotolerant (cold-incubated)	Coal Mining Area	TRUE
+1	S1	S1-1	Filamentous	Red	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+2	S1	S1-2	Entire	Orange	Raised	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+3	S1	S1-3	Lobate	Red	Umbonate	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+4	S1	S1-4	Entire	Red	Convex	Mucoid	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+5	S1	S1-5	Filamentous	White	Flat	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+6	S1	S1-6	Lobate	Brown	Flat	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+7	S1	S1-7	Filamentous	Red	Convex	Wrinkled	Irregular	No	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+8	S1	S1-8	Filamentous	Orange	Crateriform	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+9	S1	S1-9	Undulate	Brown	Flat	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+10	S1	S1-10	Curled	Red	Convex	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+11	S1	S1-11	Entire	Brown	Convex	Rough	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+12	S1	S1-12	Undulate	White	Raised	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+13	S1	S1-13	Undulate	Cream	Raised	Smooth	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+14	S1	S1-14	Lobate	Red	Crateriform	Smooth	Irregular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+15	S1	S1-15	Undulate	Brown	Umbonate	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+16	S1	S1-16	Undulate	Red	Convex	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+17	S1	S1-17	Curled	Yellow	Umbonate	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+18	S1	S1-18	Lobate	Red	Convex	Smooth	Irregular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+19	S1	S1-19	Filamentous	White	Umbonate	Dry	Filamentous	No	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+20	S1	S1-20	Lobate	Orange	Umbonate	Wrinkled	Filamentous	No	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+21	S1	S1-21	Undulate	White	Umbonate	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+22	S1	S1-22	Lobate	White	Flat	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+23	S1	S1-23	Undulate	Red	Flat	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+24	S1	S1-24	Entire	Pink	Umbonate	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+25	S1	S1-25	Lobate	Cream	Umbonate	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+26	S1	S1-26	Filamentous	Pink	Umbonate	Wrinkled	Punctiform	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+27	S1	S1-27	Lobate	Yellow	Raised	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+28	S1	S1-28	Lobate	Cream	Crateriform	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+29	S1	S1-29	Filamentous	Brown	Crateriform	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+30	S1	S1-30	Entire	Red	Crateriform	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+31	S1	S1-31	Filamentous	Yellow	Umbonate	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+32	S1	S1-32	Entire	Pink	Flat	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+33	S1	S1-33	Curled	Yellow	Flat	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+34	S1	S1-34	Curled	Pink	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+35	S1	S1-35	Curled	Yellow	Crateriform	Dry	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+36	S1	S1-36	Lobate	Orange	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+37	S1	S1-37	Entire	Pink	Crateriform	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+38	S1	S1-38	Entire	Orange	Umbonate	Rough	Irregular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+39	S1	S1-39	Filamentous	Red	Crateriform	Rough	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+40	S1	S1-40	Lobate	Red	Convex	Wrinkled	Irregular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+41	S1	S1-41	Entire	Orange	Crateriform	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+42	S1	S1-42	Undulate	Yellow	Convex	Dry	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+43	S1	S1-43	Undulate	Cream	Crateriform	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+44	S1	S1-44	Undulate	Pink	Raised	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+45	S1	S1-45	Lobate	Yellow	Crateriform	Mucoid	Filamentous	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+46	S1	S1-46	Lobate	Pink	Flat	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+47	S1	S1-47	Lobate	Cream	Convex	Wrinkled	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+48	S1	S1-48	Filamentous	Red	Raised	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+49	S1	S1-49	Curled	Yellow	Flat	Dry	Punctiform	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+50	S1	S1-50	Curled	Yellow	Flat	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+51	S1	S1-51	Lobate	Cream	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+52	S1	S1-52	Entire	Cream	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+53	S1	S1-53	Entire	White	Umbonate	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+54	S1	S1-54	Curled	Orange	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+55	S1	S1-55	Lobate	Yellow	Raised	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+56	S1	S1-56	Entire	Pink	Umbonate	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+57	S1	S1-57	Entire	Cream	Umbonate	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+58	S1	S1-58	Undulate	Red	Convex	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+59	S1	S1-59	Filamentous	Brown	Convex	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+60	S1	S1-60	Undulate	Red	Crateriform	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+61	S1	S1-61	Filamentous	White	Crateriform	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+62	S1	S1-62	Entire	Orange	Umbonate	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+63	S1	S1-63	Curled	Pink	Flat	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+64	S1	S1-64	Undulate	White	Crateriform	Mucoid	Filamentous	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+65	S1	S1-65	Entire	Orange	Flat	Dry	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+66	S1	S1-66	Entire	Red	Flat	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+67	S1	S1-67	Curled	Cream	Umbonate	Smooth	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+68	S1	S1-68	Undulate	Orange	Raised	Smooth	Filamentous	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+69	S1	S1-69	Curled	White	Convex	Rough	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+70	S1	S1-70	Filamentous	White	Umbonate	Smooth	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+71	S1	S1-71	Undulate	Orange	Umbonate	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+72	S1	S1-72	Undulate	Red	Umbonate	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+73	S4	S4-1	Undulate	White	Crateriform	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+74	S4	S4-2	Filamentous	Orange	Umbonate	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+75	S4	S4-3	Entire	Pink	Flat	Mucoid	Filamentous	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+76	S4	S4-4	Entire	White	Crateriform	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+77	S4	S4-5	Entire	Red	Umbonate	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+78	S4	S4-6	Curled	Brown	Umbonate	Mucoid	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+79	S4	S4-7	Curled	Red	Convex	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+80	S4	S4-8	Entire	Orange	Flat	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+81	S4	S4-9	Filamentous	White	Flat	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+82	S4	S4-10	Filamentous	Brown	Convex	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+83	S4	S4-11	Undulate	Yellow	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+84	S4	S4-12	Lobate	Pink	Umbonate	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+85	S4	S4-13	Lobate	Pink	Convex	Mucoid	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+86	S4	S4-14	Undulate	Brown	Crateriform	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+87	S4	S4-15	Entire	Brown	Crateriform	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+88	S4	S4-16	Filamentous	Pink	Umbonate	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+89	S4	S4-17	Filamentous	Red	Umbonate	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+90	S4	S4-18	Entire	Cream	Crateriform	Wrinkled	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+91	S4	S4-19	Lobate	Cream	Flat	Rough	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+92	S4	S4-20	Filamentous	Yellow	Raised	Mucoid	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+93	S4	S4-21	Lobate	Pink	Umbonate	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+94	S5	S5-1	Undulate	Cream	Crateriform	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+95	S5	S5-2	Lobate	Brown	Convex	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+96	S5	S5-3	Curled	White	Convex	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+97	S5	S5-4	Lobate	Brown	Crateriform	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+98	S5	S5-5	Entire	Orange	Umbonate	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+99	S5	S5-6	Curled	Brown	Umbonate	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+100	S5	S5-7	Curled	Brown	Umbonate	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+101	S5	S5-8	Undulate	White	Convex	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+102	S5	S5-9	Undulate	Pink	Crateriform	Dry	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+103	S5	S5-10	Undulate	Pink	Crateriform	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+104	S5	S5-11	Entire	Brown	Umbonate	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+105	S5	S5-12	Lobate	Cream	Flat	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+106	S5	S5-13	Filamentous	Pink	Raised	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+107	S5	S5-14	Curled	Red	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+108	S5	S5-15	Lobate	Red	Flat	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+109	S5	S5-16	Filamentous	Pink	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+110	S5	S5-17	Entire	White	Umbonate	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+111	S5	S5-18	Lobate	Pink	Crateriform	Rough	Irregular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+112	S5	S5-19	Curled	Brown	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+113	S5	S5-20	Curled	White	Flat	Wrinkled	Punctiform	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+114	S5	S5-21	Undulate	Red	Raised	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+115	S5	S5-22	Curled	Pink	Flat	Smooth	Filamentous	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+116	S5	S5-23	Curled	Cream	Flat	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+117	S5	S5-24	Curled	Brown	Umbonate	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+118	S5	S5-25	Curled	Pink	Crateriform	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+119	S5	S5-26	Lobate	Cream	Crateriform	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+120	S5	S5-27	Undulate	Brown	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+121	S5	S5-28	Curled	Pink	Crateriform	Smooth	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+122	S5	S5-29	Entire	Red	Flat	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+123	S5	S5-30	Undulate	Pink	Umbonate	Smooth	Circular	No	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+124	S5	S5-31	Lobate	White	Umbonate	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+125	S5	S5-32	Lobate	Yellow	Convex	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+126	S5	S5-33	Entire	White	Flat	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+127	S5	S5-34	Curled	Red	Crateriform	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+128	S5	S5-35	Filamentous	Orange	Raised	Smooth	Filamentous	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+129	S5	S5-36	Filamentous	Red	Flat	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+130	S5	S5-37	Undulate	Orange	Umbonate	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+131	S6	S6-1	Lobate	Yellow	Raised	Mucoid	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+132	S6	S6-2	Lobate	Brown	Flat	Smooth	Circular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+133	S6	S6-3	Entire	Pink	Umbonate	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+134	S6	S6-4	Undulate	Yellow	Flat	Smooth	Irregular	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+135	S6	S6-5	Filamentous	Yellow	Flat	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+136	S6	S6-6	Curled	Brown	Flat	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+137	S6	S6-7	Entire	Red	Umbonate	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+138	S6	S6-8	Lobate	White	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+139	S6	S6-9	Entire	Pink	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+140	S6	S6-10	Undulate	White	Flat	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+141	S6	S6-11	Entire	Cream	Crateriform	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+142	S6	S6-12	Curled	Cream	Raised	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+143	S6	S6-13	Undulate	Yellow	Convex	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+144	S6	S6-14	Curled	Orange	Convex	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+145	S6	S6-15	Undulate	Brown	Umbonate	Dry	Circular	No	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+146	S6	S6-16	Entire	Pink	Umbonate	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+147	S6	S6-17	Undulate	Pink	Crateriform	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+148	S6	S6-18	Undulate	Yellow	Convex	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+149	S6	S6-19	Lobate	Red	Raised	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Kings Bay (Ny-Ålesund)	TRUE
+150	S7	S7-1	Curled	White	Convex	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+151	S7	S7-2	Undulate	White	Umbonate	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+152	S7	S7-3	Entire	Brown	Convex	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+153	S7	S7-4	Undulate	Red	Raised	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+154	S7	S7-5	Lobate	White	Raised	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+155	S7	S7-6	Entire	Yellow	Flat	Dry	Rhizoid	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+156	S7	S7-7	Undulate	Cream	Raised	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+157	S7	S7-8	Filamentous	Yellow	Raised	Mucoid	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+158	S7	S7-9	Curled	Brown	Flat	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+159	S7	S7-10	Entire	Red	Umbonate	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+160	S7	S7-11	Filamentous	Orange	Raised	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+161	S7	S7-12	Entire	Cream	Umbonate	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+162	S7	S7-13	Entire	Pink	Umbonate	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+163	S7	S7-14	Undulate	Brown	Convex	Wrinkled	Irregular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+164	S7	S7-15	Curled	Red	Raised	Mucoid	Circular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+165	S7	S7-16	Filamentous	Cream	Umbonate	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+166	S7	S7-17	Filamentous	White	Flat	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+167	S7	S7-18	Lobate	Cream	Convex	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+168	S7	S7-19	Lobate	Orange	Crateriform	Smooth	Punctiform	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+169	S7	S7-20	Entire	Pink	Crateriform	Smooth	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+170	S7	S7-21	Undulate	Yellow	Umbonate	Dry	Irregular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+171	S7	S7-22	Curled	Cream	Raised	Smooth	Filamentous	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+172	S7	S7-23	Lobate	Orange	Convex	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+173	S7	S7-24	Curled	Brown	Convex	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+174	S7	S7-25	Curled	Red	Flat	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+175	S7	S7-26	Lobate	Red	Flat	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+176	S7	S7-27	Entire	Orange	Flat	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+177	S7	S7-28	Undulate	Orange	Umbonate	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+178	S7	S7-29	Entire	Yellow	Convex	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+179	S7	S7-30	Entire	White	Crateriform	Dry	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+180	S7	S7-31	Curled	Red	Flat	Dry	Punctiform	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+181	S7	S7-32	Entire	Orange	Raised	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+182	S7	S7-33	Undulate	Cream	Convex	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+183	S7	S7-34	Filamentous	Pink	Convex	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+184	S7	S7-35	Undulate	Yellow	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+185	S7	S7-36	Filamentous	Brown	Flat	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+186	S7	S7-37	Entire	Orange	Convex	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+187	S7	S7-38	Entire	Orange	Crateriform	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+188	S7	S7-39	Entire	Orange	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+189	S7	S7-40	Filamentous	Brown	Raised	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+190	S7	S7-41	Entire	Yellow	Flat	Dry	Rhizoid	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+191	S7	S7-42	Filamentous	Cream	Umbonate	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+192	S8	S8-1	Entire	Cream	Raised	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+193	S8	S8-2	Filamentous	Yellow	Flat	Rough	Punctiform	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+194	S8	S8-3	Entire	Brown	Convex	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+195	S8	S8-4	Undulate	Red	Raised	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+196	S8	S8-5	Filamentous	Pink	Raised	Rough	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+197	S8	S8-6	Lobate	Pink	Raised	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+198	S8	S8-7	Entire	Orange	Flat	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+199	S8	S8-8	Lobate	Orange	Crateriform	Wrinkled	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+200	S8	S8-9	Filamentous	Red	Flat	Wrinkled	Filamentous	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+201	S8	S8-10	Undulate	Red	Raised	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+202	S8	S8-11	Filamentous	Orange	Umbonate	Dry	Irregular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+203	S8	S8-12	Filamentous	Brown	Crateriform	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+204	S8	S8-13	Entire	Cream	Crateriform	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+205	S8	S8-14	Undulate	Cream	Flat	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+206	S8	S8-15	Undulate	Brown	Raised	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+207	S8	S8-16	Entire	Pink	Flat	Smooth	Filamentous	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+208	S8	S8-17	Entire	Pink	Flat	Smooth	Filamentous	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+209	S8	S8-18	Undulate	Yellow	Raised	Dry	Irregular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+210	S8	S8-19	Lobate	Cream	Convex	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+211	S8	S8-20	Curled	Pink	Crateriform	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+212	S8	S8-21	Lobate	Orange	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+213	S8	S8-22	Undulate	Red	Convex	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+235	S10	S10-1	Entire	Red	Flat	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+236	S10	S10-2	Filamentous	White	Convex	Wrinkled	Punctiform	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+237	S10	S10-3	Lobate	White	Crateriform	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+238	S10	S10-4	Curled	White	Raised	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+239	S10	S10-5	Filamentous	White	Umbonate	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+240	S10	S10-6	Entire	Red	Crateriform	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+241	S10	S10-7	Filamentous	Orange	Raised	Mucoid	Punctiform	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+242	S10	S10-8	Filamentous	Pink	Umbonate	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+243	S10	S10-9	Lobate	Cream	Raised	Smooth	Circular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+244	S10	S10-10	Undulate	Orange	Convex	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+245	S10	S10-11	Curled	White	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+246	S10	S10-12	Undulate	Brown	Flat	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+247	S10	S10-13	Undulate	Brown	Flat	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+248	S10	S10-14	Undulate	Brown	Crateriform	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+249	S10	S10-15	Curled	Orange	Crateriform	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+250	S10	S10-16	Curled	White	Crateriform	Rough	Punctiform	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+251	S10	S10-17	Entire	Orange	Crateriform	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+252	S10	S10-18	Entire	Yellow	Crateriform	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+253	S10	S10-19	Lobate	Yellow	Umbonate	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+254	S10	S10-20	Filamentous	Brown	Raised	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+255	S10	S10-21	Filamentous	Yellow	Crateriform	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+256	S10	S10-22	Filamentous	Cream	Convex	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+257	S10	S10-23	Filamentous	White	Crateriform	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+258	S10	S10-24	Curled	Red	Crateriform	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+259	S10	S10-25	Lobate	Pink	Flat	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+260	S10	S10-26	Entire	Brown	Flat	Mucoid	Irregular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+261	S10	S10-27	Undulate	Orange	Raised	Smooth	Punctiform	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+262	S10	S10-28	Curled	White	Flat	Rough	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+263	S10	S10-29	Entire	Pink	Flat	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+264	S10	S10-30	Undulate	Red	Flat	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+265	S10	S10-31	Lobate	White	Crateriform	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+266	S10	S10-32	Undulate	Pink	Flat	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+267	S12	S12-1	Curled	White	Crateriform	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+268	S12	S12-2	Curled	Orange	Flat	Dry	Punctiform	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+269	S12	S12-3	Undulate	Red	Flat	Wrinkled	Circular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+270	S12	S12-4	Curled	Cream	Convex	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+271	S12	S12-5	Curled	Pink	Raised	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+272	S12	S12-6	Lobate	Cream	Flat	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+273	S12	S12-7	Undulate	Brown	Flat	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+274	S12	S12-8	Entire	Red	Raised	Wrinkled	Filamentous	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+275	S12	S12-9	Entire	White	Convex	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+276	S12	S12-10	Filamentous	Pink	Raised	Smooth	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+277	S12	S12-11	Lobate	Pink	Umbonate	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+278	S12	S12-12	Lobate	Yellow	Convex	Mucoid	Circular	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+279	S12	S12-13	Filamentous	White	Umbonate	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+280	S12	S12-14	Undulate	Brown	Raised	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+281	S12	S12-15	Curled	Pink	Convex	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+282	S12	S12-16	Entire	Yellow	Raised	Smooth	Filamentous	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+283	S12	S12-17	Entire	White	Umbonate	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+284	S12	S12-18	Entire	White	Flat	Wrinkled	Filamentous	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+285	S12	S12-19	Lobate	Orange	Convex	Wrinkled	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+286	S12	S12-20	Filamentous	Yellow	Raised	Rough	Filamentous	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+287	S12	S12-21	Entire	Orange	Umbonate	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+288	S12	S12-22	Entire	Yellow	Convex	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+289	S12	S12-23	Curled	White	Convex	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+290	S12	S12-24	Entire	White	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+291	S12	S12-25	Entire	Brown	Convex	Mucoid	Irregular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+292	S12	S12-26	Filamentous	Pink	Umbonate	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+293	S12	S12-27	Lobate	White	Convex	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+294	S12	S12-28	Undulate	Red	Convex	Smooth	Punctiform	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+295	S12	S12-29	Entire	White	Crateriform	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+296	S12	S12-30	Filamentous	Orange	Crateriform	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+297	S12	S12-31	Filamentous	Brown	Convex	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+298	S12	S12-32	Lobate	Orange	Convex	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+299	S12	S12-33	Entire	White	Flat	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+300	S12	S12-34	Undulate	White	Raised	Wrinkled	Punctiform	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+301	S12	S12-35	Undulate	White	Crateriform	Smooth	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+302	S12	S12-36	Undulate	Red	Flat	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+303	S12	S12-37	Curled	Yellow	Raised	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+304	S12	S12-38	Filamentous	White	Raised	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+305	S12	S12-39	Curled	Red	Raised	Rough	Irregular	No	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+306	S12	S12-40	Curled	Brown	Raised	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+307	S12	S12-41	Filamentous	Yellow	Crateriform	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+308	S12	S12-42	Filamentous	Red	Umbonate	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+309	S12	S12-43	Entire	Pink	Raised	Smooth	Irregular	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+310	S12	S12-44	Undulate	Red	Crateriform	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+311	S12	S12-45	Undulate	Brown	Raised	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+312	S12	S12-46	Entire	Yellow	Raised	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+313	S12	S12-47	Undulate	Yellow	Umbonate	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+314	S12	S12-48	Curled	Orange	Raised	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+315	S12	S12-49	Entire	Red	Crateriform	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+316	S12	S12-50	Filamentous	Brown	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+317	S12	S12-51	Curled	Red	Flat	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+318	S12	S12-52	Filamentous	Yellow	Raised	Mucoid	Circular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+319	S12	S12-53	Filamentous	White	Crateriform	Dry	Punctiform	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+320	S12	S12-54	Lobate	Red	Crateriform	Mucoid	Circular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+321	S12	S12-55	Undulate	Orange	Raised	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+322	S12	S12-56	Lobate	Orange	Crateriform	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+323	S12	S12-57	Filamentous	Pink	Umbonate	Mucoid	Circular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+324	S12	S12-58	Lobate	Brown	Umbonate	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+325	S12	S12-59	Filamentous	Brown	Umbonate	Smooth	Circular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+326	S12	S12-60	Entire	Orange	Raised	Mucoid	Punctiform	No	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+327	S12	S12-61	Undulate	Red	Flat	Smooth	Circular	Yes	No	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+328	S12	S12-62	Lobate	Orange	Convex	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+329	S12	S12-63	Filamentous	Orange	Umbonate	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Gruvebadet Atmospheric Lab	TRUE
+330	S13	S13-1	Entire	Orange	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+331	S13	S13-2	Undulate	Red	Umbonate	Mucoid	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+332	S13	S13-3	Curled	Pink	Raised	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+333	S13	S13-4	Undulate	Red	Convex	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+334	S13	S13-5	Entire	Yellow	Convex	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+335	S13	S13-6	Entire	Orange	Convex	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+336	S13	S13-7	Lobate	Cream	Convex	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+337	S13	S13-8	Entire	White	Umbonate	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+338	S13	S13-9	Filamentous	White	Convex	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+339	S13	S13-10	Lobate	Cream	Crateriform	Wrinkled	Circular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+340	S13	S13-11	Curled	Cream	Convex	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+341	S13	S13-12	Filamentous	White	Flat	Mucoid	Punctiform	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+342	S13	S13-13	Entire	White	Flat	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+343	S13	S13-14	Filamentous	Yellow	Flat	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+344	S13	S13-15	Undulate	Red	Raised	Mucoid	Punctiform	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+345	S13	S13-16	Undulate	Pink	Raised	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+346	S13	S13-17	Undulate	Yellow	Convex	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+347	S13	S13-18	Curled	Cream	Convex	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+348	S13	S13-19	Filamentous	Red	Crateriform	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+349	S13	S13-20	Lobate	Brown	Umbonate	Rough	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+350	S13	S13-21	Undulate	Pink	Crateriform	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+351	S14	S14-1	Curled	Red	Flat	Rough	Punctiform	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+352	S14	S14-2	Undulate	Brown	Raised	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+353	S14	S14-3	Filamentous	Orange	Flat	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+354	S14	S14-4	Filamentous	Cream	Raised	Mucoid	Punctiform	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+355	S14	S14-5	Undulate	Brown	Umbonate	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+356	S14	S14-6	Entire	Cream	Crateriform	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+357	S14	S14-7	Curled	Yellow	Flat	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+358	S14	S14-8	Entire	Orange	Raised	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+359	S14	S14-9	Lobate	White	Flat	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+360	S14	S14-10	Undulate	White	Convex	Rough	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+361	S14	S14-11	Undulate	Pink	Umbonate	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+362	S14	S14-12	Lobate	Orange	Raised	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+363	S14	S14-13	Filamentous	Red	Convex	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+364	S14	S14-14	Entire	Yellow	Raised	Mucoid	Irregular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+365	S15	S15-1	Undulate	Orange	Umbonate	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+366	S15	S15-2	Curled	White	Umbonate	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+367	S15	S15-3	Undulate	Red	Convex	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+368	S15	S15-4	Filamentous	Brown	Umbonate	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+369	S15	S15-5	Undulate	Red	Convex	Wrinkled	Irregular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+370	S15	S15-6	Entire	Orange	Flat	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+371	S15	S15-7	Filamentous	Yellow	Convex	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+372	S15	S15-8	Lobate	Pink	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+373	S15	S15-9	Filamentous	Orange	Crateriform	Wrinkled	Punctiform	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+374	S15	S15-10	Curled	Orange	Crateriform	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+375	S15	S15-11	Lobate	Yellow	Umbonate	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+376	S15	S15-12	Entire	Cream	Umbonate	Rough	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+377	S15	S15-13	Filamentous	Pink	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+378	S15	S15-14	Undulate	Cream	Raised	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+379	S15	S15-15	Entire	White	Umbonate	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+380	S15	S15-16	Entire	Red	Crateriform	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+381	S15	S15-17	Filamentous	Yellow	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+382	S15	S15-18	Lobate	Cream	Umbonate	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+383	S15	S15-19	Curled	White	Umbonate	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+384	S15	S15-20	Curled	Brown	Flat	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+385	S15	S15-21	Lobate	Red	Convex	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+386	S15	S15-22	Lobate	Pink	Convex	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+387	S15	S15-23	Entire	White	Crateriform	Rough	Punctiform	No	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+388	S15	S15-24	Entire	Orange	Crateriform	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+389	S16	S16-1	Entire	White	Umbonate	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+390	S16	S16-2	Entire	Yellow	Crateriform	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+391	S16	S16-3	Entire	Red	Convex	Mucoid	Circular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+392	S16	S16-4	Filamentous	Yellow	Crateriform	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+393	S16	S16-5	Filamentous	Cream	Umbonate	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+394	S16	S16-6	Undulate	White	Crateriform	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+395	S16	S16-7	Undulate	Orange	Umbonate	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+396	S16	S16-8	Curled	Yellow	Convex	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+397	S16	S16-9	Lobate	Red	Umbonate	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+398	S16	S16-10	Curled	Pink	Flat	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+399	S16	S16-11	Lobate	Red	Umbonate	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+400	S16	S16-12	Lobate	Cream	Flat	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+401	S16	S16-13	Undulate	Red	Convex	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+402	S16	S16-14	Entire	Yellow	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+403	S16	S16-15	Filamentous	Pink	Flat	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+404	S16	S16-16	Lobate	Red	Crateriform	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+405	S16	S16-17	Curled	Pink	Raised	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+406	S16	S16-18	Filamentous	Cream	Crateriform	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+407	S16	S16-19	Filamentous	Orange	Umbonate	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+408	S16	S16-20	Entire	Yellow	Umbonate	Wrinkled	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+409	S16	S16-21	Filamentous	Pink	Flat	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+410	S17	S17-1	Entire	Brown	Convex	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+411	S17	S17-2	Filamentous	Red	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+412	S17	S17-3	Entire	Orange	Umbonate	Wrinkled	Circular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+413	S17	S17-4	Undulate	Red	Crateriform	Mucoid	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+414	S17	S17-5	Curled	Brown	Crateriform	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+415	S17	S17-6	Filamentous	Pink	Crateriform	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+416	S17	S17-7	Entire	Orange	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+417	S17	S17-8	Entire	Brown	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+418	S17	S17-9	Entire	Yellow	Convex	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+419	S17	S17-10	Curled	Pink	Umbonate	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+420	S17	S17-11	Entire	Brown	Umbonate	Dry	Filamentous	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+421	S17	S17-12	Curled	Orange	Flat	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+422	S17	S17-13	Filamentous	Pink	Convex	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+423	S17	S17-14	Lobate	White	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+424	S17	S17-15	Undulate	Cream	Raised	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+425	S17	S17-16	Curled	Orange	Umbonate	Dry	Circular	No	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+426	S17	S17-17	Filamentous	Cream	Crateriform	Smooth	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+427	S17	S17-18	Curled	Cream	Flat	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+428	S17	S17-19	Curled	White	Flat	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+429	S17	S17-20	Curled	Red	Flat	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+430	S17	S17-21	Lobate	Yellow	Raised	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+431	S17	S17-22	Undulate	White	Raised	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+432	S18	S18-1	Lobate	Brown	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+433	S18	S18-2	Undulate	Cream	Raised	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+434	S18	S18-3	Filamentous	White	Raised	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+435	S18	S18-4	Filamentous	Yellow	Flat	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+436	S18	S18-5	Undulate	Yellow	Convex	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+437	S18	S18-6	Curled	Orange	Convex	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+438	S18	S18-7	Lobate	Pink	Flat	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+439	S18	S18-8	Filamentous	Cream	Umbonate	Smooth	Filamentous	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+440	S18	S18-9	Entire	Cream	Umbonate	Wrinkled	Circular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+441	S18	S18-10	Curled	Pink	Flat	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+442	S18	S18-11	Undulate	Yellow	Flat	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+443	S18	S18-12	Undulate	Red	Convex	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+444	S18	S18-13	Undulate	Pink	Umbonate	Dry	Irregular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+445	S18	S18-14	Undulate	Red	Raised	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+446	S18	S18-15	Curled	Brown	Flat	Mucoid	Irregular	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+447	S18	S18-16	Filamentous	Orange	Flat	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+448	S18	S18-17	Entire	Pink	Umbonate	Mucoid	Filamentous	No	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+449	S18	S18-18	Lobate	Brown	Convex	Wrinkled	Punctiform	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+450	S18	S18-19	Lobate	Pink	Flat	Rough	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+451	S18	S18-20	Filamentous	White	Raised	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+452	S18	S18-21	Lobate	Orange	Flat	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+453	S18	S18-22	Undulate	Brown	Flat	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+454	S18	S18-23	Curled	Red	Raised	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+455	S18	S18-24	Entire	Pink	Flat	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+456	S18	S18-25	Entire	Orange	Raised	Wrinkled	Irregular	No	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+457	S18	S18-26	Undulate	Yellow	Convex	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+458	S18	S18-27	Filamentous	Pink	Umbonate	Smooth	Punctiform	Yes	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+459	S18	S18-28	Lobate	Red	Crateriform	Smooth	Circular	No	No	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+460	S18	S18-29	Undulate	Pink	Convex	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+461	S18	S18-30	Entire	Yellow	Crateriform	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Airport (Hamnerabben)	TRUE
+462	S20	S20-1	Lobate	White	Crateriform	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+463	S20	S20-2	Lobate	Red	Umbonate	Wrinkled	Punctiform	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+464	S20	S20-3	Curled	Red	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+465	S20	S20-4	Curled	Brown	Convex	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+466	S20	S20-5	Curled	White	Convex	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+467	S20	S20-6	Curled	Red	Raised	Dry	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+468	S20	S20-7	Curled	Orange	Raised	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+469	S20	S20-8	Undulate	Cream	Raised	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+470	S20	S20-9	Filamentous	Brown	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+471	S20	S20-10	Undulate	White	Umbonate	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+472	S20	S20-11	Entire	Red	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+473	S20	S20-12	Filamentous	Yellow	Convex	Dry	Filamentous	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+474	S20	S20-13	Undulate	Cream	Umbonate	Smooth	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+475	S20	S20-14	Lobate	Orange	Raised	Smooth	Irregular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+476	S20	S20-15	Lobate	Orange	Umbonate	Smooth	Punctiform	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+477	S20	S20-16	Curled	White	Crateriform	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+478	S20	S20-17	Entire	Brown	Flat	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+479	S20	S20-18	Lobate	Orange	Crateriform	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+480	S20	S20-19	Entire	Brown	Crateriform	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+481	S20	S20-20	Lobate	Pink	Convex	Rough	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+482	S20	S20-21	Lobate	Red	Raised	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+483	S20	S20-22	Filamentous	Pink	Crateriform	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+484	S20	S20-23	Filamentous	Cream	Convex	Mucoid	Irregular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+485	S20	S20-24	Curled	Cream	Convex	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+486	S20	S20-25	Lobate	Cream	Flat	Mucoid	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+487	S20	S20-26	Lobate	Pink	Umbonate	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+488	S20	S20-27	Undulate	Yellow	Raised	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+489	S20	S20-28	Curled	Orange	Umbonate	Dry	Punctiform	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+490	S20	S20-29	Undulate	Pink	Convex	Dry	Circular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+491	S20	S20-30	Undulate	Orange	Raised	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+492	S20	S20-31	Curled	Orange	Crateriform	Mucoid	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+493	S21	S21-1	Undulate	Red	Raised	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+494	S21	S21-2	Undulate	Yellow	Convex	Dry	Circular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+495	S21	S21-3	Curled	White	Raised	Wrinkled	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+496	S21	S21-4	Undulate	Red	Convex	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+497	S21	S21-5	Lobate	Cream	Crateriform	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+498	S21	S21-6	Curled	Orange	Raised	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+499	S21	S21-7	Entire	Brown	Flat	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+500	S21	S21-8	Lobate	Brown	Raised	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+501	S21	S21-9	Undulate	Red	Convex	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+502	S21	S21-10	Entire	Red	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+503	S21	S21-11	Curled	Yellow	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+504	S21	S21-12	Lobate	Cream	Raised	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+505	S21	S21-13	Filamentous	Cream	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+506	S21	S21-14	Lobate	Cream	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+507	S21	S21-15	Filamentous	White	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+508	S21	S21-16	Lobate	Pink	Crateriform	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+509	S21	S21-17	Undulate	Cream	Convex	Mucoid	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+510	S21	S21-18	Lobate	Pink	Umbonate	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+511	S21	S21-19	Entire	Red	Umbonate	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+512	S21	S21-20	Lobate	Pink	Flat	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+513	S21	S21-21	Entire	Cream	Raised	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+514	S21	S21-22	Filamentous	Cream	Umbonate	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+515	S21	S21-23	Lobate	Pink	Crateriform	Wrinkled	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+516	S21	S21-24	Undulate	White	Flat	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+517	S21	S21-25	Lobate	Brown	Umbonate	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+518	S21	S21-26	Curled	Brown	Umbonate	Mucoid	Punctiform	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+519	S21	S21-27	Lobate	Red	Umbonate	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+520	S21	S21-28	Entire	Red	Convex	Smooth	Rhizoid	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+521	S21	S21-29	Undulate	Orange	Flat	Dry	Irregular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+522	S21	S21-30	Curled	White	Crateriform	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+523	S21	S21-31	Curled	Pink	Convex	Rough	Circular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+524	S21	S21-32	Undulate	Brown	Raised	Rough	Circular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+525	S22	S22-1	Undulate	Pink	Umbonate	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+526	S22	S22-2	Lobate	Pink	Convex	Rough	Filamentous	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+527	S22	S22-3	Curled	Red	Convex	Rough	Punctiform	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+528	S22	S22-4	Entire	Brown	Umbonate	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+529	S22	S22-5	Entire	Orange	Crateriform	Smooth	Punctiform	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+530	S22	S22-6	Curled	Cream	Crateriform	Wrinkled	Irregular	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+531	S22	S22-7	Lobate	Red	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+532	S22	S22-8	Entire	Yellow	Convex	Mucoid	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+533	S22	S22-9	Lobate	Yellow	Convex	Dry	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+534	S22	S22-10	Filamentous	Yellow	Raised	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+535	S22	S22-11	Curled	Yellow	Flat	Dry	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+536	S22	S22-12	Entire	Red	Raised	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+537	S22	S22-13	Filamentous	Red	Raised	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+538	S22	S22-14	Filamentous	Orange	Flat	Dry	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+539	S22	S22-15	Entire	Yellow	Raised	Smooth	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+540	S22	S22-16	Lobate	White	Crateriform	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+541	S22	S22-17	Lobate	Orange	Crateriform	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+542	S22	S22-18	Entire	Red	Crateriform	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+543	S22	S22-19	Entire	White	Raised	Mucoid	Irregular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+544	S22	S22-20	Curled	Cream	Umbonate	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+545	S22	S22-21	Curled	Yellow	Flat	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+546	S22	S22-22	Undulate	White	Crateriform	Wrinkled	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+547	S22	S22-23	Curled	Pink	Crateriform	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+548	S22	S22-24	Curled	Orange	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+549	S22	S22-25	Entire	Cream	Raised	Dry	Rhizoid	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+550	S22	S22-26	Entire	White	Crateriform	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+551	S22	S22-27	Entire	White	Flat	Smooth	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+552	S22	S22-28	Entire	Red	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+553	S22	S22-29	Lobate	Cream	Crateriform	Wrinkled	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+554	S22	S22-30	Entire	Brown	Convex	Mucoid	Filamentous	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+555	S22	S22-31	Undulate	Cream	Flat	Rough	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+556	S23	S23-1	Entire	Brown	Flat	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+557	S23	S23-2	Curled	Pink	Raised	Rough	Circular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+558	S23	S23-3	Entire	Brown	Umbonate	Wrinkled	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+559	S23	S23-4	Lobate	Orange	Flat	Smooth	Punctiform	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+560	S23	S23-5	Filamentous	Red	Flat	Mucoid	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+561	S23	S23-6	Undulate	Brown	Umbonate	Mucoid	Circular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+562	S23	S23-7	Filamentous	Yellow	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+563	S23	S23-8	Filamentous	Yellow	Convex	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+564	S23	S23-9	Entire	Pink	Raised	Dry	Irregular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+565	S23	S23-10	Entire	White	Crateriform	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+566	S23	S23-11	Curled	Orange	Raised	Dry	Filamentous	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+567	S23	S23-12	Entire	Brown	Umbonate	Smooth	Punctiform	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+568	S23	S23-13	Filamentous	Cream	Convex	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+569	S23	S23-14	Lobate	Orange	Convex	Rough	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+570	S23	S23-15	Lobate	Pink	Crateriform	Smooth	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+571	S23	S23-16	Entire	Pink	Umbonate	Smooth	Punctiform	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+572	S23	S23-17	Filamentous	Brown	Raised	Mucoid	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+573	S23	S23-18	Entire	White	Crateriform	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+574	S23	S23-19	Curled	Red	Crateriform	Rough	Filamentous	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+575	S23	S23-20	Curled	Yellow	Umbonate	Smooth	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+576	S23	S23-21	Lobate	Orange	Umbonate	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+577	S23	S23-22	Undulate	Red	Raised	Dry	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+578	S23	S23-23	Lobate	Red	Crateriform	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+579	S23	S23-24	Lobate	Orange	Umbonate	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+580	S23	S23-25	Filamentous	Orange	Umbonate	Wrinkled	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+581	S23	S23-26	Filamentous	Pink	Raised	Wrinkled	Circular	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+582	S23	S23-27	Entire	Red	Convex	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+583	S23	S23-28	Undulate	Brown	Convex	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+584	S23	S23-29	Lobate	Red	Raised	Mucoid	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+585	S23	S23-30	Entire	Brown	Crateriform	Mucoid	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+586	S23	S23-31	Lobate	Pink	Umbonate	Wrinkled	Circular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+587	S23	S23-32	Undulate	Orange	Raised	Smooth	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+588	S25	S25-1	Filamentous	Brown	Convex	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+589	S25	S25-2	Lobate	Orange	Raised	Mucoid	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+590	S25	S25-3	Filamentous	Pink	Raised	Wrinkled	Irregular	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+591	S25	S25-4	Curled	Yellow	Umbonate	Dry	Filamentous	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+592	S25	S25-5	Lobate	Red	Flat	Rough	Punctiform	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+593	S25	S25-6	Filamentous	Red	Crateriform	Rough	Irregular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+594	S25	S25-7	Filamentous	Cream	Umbonate	Mucoid	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+595	S25	S25-8	Undulate	Brown	Convex	Dry	Irregular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+596	S25	S25-9	Filamentous	Brown	Umbonate	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+597	S25	S25-10	Curled	Yellow	Crateriform	Mucoid	Punctiform	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+598	S25	S25-11	Lobate	Yellow	Umbonate	Dry	Punctiform	No	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+599	S25	S25-12	Curled	Yellow	Raised	Wrinkled	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+600	S25	S25-13	Curled	Yellow	Raised	Smooth	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+601	S25	S25-14	Entire	Orange	Flat	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+602	S25	S25-15	Lobate	Red	Crateriform	Rough	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+603	S25	S25-16	Undulate	Pink	Flat	Rough	Rhizoid	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+604	S25	S25-17	Entire	White	Umbonate	Mucoid	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+605	S25	S25-18	Entire	Orange	Flat	Dry	Circular	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+606	S25	S25-19	Curled	Cream	Umbonate	Mucoid	Rhizoid	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+607	S25	S25-20	Undulate	Orange	Umbonate	Wrinkled	Punctiform	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+608	S25	S25-21	Lobate	Cream	Umbonate	Smooth	Irregular	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+609	S25	S25-22	Undulate	Pink	Crateriform	Dry	Circular	Yes	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+610	S25	S25-23	Filamentous	White	Raised	Rough	Filamentous	Yes	No	Mesophilic (warm-incubated)	Coal Mining Area	TRUE
+611	S25	S25-24	Filamentous	Yellow	Flat	Smooth	Rhizoid	No	Yes	Mesophilic (warm-incubated)	Coal Mining Area	TRUE

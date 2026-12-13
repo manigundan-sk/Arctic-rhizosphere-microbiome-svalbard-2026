@@ -1,0 +1,3 @@
+Isolate	Sanger_ID	Source_sample	Location	Contig_length_bp	High_quality_region_bp	Closest_reference_genome	Accession	Identity_HQ_region_pct	Identity_full_contig_pct	Assignment	Comment
+S1-16	S19	S1	Scientific Stations	1494	1200	Micrococcus luteus NCTC 2665	GCF_000023205.1	97.8	96.5	Micrococcus sp.	Next: M. endophyticus 97.4%; residual mismatches cluster at read ends (no quality values available)
+S8-16	S20	S8	Gruvebadet Atmospheric Lab	1499	800	Cytobacillus stercorigallinarum	GCF_014836495.1	99.1	95.1	Cytobacillus sp.	Next: C. horneckiae 98.5%, C. depressus 98.4%

@@ -1,0 +1,162 @@
+ASV_ID	Phylum	Genus	Kings Bay (Ny-Ålesund)	Gruvebadet Atmospheric Lab	Airport (Hamnerabben)	Coal Mining Area
+ASV0078	Planctomycetota	Unclassified WD2101 soil group	FALSE	TRUE	FALSE	FALSE
+ASV0322	Planctomycetota	Unclassified Gemmataceae	FALSE	TRUE	FALSE	FALSE
+ASV0352	Planctomycetota	Pirellula	FALSE	TRUE	FALSE	FALSE
+ASV0191	Planctomycetota	Pir4 lineage	TRUE	FALSE	FALSE	FALSE
+ASV0029	Methylomirabilota	Unclassified Rokubacteriales	FALSE	TRUE	TRUE	FALSE
+ASV0399	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	FALSE	FALSE
+ASV0315	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	FALSE	FALSE
+ASV0018	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	TRUE	FALSE
+ASV0251	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	FALSE	FALSE
+ASV0097	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	FALSE	FALSE
+ASV0630	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	FALSE	FALSE
+ASV0022	Verrucomicrobiota	Candidatus Udaeobacter	FALSE	TRUE	FALSE	FALSE
+ASV0152	Gemmatimonadota	Unclassified Gemmatimonadaceae	FALSE	TRUE	FALSE	FALSE
+ASV0068	Nitrospirota	Nitrospira	TRUE	FALSE	FALSE	FALSE
+ASV0017	Nitrospirota	Nitrospira	FALSE	TRUE	TRUE	FALSE
+ASV0113	Chloroflexi	Unclassified S085	FALSE	TRUE	FALSE	FALSE
+ASV0115	Chloroflexi	Unclassified Anaerolineaceae	FALSE	TRUE	FALSE	FALSE
+ASV0112	Chloroflexi	Unclassified A4b	TRUE	FALSE	FALSE	FALSE
+ASV0038	Chloroflexi	Unclassified Gitt-GS-136	FALSE	TRUE	TRUE	FALSE
+ASV0442	Chloroflexi	Unclassified Gitt-GS-136	FALSE	TRUE	TRUE	FALSE
+ASV0033	Chloroflexi	Unclassified Gitt-GS-136	FALSE	TRUE	FALSE	FALSE
+ASV0059	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	FALSE	FALSE
+ASV0127	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	FALSE	FALSE
+ASV0263	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	FALSE	FALSE
+ASV0096	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	FALSE	FALSE
+ASV0053	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	TRUE	FALSE
+ASV0028	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	TRUE	FALSE
+ASV0211	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	TRUE	FALSE
+ASV0019	Chloroflexi	Unclassified KD4-96	FALSE	TRUE	FALSE	FALSE
+ASV0042	Acidobacteriota	Unclassified Paludibaculum	FALSE	TRUE	FALSE	FALSE
+ASV0312	Firmicutes	Acetobacterium	TRUE	FALSE	FALSE	FALSE
+ASV0003	Firmicutes	Clostridium sensu stricto 13	TRUE	TRUE	TRUE	FALSE
+ASV0388	Acidobacteriota	Unclassified 11-24	FALSE	TRUE	FALSE	FALSE
+ASV0205	Acidobacteriota	Unclassified Blastocatellaceae	FALSE	TRUE	FALSE	FALSE
+ASV0682	Acidobacteriota	RB41	FALSE	FALSE	TRUE	FALSE
+ASV0066	Acidobacteriota	RB41	FALSE	TRUE	TRUE	FALSE
+ASV0008	Acidobacteriota	RB41	FALSE	TRUE	TRUE	FALSE
+ASV0054	Acidobacteriota	RB41	FALSE	TRUE	FALSE	FALSE
+ASV0162	Acidobacteriota	RB41	FALSE	TRUE	FALSE	FALSE
+ASV0222	Acidobacteriota	Unclassified Subgroup 17	FALSE	TRUE	FALSE	FALSE
+ASV0193	Acidobacteriota	Unclassified Subgroup 17	FALSE	TRUE	FALSE	FALSE
+ASV0467	Acidobacteriota	Unclassified Vicinamibacteraceae	FALSE	TRUE	FALSE	FALSE
+ASV0058	Acidobacteriota	Unclassified Vicinamibacteraceae	FALSE	TRUE	FALSE	FALSE
+ASV0482	Acidobacteriota	Unclassified Vicinamibacteraceae	TRUE	FALSE	FALSE	FALSE
+ASV0047	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0403	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0180	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0039	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0137	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0544	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0147	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0073	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	FALSE	FALSE
+ASV0086	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	TRUE	FALSE
+ASV0035	Acidobacteriota	Unclassified Vicinamibacterales	FALSE	TRUE	TRUE	FALSE
+ASV0265	Proteobacteria	wb1-P19	FALSE	TRUE	FALSE	FALSE
+ASV0027	Proteobacteria	Unclassified Sutterellaceae	FALSE	TRUE	TRUE	FALSE
+ASV0342	Proteobacteria	Ellin6067	FALSE	TRUE	TRUE	FALSE
+ASV0049	Proteobacteria	Ellin6067	FALSE	TRUE	TRUE	FALSE
+ASV0099	Proteobacteria	IS-44	FALSE	FALSE	TRUE	FALSE
+ASV0430	Proteobacteria	IS-44	FALSE	FALSE	TRUE	FALSE
+ASV0215	Proteobacteria	IS-44	FALSE	TRUE	FALSE	FALSE
+ASV0174	Proteobacteria	Unclassified Micropepsaceae	TRUE	FALSE	FALSE	FALSE
+ASV0055	Proteobacteria	Bauldia	FALSE	TRUE	FALSE	FALSE
+ASV0004	Proteobacteria	Afipia	FALSE	TRUE	FALSE	FALSE
+ASV0207	Proteobacteria	Unclassified Rhizobiales	FALSE	TRUE	FALSE	FALSE
+ASV0062	Proteobacteria	Unclassified Rhizobiales	FALSE	TRUE	FALSE	FALSE
+ASV0335	Proteobacteria	Unclassified Rhizobiales	FALSE	FALSE	TRUE	FALSE
+ASV0056	Proteobacteria	Unclassified Rhizobiales	FALSE	TRUE	FALSE	FALSE
+ASV0132	Proteobacteria	Pseudaminobacter	FALSE	TRUE	FALSE	FALSE
+ASV0405	Proteobacteria	Devosia	TRUE	FALSE	FALSE	FALSE
+ASV0007	Proteobacteria	Rhodoplanes	TRUE	TRUE	TRUE	FALSE
+ASV0002	Proteobacteria	Unclassified Rhizobiales Incertae Sedis	TRUE	TRUE	TRUE	FALSE
+ASV0013	Proteobacteria	Unclassified Rhizobiales Incertae Sedis	TRUE	TRUE	FALSE	FALSE
+ASV0468	Proteobacteria	Nordella	FALSE	TRUE	FALSE	FALSE
+ASV0021	Proteobacteria	Rhodomicrobium	FALSE	TRUE	TRUE	FALSE
+ASV0020	Proteobacteria	Hyphomicrobium	FALSE	TRUE	TRUE	FALSE
+ASV0830	Proteobacteria	Unclassified Hyphomicrobiaceae	FALSE	FALSE	TRUE	FALSE
+ASV0125	Proteobacteria	Pedomicrobium	FALSE	TRUE	TRUE	FALSE
+ASV0170	Proteobacteria	Pedomicrobium	TRUE	FALSE	FALSE	FALSE
+ASV0119	Proteobacteria	Pedomicrobium	FALSE	TRUE	FALSE	FALSE
+ASV0241	Proteobacteria	Pedomicrobium	FALSE	TRUE	FALSE	FALSE
+ASV0161	Proteobacteria	Pedomicrobium	FALSE	TRUE	TRUE	FALSE
+ASV0451	Proteobacteria	Sphingomonas	TRUE	TRUE	FALSE	FALSE
+ASV0449	Proteobacteria	Sphingomonas	TRUE	FALSE	FALSE	FALSE
+ASV0051	Proteobacteria	Sphingomonas	TRUE	FALSE	FALSE	FALSE
+ASV0048	Proteobacteria	Ellin6055	TRUE	TRUE	FALSE	FALSE
+ASV0026	Proteobacteria	Ellin6055	TRUE	TRUE	TRUE	FALSE
+ASV0123	Proteobacteria	Ellin6055	FALSE	TRUE	FALSE	FALSE
+ASV0166	Proteobacteria	Ellin6055	FALSE	TRUE	FALSE	FALSE
+ASV0095	Proteobacteria	Ellin6055	FALSE	TRUE	FALSE	FALSE
+ASV0153	Actinobacteriota	Unclassified Actinomarinales	FALSE	TRUE	FALSE	FALSE
+ASV0067	Actinobacteriota	Unclassified Gaiellales	FALSE	TRUE	TRUE	FALSE
+ASV0079	Actinobacteriota	Unclassified Gaiellales	FALSE	TRUE	TRUE	FALSE
+ASV0371	Actinobacteriota	Unclassified Gaiellales	FALSE	TRUE	FALSE	FALSE
+ASV0209	Actinobacteriota	Gaiella	TRUE	FALSE	FALSE	FALSE
+ASV0076	Actinobacteriota	Gaiella	FALSE	TRUE	FALSE	FALSE
+ASV0318	Actinobacteriota	Unclassified Gaiellales	FALSE	TRUE	FALSE	FALSE
+ASV0284	Actinobacteriota	Unclassified Gaiellales	FALSE	TRUE	FALSE	FALSE
+ASV0165	Actinobacteriota	Unclassified Gaiellales	FALSE	TRUE	FALSE	FALSE
+ASV0129	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0060	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0600	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0046	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	TRUE	FALSE
+ASV0649	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0001	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	TRUE	FALSE
+ASV0485	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0063	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0238	Actinobacteriota	Unclassified 67-14	FALSE	TRUE	FALSE	FALSE
+ASV0966	Actinobacteriota	Conexibacter	FALSE	TRUE	FALSE	FALSE
+ASV0903	Actinobacteriota	Unclassified Solirubrobacteraceae	FALSE	TRUE	FALSE	FALSE
+ASV0064	Actinobacteriota	Conexibacter	FALSE	TRUE	FALSE	FALSE
+ASV0473	Actinobacteriota	Solirubrobacter	TRUE	FALSE	FALSE	FALSE
+ASV0321	Actinobacteriota	Solirubrobacter	FALSE	TRUE	FALSE	FALSE
+ASV0298	Actinobacteriota	Solirubrobacter	FALSE	TRUE	FALSE	FALSE
+ASV0881	Proteobacteria	Unclassified Rhizobiales	FALSE	TRUE	FALSE	FALSE
+ASV0683	Proteobacteria	Unclassified Rhizobiales	TRUE	TRUE	TRUE	FALSE
+ASV0069	Actinobacteriota	Solirubrobacter	FALSE	TRUE	TRUE	FALSE
+ASV0177	Actinobacteriota	Solirubrobacter	FALSE	TRUE	FALSE	FALSE
+ASV0025	Actinobacteriota	Solirubrobacter	FALSE	TRUE	TRUE	FALSE
+ASV0031	Actinobacteriota	Solirubrobacter	TRUE	TRUE	FALSE	FALSE
+ASV0009	Actinobacteriota	Solirubrobacter	FALSE	TRUE	TRUE	FALSE
+ASV0171	Actinobacteriota	Solirubrobacter	FALSE	TRUE	FALSE	FALSE
+ASV0077	Actinobacteriota	Solirubrobacter	FALSE	TRUE	FALSE	FALSE
+ASV0167	Actinobacteriota	Unclassified MB-A2-108	FALSE	TRUE	FALSE	FALSE
+ASV0110	Actinobacteriota	Unclassified IMCC26256	TRUE	TRUE	FALSE	FALSE
+ASV0134	Actinobacteriota	Unclassified IMCC26256	FALSE	TRUE	FALSE	FALSE
+ASV0142	Actinobacteriota	Unclassified IMCC26256	FALSE	TRUE	FALSE	FALSE
+ASV0016	Actinobacteriota	Unclassified IMCC26256	FALSE	TRUE	TRUE	FALSE
+ASV0102	Actinobacteriota	Unclassified Microtrichales	FALSE	TRUE	FALSE	FALSE
+ASV0030	Actinobacteriota	Iamia	TRUE	TRUE	FALSE	FALSE
+ASV0329	Actinobacteriota	Unclassified Ilumatobacteraceae	FALSE	TRUE	FALSE	FALSE
+ASV0098	Actinobacteriota	CL500-29 marine group	FALSE	TRUE	FALSE	FALSE
+ASV0130	Actinobacteriota	Unclassified Ilumatobacteraceae	FALSE	FALSE	TRUE	FALSE
+ASV0006	Actinobacteriota	CL500-29 marine group	TRUE	TRUE	TRUE	TRUE
+ASV0528	Actinobacteriota	CL500-29 marine group	TRUE	FALSE	FALSE	FALSE
+ASV0271	Actinobacteriota	CL500-29 marine group	TRUE	FALSE	FALSE	FALSE
+ASV0922	Actinobacteriota	Unclassified Ilumatobacteraceae	FALSE	FALSE	TRUE	FALSE
+ASV0418	Actinobacteriota	Ilumatobacter	TRUE	FALSE	FALSE	FALSE
+ASV0044	Actinobacteriota	Unclassified Ilumatobacteraceae	TRUE	FALSE	FALSE	FALSE
+ASV0040	Actinobacteriota	Unclassified Ilumatobacteraceae	FALSE	TRUE	FALSE	FALSE
+ASV0226	Actinobacteriota	Unclassified Ilumatobacteraceae	TRUE	FALSE	FALSE	FALSE
+ASV0037	Actinobacteriota	Ilumatobacter	FALSE	FALSE	TRUE	FALSE
+ASV0010	Actinobacteriota	Pseudarthrobacter	TRUE	TRUE	FALSE	FALSE
+ASV0015	Actinobacteriota	Oryzihumus	TRUE	TRUE	FALSE	FALSE
+ASV0024	Actinobacteriota	Oryzihumus	TRUE	FALSE	FALSE	FALSE
+ASV0415	Actinobacteriota	Oryzihumus	TRUE	FALSE	FALSE	FALSE
+ASV0005	Actinobacteriota	Oryzihumus	TRUE	TRUE	FALSE	FALSE
+ASV0169	Actinobacteriota	Oryzihumus	TRUE	TRUE	FALSE	FALSE
+ASV0043	Actinobacteriota	Oryzihumus	TRUE	FALSE	FALSE	FALSE
+ASV0416	Actinobacteriota	Actinoplanes	FALSE	FALSE	TRUE	FALSE
+ASV0387	Actinobacteriota	Actinoplanes	FALSE	TRUE	FALSE	FALSE
+ASV0103	Actinobacteriota	Luedemannella	FALSE	TRUE	FALSE	FALSE
+ASV0012	Actinobacteriota	Nakamurella	FALSE	TRUE	TRUE	FALSE
+ASV0011	Actinobacteriota	Nakamurella	TRUE	FALSE	FALSE	FALSE
+ASV0023	Actinobacteriota	Pseudonocardia	FALSE	TRUE	FALSE	FALSE
+ASV0221	Actinobacteriota	Pseudonocardia	FALSE	TRUE	FALSE	FALSE
+ASV0135	Actinobacteriota	Pseudonocardia	FALSE	TRUE	FALSE	FALSE
+ASV0014	Actinobacteriota	Phytoactinopolyspora	FALSE	TRUE	TRUE	FALSE
+ASV0684	Actinobacteriota	Mycobacterium	FALSE	TRUE	FALSE	FALSE
+ASV0052	Actinobacteriota	Marmoricola	TRUE	TRUE	FALSE	FALSE
+ASV0084	Actinobacteriota	Nocardioides	FALSE	TRUE	FALSE	FALSE

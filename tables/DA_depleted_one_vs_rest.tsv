@@ -1,0 +1,36 @@
+Method	Feature	Location	log2FC	padj
+DESeq2	Defluviicoccus	Kings Bay (Ny-Ålesund)	-8.85539765890961	0.0043660207808703
+DESeq2	Luedemannella	Kings Bay (Ny-Ålesund)	-22.5756664726473	2.10974461241878e-14
+DESeq2	Unclassified Rokubacteriales	Kings Bay (Ny-Ålesund)	-3.37974902161811	0.0447393386184519
+DESeq2	Unclassified SC-I-84	Kings Bay (Ny-Ålesund)	-21.597170116482	3.52890682870296e-08
+DESeq2	Unclassified A21b	Gruvebadet Atmospheric Lab	-22.5222232789188	1.05396247191368e-10
+DESeq2	Unclassified Acidobacteriales	Gruvebadet Atmospheric Lab	-21.7330184138431	8.31418162969249e-08
+DESeq2	Unclassified Intrasporangiaceae	Gruvebadet Atmospheric Lab	-22.5906090867525	1.21337540921235e-09
+DESeq2	Unclassified Pirellulaceae	Gruvebadet Atmospheric Lab	-20.8364862712388	1.58101185972235e-09
+DESeq2	Bryobacter	Airport (Hamnerabben)	-7.90101252284027	0.0332927457755379
+DESeq2	Unclassified Acidobacteriales	Airport (Hamnerabben)	-22.0549544128213	1.04395878007877e-10
+DESeq2	Unclassified Intrasporangiaceae	Airport (Hamnerabben)	-21.8736868620366	2.14335896434518e-12
+DESeq2	Actinoplanes	Coal Mining Area	-7.48775650601647	0.000206426894205146
+DESeq2	Bauldia	Coal Mining Area	-8.14504171751946	0.000203248737200413
+DESeq2	Defluviicoccus	Coal Mining Area	-8.3161967917678	0.000366589264525187
+DESeq2	Luedemannella	Coal Mining Area	-7.62866351138027	0.0136318658381234
+DESeq2	Pir4 lineage	Coal Mining Area	-8.60067014122087	2.93256230353285e-06
+DESeq2	RB41	Coal Mining Area	-3.21095224361082	0.0494325722555889
+DESeq2	Schlesneria	Coal Mining Area	-6.45674035081219	0.0399332196944319
+DESeq2	Unclassified 11-24	Coal Mining Area	-7.755443697433	0.000203248737200413
+DESeq2	Unclassified A0839	Coal Mining Area	-6.85537664323876	0.0182632579115472
+DESeq2	Unclassified Acidimicrobiia	Coal Mining Area	-7.04565312799697	0.0395822972449586
+DESeq2	Unclassified Actinobacteria	Coal Mining Area	-5.97729110037162	0.0399332196944319
+DESeq2	Unclassified Anaerolineaceae	Coal Mining Area	-8.05712204603543	7.44694418617501e-05
+DESeq2	Unclassified Ardenticatenales	Coal Mining Area	-6.99713612201036	0.0076996018049737
+DESeq2	Unclassified NB1-j	Coal Mining Area	-6.66294736196519	0.0494325722555889
+DESeq2	Unclassified OM190	Coal Mining Area	-7.39272014663443	0.000569744822748776
+DESeq2	Unclassified PLTA13	Coal Mining Area	-7.57672114314715	9.17912454055036e-05
+DESeq2	Unclassified Pirellulaceae	Coal Mining Area	-21.9316397107359	5.26324361753758e-13
+DESeq2	Unclassified Roseiflexaceae	Coal Mining Area	-9.00025284382963	5.34007862930905e-07
+DESeq2	Unclassified SC-I-84	Coal Mining Area	-21.4991680725836	4.36519748561831e-10
+DESeq2	Unclassified Subgroup 17	Coal Mining Area	-9.12344991565354	2.27470463957905e-08
+LinDA	Unclassified Rokubacteriales	Kings Bay (Ny-Ålesund)	-4.53245288666285	0.00881837174269735
+LinDA	Hyphomicrobium	Coal Mining Area	-3.42408783347979	0.00933263470957566
+LinDA	Solirubrobacter	Coal Mining Area	-3.66730378290004	0.0290193184475819
+LinDA	Unclassified Rhizobiales Incertae Sedis	Coal Mining Area	-4.78356702866582	0.00552798833122239

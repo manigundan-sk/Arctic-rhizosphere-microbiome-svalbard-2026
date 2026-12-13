@@ -1,0 +1,20 @@
+Sample	Sample_ID	Sample_Name	Place	Location	Ecosystem	Sample_type	Plant_species	Plant_genus	Latitude	Longitude	Reads	Observed_ASVs
+S1	S1	S1R1	Kingsbay, Ny-Alesund	Kings Bay (Ny-Ålesund)	Terrestrial	Rhizosphere soil	Saxifraga oppositifolia	Saxifraga	78°55'34.5"	11°56'05.3"	17187	235
+S4	S4	S4R1	Kingsbay, Ny-Alesund	Kings Bay (Ny-Ålesund)	Terrestrial	Rhizosphere soil	Saxifraga cespitosa	Saxifraga	78°55'26.2"	11°55'56.3"	6288	73
+S5	S5	S5R1	Kingsbay, Ny-Alesund	Kings Bay (Ny-Ålesund)	Terrestrial	Rhizosphere soil	Dryas integrifolia	Dryas	78°55'28.2"	11°55'55.4"	8139	98
+S6	S6	S6R1	Kingsbay, Ny-Alesund	Kings Bay (Ny-Ålesund)	Terrestrial	Rhizosphere soil	Cardamine pratensis	Cardamine	78°55'27.1"	11°55'53.5"	20488	253
+S7	S7	S7	Gruvebadet atmospheric lab, Ny-Alesund	Gruvebadet Atmospheric Lab	Terrestrial	Rhizosphere soil	Dryas octopetala	Dryas	78°55'04.3"	11°53'38.8"	31299	400
+S8	S8	S8	Gruvebadet atmospheric lab, Ny-Alesund	Gruvebadet Atmospheric Lab	Terrestrial	Rhizosphere soil	Silene acaulis	Silene	78°55'08.1"	11°53'36.9"	22768	353
+S10	S10	S10	Gruvebadet atmospheric lab, Ny-Alesund	Gruvebadet Atmospheric Lab	Terrestrial	Rhizosphere soil	Draba alpina	Draba	78°55'02.3"	11°53'40.4"	26359	294
+S12	S12	S12	Gruvebadet atmospheric lab, Ny-Alesund	Gruvebadet Atmospheric Lab	Terrestrial	Rhizosphere soil	Oxyria digyna	Oxyria	78°55'03.1"	11°53'39.5"	13441	164
+S13	S13	S13	Ny-Alesund Airport, Hamnerabben	Airport (Hamnerabben)	Terrestrial	Rhizosphere soil	Dryas octopetala	Dryas	78°55'58.1"	11°50'05.5"	12269	185
+S14	S14	S14	Ny-Alesund Airport, Hamnerabben	Airport (Hamnerabben)	Terrestrial	Rhizosphere soil	Salix polaris	Salix	78°55'58.0"	11°50'01.0"	6617	93
+S15	S15	S15	Ny-Alesund Airport, Hamnerabben	Airport (Hamnerabben)	Terrestrial	Rhizosphere soil	Pedicularis lanata	Pedicularis	78°55'59"	11°49'49.5"	25846	345
+S16	S16	S16	Ny-Alesund Airport, Hamnerabben	Airport (Hamnerabben)	Terrestrial	Rhizosphere soil	Oxyria digyna	Oxyria	78°55'59.5"	11°49'48.4"	43447	469
+S17	S17	S17	Ny-Alesund Airport, Hamnerabben	Airport (Hamnerabben)	Terrestrial	Rhizosphere soil	Saxifraga oppositifolia	Saxifraga	78°55'59.1"	11°49'47.6"	7643	121
+S18	S18	S18	Ny-Alesund Airport, Hamnerabben	Airport (Hamnerabben)	Terrestrial	Rhizosphere soil	Salix reticulata	Salix	78°55'58.5"	11°50'05.5"	7497	126
+S20	S20	S20	Coal Mining Area, Ny-Alesund	Coal Mining Area	Terrestrial	Rhizosphere soil	Oxyria digyna	Oxyria	78°54'59.0"	11°57'41.5"	15136	170
+S21	S21	S21	Coal Mining Area, Ny-Alesund	Coal Mining Area	Terrestrial	Rhizosphere soil	Dryas octopetala	Dryas	78°54'47.0"	11°58'43.2"	10571	116
+S22	S22	S22	Coal Mining Area, Ny-Alesund	Coal Mining Area	Terrestrial	Rhizosphere soil	Silene acaulis	Silene	78°54'47.7"	11°58'49.9"	7072	64
+S23	S23	S23	Coal Mining Area, Ny-Alesund	Coal Mining Area	Terrestrial	Rhizosphere soil	Oxyria digyna	Oxyria	78°54'48.0"	11°58'57.5"	3282	36
+S25	S25	S25	Coal Mining Area, Ny-Alesund	Coal Mining Area	Terrestrial	Rhizosphere soil	Braya glabella ssp. purpurascens	Braya	78°54'56.8"	11°57'26.0"	995	14

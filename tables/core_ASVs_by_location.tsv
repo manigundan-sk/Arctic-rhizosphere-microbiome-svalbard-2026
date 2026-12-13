@@ -1,0 +1,162 @@
+ASV_ID	Phylum	Class	Order	Family	Genus_label	Core_in	Core_all_samples	Prevalence_Kings Bay (Ny-Ålesund)	Prevalence_Gruvebadet Atmospheric Lab	Prevalence_Airport (Hamnerabben)	Prevalence_Coal Mining Area	MeanRelAb_pct_Kings Bay (Ny-Ålesund)	MeanRelAb_pct_Gruvebadet Atmospheric Lab	MeanRelAb_pct_Airport (Hamnerabben)	MeanRelAb_pct_Coal Mining Area
+ASV0037	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Ilumatobacter	Airport (Hamnerabben)	FALSE	0	0.25	0.83	0.2	0	0.1982	1.3099	0.074
+ASV0099	Proteobacteria	Gammaproteobacteria	Burkholderiales	Nitrosomonadaceae	IS-44	Airport (Hamnerabben)	FALSE	0.25	0.5	0.83	0	0.0989	0.1209	0.4891	0
+ASV0130	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Unclassified Ilumatobacteraceae	Airport (Hamnerabben)	FALSE	0.25	0.5	0.83	0	0.0574	0.1621	0.3034	0
+ASV0335	Proteobacteria	Alphaproteobacteria	Rhizobiales	Un_classified	Unclassified Rhizobiales	Airport (Hamnerabben)	FALSE	0.25	0.5	0.83	0.2	0.0293	0.0189	0.1474	0.181
+ASV0416	Actinobacteriota	Actinobacteria	Micromonosporales	Micromonosporaceae	Actinoplanes	Airport (Hamnerabben)	FALSE	0	0.5	0.83	0	0	0.0277	0.3387	0
+ASV0430	Proteobacteria	Gammaproteobacteria	Burkholderiales	Nitrosomonadaceae	IS-44	Airport (Hamnerabben)	FALSE	0.25	0.25	0.83	0.2	0.0102	0.0079	0.2104	0.0766
+ASV0682	Acidobacteriota	Blastocatellia	Pyrinomonadales	Pyrinomonadaceae	RB41	Airport (Hamnerabben)	FALSE	0.25	0.5	0.83	0	0.0465	0.0088	0.1072	0
+ASV0830	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Unclassified Hyphomicrobiaceae	Airport (Hamnerabben)	FALSE	0.25	0.5	1	0	0.0061	0.0666	0.0548	0
+ASV0922	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Unclassified Ilumatobacteraceae	Airport (Hamnerabben)	FALSE	0	0	1	0	0	9e-04	0.0724	0
+ASV0004	Proteobacteria	Alphaproteobacteria	Rhizobiales	Xanthobacteraceae	Afipia	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.5	0.6	0.3282	1.0566	0.4161	5.4174
+ASV0022	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab	FALSE	0.5	0.75	0.5	0.6	0.2735	0.4395	0.7628	2.1991
+ASV0019	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab	FALSE	0.5	1	0.67	0	0.2419	0.8984	1.2195	0
+ASV0023	Actinobacteriota	Actinobacteria	Pseudonocardiales	Pseudonocardiaceae	Pseudonocardia	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.5	0.2	0.2062	1.3984	0.422	0.1731
+ASV0033	Chloroflexi	Gitt-GS-136	Un_classified	Un_classified	Unclassified Gitt-GS-136	Gruvebadet Atmospheric Lab	FALSE	0.5	0.75	0.17	0.2	0.8106	0.6715	0.1045	0.296
+ASV0039	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.5	0	0.2062	0.9353	0.4774	0
+ASV0040	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Unclassified Ilumatobacteraceae	Gruvebadet Atmospheric Lab	FALSE	0.5	1	0.33	0.2	0.3754	0.7528	0.1223	0.1903
+ASV0055	Proteobacteria	Alphaproteobacteria	Rhizobiales	Rhizobiales Incertae Sedis	Bauldia	Gruvebadet Atmospheric Lab	FALSE	0.5	0.75	0.33	0	0.5279	0.4656	0.1487	0
+ASV0047	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0.5	0.75	0.5	0.2	0.3622	0.2655	0.3105	0.1863
+ASV0042	Acidobacteriota	Acidobacteriae	Paludibaculum	Un_classified	Unclassified Paludibaculum	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.5	0.2	0.1367	0.4233	0.3181	0.144
+ASV0056	Proteobacteria	Alphaproteobacteria	Rhizobiales	Un_classified	Unclassified Rhizobiales	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.67	0	0.112	0.3726	0.4764	0
+ASV0062	Proteobacteria	Alphaproteobacteria	Rhizobiales	Un_classified	Unclassified Rhizobiales	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.5	0.2	0.1025	0.5027	0.178	0.1532
+ASV0060	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0.2	0	0.6725	0.0632	0.1892
+ASV0059	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.67	0	0	0.5269	0.3894	0
+ASV0064	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Conexibacter	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.33	0.2	0.1091	0.5605	0.1308	0.1116
+ASV0063	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.67	0.2	0.0625	0.297	0.4314	0.0462
+ASV0076	Actinobacteriota	Thermoleophilia	Gaiellales	Gaiellaceae	Gaiella	Gruvebadet Atmospheric Lab	FALSE	0.5	1	0.5	0	0.0891	0.5495	0.1612	0
+ASV0058	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Vicinamibacteraceae	Unclassified Vicinamibacteraceae	Gruvebadet Atmospheric Lab	FALSE	0	1	0.17	0	0	0.7076	0.0859	0
+ASV0127	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.67	0	0.0975	0.4921	0.1851	0
+ASV0054	Acidobacteriota	Blastocatellia	Pyrinomonadales	Pyrinomonadaceae	RB41	Gruvebadet Atmospheric Lab	FALSE	0.5	0.75	0.33	0	0.2185	0.4027	0.1254	0
+ASV0077	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab	FALSE	0	1	0.5	0	0	0.5504	0.1898	0
+ASV0084	Actinobacteriota	Actinobacteria	Propionibacteriales	Nocardioidaceae	Nocardioides	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.67	0	0.1135	0.3519	0.2626	0
+ASV0098	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	CL500-29 marine group	Gruvebadet Atmospheric Lab	FALSE	0.5	1	0.17	0	0.2639	0.398	0.0269	0
+ASV0073	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0.2	0	0.3303	0.1527	0.1771
+ASV0207	Proteobacteria	Alphaproteobacteria	Rhizobiales	Un_classified	Unclassified Rhizobiales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.67	0	0	0.1775	0.4809	0
+ASV0152	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Unclassified Gemmatimonadaceae	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0	0	0	0.6121	0	0
+ASV0123	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Ellin6055	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.17	0.2	0.1847	0.2451	0.0361	0.111
+ASV0103	Actinobacteriota	Actinobacteria	Micromonosporales	Micromonosporaceae	Luedemannella	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.4453	0.1163	0
+ASV0097	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.5	0.2	0.0512	0.303	0.1098	0.0885
+ASV0180	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.5	0.2	0.0903	0.1014	0.2616	0.0912
+ASV0132	Proteobacteria	Alphaproteobacteria	Rhizobiales	Rhizobiaceae	Pseudaminobacter	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.17	0	0.1013	0.4179	0.0249	0
+ASV0113	Chloroflexi	Dehalococcoidia	S085	Un_classified	Unclassified S085	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.5	0	0	0.2748	0.2578	0
+ASV0162	Acidobacteriota	Blastocatellia	Pyrinomonadales	Pyrinomonadaceae	RB41	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.67	0.2	0.0183	0.2093	0.2648	0.0317
+ASV0129	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.33	0	0.0553	0.3956	0.0658	0
+ASV0165	Actinobacteriota	Thermoleophilia	Gaiellales	Un_classified	Unclassified Gaiellales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.4578	0.0421	0
+ASV0115	Chloroflexi	Anaerolineae	Anaerolineales	Anaerolineaceae	Unclassified Anaerolineaceae	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.4093	0.0894	0
+ASV0096	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.3513	0.1457	0
+ASV0142	Actinobacteriota	Acidimicrobiia	IMCC26256	Un_classified	Unclassified IMCC26256	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.67	0	0	0.177	0.3181	0
+ASV0095	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Ellin6055	Gruvebadet Atmospheric Lab	FALSE	0	1	0.33	0.2	0	0.3148	0.1198	0.0529
+ASV0166	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Ellin6055	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.5	0.2	0	0.1246	0.319	0.0423
+ASV0137	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.5	0	0.0635	0.2019	0.2143	0
+ASV0263	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.17	0	0.1033	0.2695	0.1058	0
+ASV0135	Actinobacteriota	Actinobacteria	Pseudonocardiales	Pseudonocardiaceae	Pseudonocardia	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0.2	0	0.3532	0.0174	0.107
+ASV0321	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab	FALSE	0	1	0.33	0	0	0.1655	0.3057	0
+ASV0102	Actinobacteriota	Acidimicrobiia	Microtrichales	Un_classified	Unclassified Microtrichales	Gruvebadet Atmospheric Lab	FALSE	0.5	0.75	0.5	0	0.1089	0.2287	0.1315	0
+ASV0119	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Pedomicrobium	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.2622	0.1906	0
+ASV0315	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.2059	0.2442	0
+ASV0318	Actinobacteriota	Thermoleophilia	Gaiellales	Un_classified	Unclassified Gaiellales	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.33	0	0.0044	0.3991	0.0457	0
+ASV0153	Actinobacteriota	Acidimicrobiia	Actinomarinales	Un_classified	Unclassified Actinomarinales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.5	0	0	0.2373	0.1943	0
+ASV0171	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab	FALSE	0	1	0.5	0	0	0.2692	0.1479	0
+ASV0147	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0.2	0	0.2206	0.0975	0.0927
+ASV0205	Acidobacteriota	Blastocatellia	Blastocatellales	Blastocatellaceae	Unclassified Blastocatellaceae	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.17	0	0.0422	0.2878	0.0761	0
+ASV0215	Proteobacteria	Gammaproteobacteria	Burkholderiales	Nitrosomonadaceae	IS-44	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.5	0	0.0436	0.1575	0.1943	0
+ASV0251	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.5	0.4	0.0183	0.1282	0.0847	0.1577
+ASV0238	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.67	0.2	0.0087	0.1402	0.2066	0.0264
+ASV0134	Actinobacteriota	Acidimicrobiia	IMCC26256	Un_classified	Unclassified IMCC26256	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.5	0	0	0.2381	0.1306	0
+ASV0193	Acidobacteriota	Vicinamibacteria	Subgroup 17	Un_classified	Unclassified Subgroup 17	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.2655	0.0888	0
+ASV0241	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Pedomicrobium	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.67	0.2	0.016	0.1123	0.1439	0.0806
+ASV0167	Actinobacteriota	MB-A2-108	Un_classified	Un_classified	Unclassified MB-A2-108	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.2132	0.1197	0
+ASV0284	Actinobacteriota	Thermoleophilia	Gaiellales	Un_classified	Unclassified Gaiellales	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.33	0	0.0262	0.1079	0.193	0
+ASV0403	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.306	0.0193	0
+ASV0221	Actinobacteriota	Actinobacteria	Pseudonocardiales	Pseudonocardiaceae	Pseudonocardia	Gruvebadet Atmospheric Lab	FALSE	0	1	0.17	0.2	0	0.2473	0.02	0.0529
+ASV0177	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.1992	0.1137	0
+ASV0078	Planctomycetota	Phycisphaerae	Tepidisphaerales	WD2101 soil group	Unclassified WD2101 soil group	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0.2	0	0.123	0.0615	0.1219
+ASV0388	Acidobacteriota	Blastocatellia	11-24	Un_classified	Unclassified 11-24	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.67	0	0	0.1514	0.1377	0
+ASV0387	Actinobacteriota	Actinobacteria	Micromonosporales	Micromonosporaceae	Actinoplanes	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0	0	0	0.2802	0	0
+ASV0298	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.2562	0.0213	0
+ASV0222	Acidobacteriota	Vicinamibacteria	Subgroup 17	Un_classified	Unclassified Subgroup 17	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.1143	0.158	0
+ASV0329	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Unclassified Ilumatobacteraceae	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.2012	0.0535	0
+ASV0352	Planctomycetota	Planctomycetes	Pirellulales	Pirellulaceae	Pirellula	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.1229	0.1307	0
+ASV0265	Proteobacteria	Gammaproteobacteria	Nitrosococcales	Nitrosococcaceae	wb1-P19	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.1899	0.0633	0
+ASV0544	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.5	0	0	0.1685	0.0724	0
+ASV0399	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.2067	0.031	0
+ASV0371	Actinobacteriota	Thermoleophilia	Gaiellales	Un_classified	Unclassified Gaiellales	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0	0	0	0.2187	0	0
+ASV0600	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.33	0	0.0873	0.0838	0.047	0
+ASV0468	Proteobacteria	Alphaproteobacteria	Rhizobiales	Rhizobiales Incertae Sedis	Nordella	Gruvebadet Atmospheric Lab	FALSE	0	1	0.5	0	0	0.1202	0.0841	0
+ASV0322	Planctomycetota	Planctomycetes	Gemmatales	Gemmataceae	Unclassified Gemmataceae	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.17	0	0	0.1627	0.0272	0
+ASV0467	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Vicinamibacteraceae	Unclassified Vicinamibacteraceae	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.33	0.2	0.0293	0.1099	0.014	0.0211
+ASV0485	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.33	0	0.0567	0.0659	0.0296	0
+ASV0684	Actinobacteriota	Actinobacteria	Corynebacteriales	Mycobacteriaceae	Mycobacterium	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.67	0	0.0049	0.0356	0.1046	0
+ASV0649	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab	FALSE	0.25	1	0.5	0	0.0145	0.0859	0.0436	0
+ASV0630	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0.33	0	0	0.1138	0.021	0
+ASV0881	Proteobacteria	Alphaproteobacteria	Rhizobiales	Un_classified	Unclassified Rhizobiales	Gruvebadet Atmospheric Lab	FALSE	0.25	0.75	0.67	0	0.0058	0.0193	0.048	0
+ASV0903	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Unclassified Solirubrobacteraceae	Gruvebadet Atmospheric Lab	FALSE	0	1	0.33	0	0	0.0524	0.0073	0
+ASV0966	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Conexibacter	Gruvebadet Atmospheric Lab	FALSE	0	0.75	0	0	0	0.0534	0.0014	0
+ASV0001	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0.4	0.2546	2.8849	3.9129	1.4811
+ASV0009	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0	1	1	0.2	0	1.3081	2.7588	0.2326
+ASV0008	Acidobacteriota	Blastocatellia	Pyrinomonadales	Pyrinomonadaceae	RB41	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	1	0.2	0.4188	1.1627	2.4452	0.2352
+ASV0016	Actinobacteriota	Acidimicrobiia	IMCC26256	Un_classified	Unclassified IMCC26256	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0.6	0.3697	0.5702	0.8258	1.7736
+ASV0018	Verrucomicrobiota	Verrucomicrobiae	Chthoniobacterales	Chthoniobacteraceae	Candidatus Udaeobacter	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	0.75	0.83	0.6	0.2709	0.7892	1.2339	1.0305
+ASV0012	Actinobacteriota	Actinobacteria	Frankiales	Nakamurellaceae	Nakamurella	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	0.75	1	0.2	1.0717	0.5446	1.4139	0.218
+ASV0017	Nitrospirota	Nitrospiria	Nitrospirales	Nitrospiraceae	Nitrospira	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0.2	0.1862	0.7056	1.4417	0.2114
+ASV0014	Actinobacteriota	Actinobacteria	Propionibacteriales	Propionibacteriaceae	Phytoactinopolyspora	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	0.83	0.2	0.0349	1.5938	0.7255	0.1652
+ASV0021	Proteobacteria	Alphaproteobacteria	Rhizobiales	Rhodomicrobiaceae	Rhodomicrobium	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	1	0.2	0.1535	1.123	1.0026	0.074
+ASV0020	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Hyphomicrobium	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	1	0.2	0.6902	0.5029	0.898	0.1295
+ASV0025	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0.2	0.1193	0.619	1.2524	0.2101
+ASV0028	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	0.83	0	0.1269	1.0457	0.8956	0
+ASV0029	Methylomirabilota	Methylomirabilia	Rokubacteriales	Un_classified	Unclassified Rokubacteriales	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	1	0.2	0.0972	0.5848	1.153	0.1041
+ASV0027	Proteobacteria	Gammaproteobacteria	Burkholderiales	Sutterellaceae	Unclassified Sutterellaceae	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0	0.1586	0.9045	0.8454	0
+ASV0038	Chloroflexi	Gitt-GS-136	Un_classified	Un_classified	Unclassified Gitt-GS-136	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0.4	0.0927	0.6628	0.6656	0.3818
+ASV0035	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	0.75	1	0.2	0.0964	0.3706	0.9899	0.1123
+ASV0049	Proteobacteria	Gammaproteobacteria	Burkholderiales	Nitrosomonadaceae	Ellin6067	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	0.83	0.2	0.4623	0.4891	0.4148	0.1414
+ASV0046	Actinobacteriota	Thermoleophilia	Solirubrobacterales	67-14	Unclassified 67-14	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0	0.0988	0.5951	0.6539	0
+ASV0066	Acidobacteriota	Blastocatellia	Pyrinomonadales	Pyrinomonadaceae	RB41	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0	0.011	0.3745	0.9277	0
+ASV0086	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Un_classified	Unclassified Vicinamibacterales	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	0.75	0.83	0.2	0.155	0.0554	0.9835	0.0119
+ASV0069	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	1	0.2	0.1324	0.3049	0.618	0.1163
+ASV0125	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Pedomicrobium	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	0.83	0.4	0.1838	0.2741	0.2908	0.4017
+ASV0067	Actinobacteriota	Thermoleophilia	Gaiellales	Un_classified	Unclassified Gaiellales	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0	1	0.83	0.2	0	0.4289	0.3971	0.2986
+ASV0053	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.5	1	0.83	0	0.1605	0.4226	0.508	0
+ASV0211	Chloroflexi	KD4-96	Un_classified	Un_classified	Unclassified KD4-96	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0	1	0.83	0	0.0012	0.0729	0.6864	0
+ASV0079	Actinobacteriota	Thermoleophilia	Gaiellales	Un_classified	Unclassified Gaiellales	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	1	0.83	0.2	0.0757	0.3459	0.2983	0.0246
+ASV0161	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Pedomicrobium	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.25	0.75	0.83	0	0.0713	0.1894	0.2315	0
+ASV0342	Proteobacteria	Gammaproteobacteria	Burkholderiales	Nitrosomonadaceae	Ellin6067	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0	0.75	0.83	0	0	0.068	0.2284	0
+ASV0442	Chloroflexi	Gitt-GS-136	Un_classified	Un_classified	Unclassified Gitt-GS-136	Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0	0.75	0.83	0	0	0.0781	0.1991	0
+ASV0024	Actinobacteriota	Actinobacteria	Micrococcales	Intrasporangiaceae	Oryzihumus	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0.2	3.8881	0	0	0.2894
+ASV0051	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingomonas	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.25	0.17	0.4	0.9049	0.1337	0.0142	1.8507
+ASV0068	Nitrospirota	Nitrospiria	Nitrospirales	Nitrospiraceae	Nitrospira	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.25	0	0.4	1.3046	0.0673	0	1.3045
+ASV0011	Actinobacteriota	Actinobacteria	Frankiales	Nakamurellaceae	Nakamurella	Kings Bay (Ny-Ålesund)	FALSE	1	0.25	0.17	0.4	1.8247	0.0736	0.0666	0.3972
+ASV0043	Actinobacteriota	Actinobacteria	Micrococcales	Intrasporangiaceae	Oryzihumus	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.25	0.17	0.2	1.4495	0.0359	0.0065	0.2141
+ASV0044	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Unclassified Ilumatobacteraceae	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.25	0.5	0.2	0.5913	0.2314	0.5438	0.2735
+ASV0226	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Unclassified Ilumatobacteraceae	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0	1.1463	0	0	0
+ASV0112	Chloroflexi	Anaerolineae	SBR1031	A4b	Unclassified A4b	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.25	0.17	0	0.8523	0.0806	0.1461	0
+ASV0473	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0	0.6421	0	0	0
+ASV0405	Proteobacteria	Alphaproteobacteria	Rhizobiales	Devosiaceae	Devosia	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0	0.6255	0	0	0
+ASV0174	Proteobacteria	Alphaproteobacteria	Micropepsales	Micropepsaceae	Unclassified Micropepsaceae	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.5	0.17	0.2	0.3348	0.0831	0.0288	0.0621
+ASV0415	Actinobacteriota	Actinobacteria	Micrococcales	Intrasporangiaceae	Oryzihumus	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0.2	0.4531	0	0	0.0291
+ASV0312	Firmicutes	Clostridia	Eubacteriales	Eubacteriaceae	Acetobacterium	Kings Bay (Ny-Ålesund)	FALSE	1	0.25	0	0	0.4608	0.0104	0	0
+ASV0170	Proteobacteria	Alphaproteobacteria	Rhizobiales	Hyphomicrobiaceae	Pedomicrobium	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0.17	0	0.3954	0	0.0613	0
+ASV0209	Actinobacteriota	Thermoleophilia	Gaiellales	Gaiellaceae	Gaiella	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.25	0.33	0	0.3365	0.0455	0.0535	0
+ASV0191	Planctomycetota	Planctomycetes	Pirellulales	Pirellulaceae	Pir4 lineage	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0	0.4338	0	0	0
+ASV0271	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	CL500-29 marine group	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.5	0.33	0	0.1622	0.1038	0.0816	0
+ASV0418	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	Ilumatobacter	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0.2	0.2185	0	0	0.0978
+ASV0449	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingomonas	Kings Bay (Ny-Ålesund)	FALSE	0.75	0.5	0.17	0.2	0.1179	0.0542	0.1089	0.0079
+ASV0528	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	CL500-29 marine group	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0	0.2617	0	0	0
+ASV0482	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	Vicinamibacteraceae	Unclassified Vicinamibacteraceae	Kings Bay (Ny-Ålesund)	FALSE	0.75	0	0	0	0.2246	0	0	0
+ASV0005	Actinobacteriota	Actinobacteria	Micrococcales	Intrasporangiaceae	Oryzihumus	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	1	0.67	0.6	2.0011	1.3383	0.7134	5.5482
+ASV0010	Actinobacteriota	Actinobacteria	Micrococcales	Micrococcaceae	Pseudarthrobacter	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	1	0.17	0.4	2.7993	0.4098	0.0522	2.5107
+ASV0013	Proteobacteria	Alphaproteobacteria	Rhizobiales	Rhizobiales Incertae Sedis	Unclassified Rhizobiales Incertae Sedis	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	1	0.75	0.5	0.2	2.6531	0.6505	0.2289	0.1837
+ASV0015	Actinobacteriota	Actinobacteria	Micrococcales	Intrasporangiaceae	Oryzihumus	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	0.75	0.67	0.2	1.323	0.5104	0.5539	0.8813
+ASV0030	Actinobacteriota	Acidimicrobiia	Microtrichales	Iamiaceae	Iamia	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	1	0.75	0.67	0.2	1.1087	0.4945	0.7681	0.1929
+ASV0031	Actinobacteriota	Thermoleophilia	Solirubrobacterales	Solirubrobacteraceae	Solirubrobacter	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	1	1	0.17	0.2	1.5348	0.5626	0.0497	0.1136
+ASV0048	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Ellin6055	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	1	0.17	0.2	0.7836	0.5442	0.0215	0.0819
+ASV0052	Actinobacteriota	Actinobacteria	Propionibacteriales	Nocardioidaceae	Marmoricola	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	1	0.75	0.17	0.2	0.8352	0.1625	0.0689	0.1691
+ASV0169	Actinobacteriota	Actinobacteria	Micrococcales	Intrasporangiaceae	Oryzihumus	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	0.75	0.33	0.4	0.1836	0.0831	0.2898	0.6219
+ASV0110	Actinobacteriota	Acidimicrobiia	IMCC26256	Un_classified	Unclassified IMCC26256	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	1	0.67	0.2	0.2545	0.1576	0.201	0.041
+ASV0451	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingomonas	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab	FALSE	0.75	0.75	0.17	0.2	0.2121	0.0806	0.0911	0.0092
+ASV0002	Proteobacteria	Alphaproteobacteria	Rhizobiales	Rhizobiales Incertae Sedis	Unclassified Rhizobiales Incertae Sedis	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.75	1	1	0.2	0.9039	1.3681	2.7259	0.4096
+ASV0003	Firmicutes	Clostridia	Clostridiales	Clostridiaceae	Clostridium sensu stricto 13	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	TRUE	1	1	1	0.4	3.6146	0.8376	0.4742	0.2476
+ASV0007	Proteobacteria	Alphaproteobacteria	Rhizobiales	Xanthobacteraceae	Rhodoplanes	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	TRUE	0.75	1	1	0.6	0.8962	0.8683	1.7052	0.8505
+ASV0026	Proteobacteria	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Ellin6055	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.75	0.75	1	0.2	1.4812	0.349	1.2816	0.1916
+ASV0683	Proteobacteria	Alphaproteobacteria	Rhizobiales	Un_classified	Unclassified Rhizobiales	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab & Airport (Hamnerabben)	FALSE	0.75	1	0.83	0.2	0.0393	0.0259	0.0919	0.0053
+ASV0006	Actinobacteriota	Acidimicrobiia	Microtrichales	Ilumatobacteraceae	CL500-29 marine group	Kings Bay (Ny-Ålesund) & Gruvebadet Atmospheric Lab & Airport (Hamnerabben) & Coal Mining Area	TRUE	0.75	1	1	0.8	1.5387	0.8388	0.9447	1.9842

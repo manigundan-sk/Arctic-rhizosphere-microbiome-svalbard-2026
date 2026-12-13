@@ -1,0 +1,1175 @@
+Sample	Reads	ASVs	Location
+S1	1	1.00000000000004	Kings Bay (Ny-Ålesund)
+S1	251	120.923557527359	Kings Bay (Ny-Ålesund)
+S1	501	159.865142915225	Kings Bay (Ny-Ålesund)
+S1	751	178.898005941773	Kings Bay (Ny-Ålesund)
+S1	1001	189.98499532832	Kings Bay (Ny-Ålesund)
+S1	1251	197.198466158379	Kings Bay (Ny-Ålesund)
+S1	1501	202.271928602802	Kings Bay (Ny-Ålesund)
+S1	1751	206.051045165544	Kings Bay (Ny-Ålesund)
+S1	2001	208.991017581797	Kings Bay (Ny-Ålesund)
+S1	2251	211.356239797233	Kings Bay (Ny-Ålesund)
+S1	2501	213.309953753192	Kings Bay (Ny-Ålesund)
+S1	2751	214.958147222219	Kings Bay (Ny-Ålesund)
+S1	3001	216.372598485954	Kings Bay (Ny-Ålesund)
+S1	3251	217.603692403832	Kings Bay (Ny-Ålesund)
+S1	3501	218.687903177374	Kings Bay (Ny-Ålesund)
+S1	3751	219.652348659529	Kings Bay (Ny-Ålesund)
+S1	4001	220.517663825604	Kings Bay (Ny-Ålesund)
+S1	4251	221.299871818578	Kings Bay (Ny-Ålesund)
+S1	4501	222.011636846853	Kings Bay (Ny-Ålesund)
+S1	4751	222.663124510695	Kings Bay (Ny-Ålesund)
+S1	5001	223.262606190285	Kings Bay (Ny-Ålesund)
+S1	5251	223.816892579027	Kings Bay (Ny-Ålesund)
+S1	5501	224.331650671029	Kings Bay (Ny-Ålesund)
+S1	5751	224.811639648178	Kings Bay (Ny-Ålesund)
+S1	6001	225.260889274289	Kings Bay (Ny-Ålesund)
+S1	6251	225.682836818491	Kings Bay (Ny-Ålesund)
+S1	6501	226.080433571806	Kings Bay (Ny-Ålesund)
+S1	6751	226.456228727629	Kings Bay (Ny-Ålesund)
+S1	7001	226.812436167225	Kings Bay (Ny-Ålesund)
+S1	7251	227.150988165192	Kings Bay (Ny-Ålesund)
+S1	7501	227.473578963188	Kings Bay (Ny-Ålesund)
+S1	7751	227.78170040924	Kings Bay (Ny-Ålesund)
+S1	8001	228.076671320087	Kings Bay (Ny-Ålesund)
+S1	8251	228.359661833224	Kings Bay (Ny-Ålesund)
+S1	8501	228.631713726861	Kings Bay (Ny-Ålesund)
+S1	8751	228.893757471331	Kings Bay (Ny-Ålesund)
+S1	9001	229.14662661348	Kings Bay (Ny-Ålesund)
+S1	9251	229.391069972153	Kings Bay (Ny-Ålesund)
+S1	9501	229.62776202675	Kings Bay (Ny-Ålesund)
+S1	9751	229.857311807437	Kings Bay (Ny-Ålesund)
+S1	10001	230.080270536315	Kings Bay (Ny-Ålesund)
+S1	10251	230.29713822305	Kings Bay (Ny-Ålesund)
+S1	10501	230.508369381145	Kings Bay (Ny-Ålesund)
+S1	10751	230.714378001787	Kings Bay (Ny-Ålesund)
+S1	11001	230.915541897682	Kings Bay (Ny-Ålesund)
+S1	11251	231.112206510445	Kings Bay (Ny-Ålesund)
+S1	11501	231.304688258769	Kings Bay (Ny-Ålesund)
+S1	11751	231.493277491986	Kings Bay (Ny-Ålesund)
+S1	12001	231.678241102842	Kings Bay (Ny-Ålesund)
+S1	12251	231.859824844669	Kings Bay (Ny-Ålesund)
+S1	12501	232.038255390785	Kings Bay (Ny-Ålesund)
+S1	12751	232.213742168189	Kings Bay (Ny-Ålesund)
+S1	13001	232.386478992568	Kings Bay (Ny-Ålesund)
+S1	13251	232.556645527497	Kings Bay (Ny-Ålesund)
+S1	13501	232.724408587448	Kings Bay (Ny-Ålesund)
+S1	13751	232.889923301271	Kings Bay (Ny-Ålesund)
+S1	14001	233.0533341505	Kings Bay (Ny-Ålesund)
+S1	14251	233.214775894951	Kings Bay (Ny-Ålesund)
+S1	14501	233.374374396296	Kings Bay (Ny-Ålesund)
+S1	14751	233.532247349053	Kings Bay (Ny-Ålesund)
+S1	15001	233.68850492731	Kings Bay (Ny-Ålesund)
+S1	15251	233.843250354464	Kings Bay (Ny-Ålesund)
+S1	15501	233.996580402604	Kings Bay (Ny-Ålesund)
+S1	15751	234.148585827442	Kings Bay (Ny-Ålesund)
+S1	16001	234.29935174416	Kings Bay (Ny-Ålesund)
+S1	16251	234.448957949202	Kings Bay (Ny-Ålesund)
+S1	16501	234.597479192547	Kings Bay (Ny-Ålesund)
+S1	16751	234.744985404829	Kings Bay (Ny-Ålesund)
+S1	17001	234.891541883341	Kings Bay (Ny-Ålesund)
+S1	17187	235	Kings Bay (Ny-Ålesund)
+S10	1	1.00000000000019	Gruvebadet Atmospheric Lab
+S10	251	132.150546719351	Gruvebadet Atmospheric Lab
+S10	501	182.181028298593	Gruvebadet Atmospheric Lab
+S10	751	209.322820202461	Gruvebadet Atmospheric Lab
+S10	1001	226.32645981149	Gruvebadet Atmospheric Lab
+S10	1251	237.854474163531	Gruvebadet Atmospheric Lab
+S10	1501	246.094237634098	Gruvebadet Atmospheric Lab
+S10	1751	252.223957211752	Gruvebadet Atmospheric Lab
+S10	2001	256.933922618259	Gruvebadet Atmospheric Lab
+S10	2251	260.652561186072	Gruvebadet Atmospheric Lab
+S10	2501	263.65761308026	Gruvebadet Atmospheric Lab
+S10	2751	266.135554072623	Gruvebadet Atmospheric Lab
+S10	3001	268.215307209484	Gruvebadet Atmospheric Lab
+S10	3251	269.988268924182	Gruvebadet Atmospheric Lab
+S10	3501	271.520661245524	Gruvebadet Atmospheric Lab
+S10	3751	272.861397284706	Gruvebadet Atmospheric Lab
+S10	4001	274.047229701285	Gruvebadet Atmospheric Lab
+S10	4251	275.106203129538	Gruvebadet Atmospheric Lab
+S10	4501	276.060019286661	Gruvebadet Atmospheric Lab
+S10	4751	276.925688326193	Gruvebadet Atmospheric Lab
+S10	5001	277.716701661186	Gruvebadet Atmospheric Lab
+S10	5251	278.443877826929	Gruvebadet Atmospheric Lab
+S10	5501	279.115981100134	Gruvebadet Atmospheric Lab
+S10	5751	279.740179721234	Gruvebadet Atmospheric Lab
+S10	6001	280.322389301196	Gruvebadet Atmospheric Lab
+S10	6251	280.867532980073	Gruvebadet Atmospheric Lab
+S10	6501	281.379740510193	Gruvebadet Atmospheric Lab
+S10	6751	281.862502041823	Gruvebadet Atmospheric Lab
+S10	7001	282.318787972618	Gruvebadet Atmospheric Lab
+S10	7251	282.75114313449	Gruvebadet Atmospheric Lab
+S10	7501	283.161761401689	Gruvebadet Atmospheric Lab
+S10	7751	283.552545238526	Gruvebadet Atmospheric Lab
+S10	8001	283.925153571823	Gruvebadet Atmospheric Lab
+S10	8251	284.281040543906	Gruvebadet Atmospheric Lab
+S10	8501	284.621487093353	Gruvebadet Atmospheric Lab
+S10	8751	284.947626854492	Gruvebadet Atmospheric Lab
+S10	9001	285.260467528987	Gruvebadet Atmospheric Lab
+S10	9251	285.560908624697	Gruvebadet Atmospheric Lab
+S10	9501	285.84975626295	Gruvebadet Atmospheric Lab
+S10	9751	286.127735604827	Gruvebadet Atmospheric Lab
+S10	10001	286.395501333784	Gruvebadet Atmospheric Lab
+S10	10251	286.653646541978	Gruvebadet Atmospheric Lab
+S10	10501	286.902710298447	Gruvebadet Atmospheric Lab
+S10	10751	287.143184123719	Gruvebadet Atmospheric Lab
+S10	11001	287.375517551383	Gruvebadet Atmospheric Lab
+S10	11251	287.600122925115	Gruvebadet Atmospheric Lab
+S10	11501	287.817379551174	Gruvebadet Atmospheric Lab
+S10	11751	288.027637305979	Gruvebadet Atmospheric Lab
+S10	12001	288.23121978011	Gruvebadet Atmospheric Lab
+S10	12251	288.428427027573	Gruvebadet Atmospheric Lab
+S10	12501	288.619537976008	Gruvebadet Atmospheric Lab
+S10	12751	288.8048125461	Gruvebadet Atmospheric Lab
+S10	13001	288.984493519673	Gruvebadet Atmospheric Lab
+S10	13251	289.158808190181	Gruvebadet Atmospheric Lab
+S10	13501	289.327969824285	Gruvebadet Atmospheric Lab
+S10	13751	289.492178958904	Gruvebadet Atmospheric Lab
+S10	14001	289.651624554306	Gruvebadet Atmospheric Lab
+S10	14251	289.806485021102	Gruvebadet Atmospheric Lab
+S10	14501	289.956929136653	Gruvebadet Atmospheric Lab
+S10	14751	290.103116863805	Gruvebadet Atmospheric Lab
+S10	15001	290.245200083808	Gruvebadet Atmospheric Lab
+S10	15251	290.383323252714	Gruvebadet Atmospheric Lab
+S10	15501	290.517623990614	Gruvebadet Atmospheric Lab
+S10	15751	290.648233610826	Gruvebadet Atmospheric Lab
+S10	16001	290.775277595663	Gruvebadet Atmospheric Lab
+S10	16251	290.898876024831	Gruvebadet Atmospheric Lab
+S10	16501	291.01914396119	Gruvebadet Atmospheric Lab
+S10	16751	291.136191798699	Gruvebadet Atmospheric Lab
+S10	17001	291.250125576342	Gruvebadet Atmospheric Lab
+S10	17251	291.361047261626	Gruvebadet Atmospheric Lab
+S10	17501	291.469055006598	Gruvebadet Atmospheric Lab
+S10	17751	291.574243379494	Gruvebadet Atmospheric Lab
+S10	18001	291.676703574125	Gruvebadet Atmospheric Lab
+S10	18251	291.776523599408	Gruvebadet Atmospheric Lab
+S10	18501	291.87378845106	Gruvebadet Atmospheric Lab
+S10	18751	291.968580266941	Gruvebadet Atmospheric Lab
+S10	19001	292.060978467979	Gruvebadet Atmospheric Lab
+S10	19251	292.151059885892	Gruvebadet Atmospheric Lab
+S10	19501	292.238898878942	Gruvebadet Atmospheric Lab
+S10	19751	292.32456743705	Gruvebadet Atmospheric Lab
+S10	20001	292.408135277174	Gruvebadet Atmospheric Lab
+S10	20251	292.489669929889	Gruvebadet Atmospheric Lab
+S10	20501	292.569236818058	Gruvebadet Atmospheric Lab
+S10	20751	292.646899328358	Gruvebadet Atmospheric Lab
+S10	21001	292.72271887628	Gruvebadet Atmospheric Lab
+S10	21251	292.796754965299	Gruvebadet Atmospheric Lab
+S10	21501	292.869065240744	Gruvebadet Atmospheric Lab
+S10	21751	292.939705538838	Gruvebadet Atmospheric Lab
+S10	22001	293.008729931461	Gruvebadet Atmospheric Lab
+S10	22251	293.076190766962	Gruvebadet Atmospheric Lab
+S10	22501	293.142138707409	Gruvebadet Atmospheric Lab
+S10	22751	293.206622762672	Gruvebadet Atmospheric Lab
+S10	23001	293.26969032157	Gruvebadet Atmospheric Lab
+S10	23251	293.331387180427	Gruvebadet Atmospheric Lab
+S10	23501	293.391757569209	Gruvebadet Atmospheric Lab
+S10	23751	293.45084417557	Gruvebadet Atmospheric Lab
+S10	24001	293.508688166887	Gruvebadet Atmospheric Lab
+S10	24251	293.565329210592	Gruvebadet Atmospheric Lab
+S10	24501	293.620805492868	Gruvebadet Atmospheric Lab
+S10	24751	293.67515373592	Gruvebadet Atmospheric Lab
+S10	25001	293.728409213931	Gruvebadet Atmospheric Lab
+S10	25251	293.780605767834	Gruvebadet Atmospheric Lab
+S10	25501	293.831775819011	Gruvebadet Atmospheric Lab
+S10	25751	293.881950382029	Gruvebadet Atmospheric Lab
+S10	26001	293.931159076494	Gruvebadet Atmospheric Lab
+S10	26251	293.979430138127	Gruvebadet Atmospheric Lab
+S10	26359	294	Gruvebadet Atmospheric Lab
+S12	1	0.999999999999866	Gruvebadet Atmospheric Lab
+S12	251	104.685360416455	Gruvebadet Atmospheric Lab
+S12	501	129.967615050329	Gruvebadet Atmospheric Lab
+S12	751	140.358807505449	Gruvebadet Atmospheric Lab
+S12	1001	145.810595935881	Gruvebadet Atmospheric Lab
+S12	1251	149.152827690546	Gruvebadet Atmospheric Lab
+S12	1501	151.44004791861	Gruvebadet Atmospheric Lab
+S12	1751	153.134216304352	Gruvebadet Atmospheric Lab
+S12	2001	154.461871351643	Gruvebadet Atmospheric Lab
+S12	2251	155.544487764015	Gruvebadet Atmospheric Lab
+S12	2501	156.452399027028	Gruvebadet Atmospheric Lab
+S12	2751	157.229197817949	Gruvebadet Atmospheric Lab
+S12	3001	157.903579560829	Gruvebadet Atmospheric Lab
+S12	3251	158.495443152581	Gruvebadet Atmospheric Lab
+S12	3501	159.019206983305	Gruvebadet Atmospheric Lab
+S12	3751	159.485704631348	Gruvebadet Atmospheric Lab
+S12	4001	159.903321808368	Gruvebadet Atmospheric Lab
+S12	4251	160.278709715822	Gruvebadet Atmospheric Lab
+S12	4501	160.617251604637	Gruvebadet Atmospheric Lab
+S12	4751	160.92337946148	Gruvebadet Atmospheric Lab
+S12	5001	161.200796004232	Gruvebadet Atmospheric Lab
+S12	5251	161.452634598815	Gruvebadet Atmospheric Lab
+S12	5501	161.681577092522	Gruvebadet Atmospheric Lab
+S12	5751	161.889942268726	Gruvebadet Atmospheric Lab
+S12	6001	162.079753273236	Gruvebadet Atmospheric Lab
+S12	6251	162.252789673668	Gruvebadet Atmospheric Lab
+S12	6501	162.41062809756	Gruvebadet Atmospheric Lab
+S12	6751	162.554674265316	Gruvebadet Atmospheric Lab
+S12	7001	162.686188468146	Gruvebadet Atmospheric Lab
+S12	7251	162.806306007769	Gruvebadet Atmospheric Lab
+S12	7501	162.91605373489	Gruvebadet Atmospheric Lab
+S12	7751	163.016363547587	Gruvebadet Atmospheric Lab
+S12	8001	163.108083507343	Gruvebadet Atmospheric Lab
+S12	8251	163.1919870784	Gruvebadet Atmospheric Lab
+S12	8501	163.268780881796	Gruvebadet Atmospheric Lab
+S12	8751	163.339111268209	Gruvebadet Atmospheric Lab
+S12	9001	163.403569947333	Gruvebadet Atmospheric Lab
+S12	9251	163.462698860484	Gruvebadet Atmospheric Lab
+S12	9501	163.516994443707	Gruvebadet Atmospheric Lab
+S12	9751	163.566911398263	Gruvebadet Atmospheric Lab
+S12	10001	163.612866061672	Gruvebadet Atmospheric Lab
+S12	10251	163.655239454024	Gruvebadet Atmospheric Lab
+S12	10501	163.694380059727	Gruvebadet Atmospheric Lab
+S12	10751	163.730606393399	Gruvebadet Atmospheric Lab
+S12	11001	163.764209389422	Gruvebadet Atmospheric Lab
+S12	11251	163.79545464733	Gruvebadet Atmospheric Lab
+S12	11501	163.824584559148	Gruvebadet Atmospheric Lab
+S12	11751	163.851820339914	Gruvebadet Atmospheric Lab
+S12	12001	163.877363978491	Gruvebadet Atmospheric Lab
+S12	12251	163.901400122337	Gruvebadet Atmospheric Lab
+S12	12501	163.924097907028	Gruvebadet Atmospheric Lab
+S12	12751	163.945612738863	Gruvebadet Atmospheric Lab
+S12	13001	163.96608803683	Gruvebadet Atmospheric Lab
+S12	13251	163.985656938455	Gruvebadet Atmospheric Lab
+S12	13441	164	Gruvebadet Atmospheric Lab
+S13	1	0.999999999999993	Airport (Hamnerabben)
+S13	251	110.237794396296	Airport (Hamnerabben)
+S13	501	142.016187340384	Airport (Hamnerabben)
+S13	751	156.271444588846	Airport (Hamnerabben)
+S13	1001	164.027402977015	Airport (Hamnerabben)
+S13	1251	168.790882924586	Airport (Hamnerabben)
+S13	1501	171.977390570664	Airport (Hamnerabben)
+S13	1751	174.24770969476	Airport (Hamnerabben)
+S13	2001	175.944086189705	Airport (Hamnerabben)
+S13	2251	177.258640483904	Airport (Hamnerabben)
+S13	2501	178.306534881898	Airport (Hamnerabben)
+S13	2751	179.160716313658	Airport (Hamnerabben)
+S13	3001	179.869613036588	Airport (Hamnerabben)
+S13	3251	180.466685580141	Airport (Hamnerabben)
+S13	3501	180.975843667241	Airport (Hamnerabben)
+S13	3751	181.414657059971	Airport (Hamnerabben)
+S13	4001	181.796337171638	Airport (Hamnerabben)
+S13	4251	182.131006839501	Airport (Hamnerabben)
+S13	4501	182.426542897914	Airport (Hamnerabben)
+S13	4751	182.689153472295	Airport (Hamnerabben)
+S13	5001	182.923784988889	Airport (Hamnerabben)
+S13	5251	183.134416316427	Airport (Hamnerabben)
+S13	5501	183.324275792045	Airport (Hamnerabben)
+S13	5751	183.496004075445	Airport (Hamnerabben)
+S13	6001	183.65177800764	Airport (Hamnerabben)
+S13	6251	183.793405812656	Airport (Hamnerabben)
+S13	6501	183.922400881941	Airport (Hamnerabben)
+S13	6751	184.040039338751	Airport (Hamnerabben)
+S13	7001	184.147405193789	Airport (Hamnerabben)
+S13	7251	184.245425936627	Airport (Hamnerabben)
+S13	7501	184.334900715837	Airport (Hamnerabben)
+S13	7751	184.416522754696	Airport (Hamnerabben)
+S13	8001	184.490897272149	Airport (Hamnerabben)
+S13	8251	184.558555893174	Airport (Hamnerabben)
+S13	8501	184.619968314069	Airport (Hamnerabben)
+S13	8751	184.675551819151	Airport (Hamnerabben)
+S13	9001	184.725679113946	Airport (Hamnerabben)
+S13	9251	184.770684837343	Airport (Hamnerabben)
+S13	9501	184.810871034859	Airport (Hamnerabben)
+S13	9751	184.846511812206	Airport (Hamnerabben)
+S13	10001	184.877857339136	Airport (Hamnerabben)
+S13	10251	184.905137334931	Airport (Hamnerabben)
+S13	10501	184.928564136904	Airport (Hamnerabben)
+S13	10751	184.948335429817	Airport (Hamnerabben)
+S13	11001	184.964636696045	Airport (Hamnerabben)
+S13	11251	184.977643432265	Airport (Hamnerabben)
+S13	11501	184.987523167749	Airport (Hamnerabben)
+S13	11751	184.99443731111	Airport (Hamnerabben)
+S13	12001	184.99854284618	Airport (Hamnerabben)
+S13	12251	184.999993893029	Airport (Hamnerabben)
+S13	12269	185	Airport (Hamnerabben)
+S14	1	0.99999999999994	Airport (Hamnerabben)
+S14	251	72.1130814468119	Airport (Hamnerabben)
+S14	501	83.0862826456945	Airport (Hamnerabben)
+S14	751	87.0660373723025	Airport (Hamnerabben)
+S14	1001	89.0067277151077	Airport (Hamnerabben)
+S14	1251	90.1316641321763	Airport (Hamnerabben)
+S14	1501	90.859130036072	Airport (Hamnerabben)
+S14	1751	91.36333458285	Airport (Hamnerabben)
+S14	2001	91.7288412978045	Airport (Hamnerabben)
+S14	2251	92.0020114714504	Airport (Hamnerabben)
+S14	2501	92.2107013764557	Airport (Hamnerabben)
+S14	2751	92.3727990823457	Airport (Hamnerabben)
+S14	3001	92.5003625198034	Airport (Hamnerabben)
+S14	3251	92.6018212334879	Airport (Hamnerabben)
+S14	3501	92.6832349224194	Airport (Hamnerabben)
+S14	3751	92.7490527954043	Airport (Hamnerabben)
+S14	4001	92.802591896112	Airport (Hamnerabben)
+S14	4251	92.8463499638636	Airport (Hamnerabben)
+S14	4501	92.8822174335735	Airport (Hamnerabben)
+S14	4751	92.9116260184305	Airport (Hamnerabben)
+S14	5001	92.9356561183461	Airport (Hamnerabben)
+S14	5251	92.9551165217096	Airport (Hamnerabben)
+S14	5501	92.9706047128165	Airport (Hamnerabben)
+S14	5751	92.982553048117	Airport (Hamnerabben)
+S14	6001	92.9912642637196	Airport (Hamnerabben)
+S14	6251	92.9969387214982	Airport (Hamnerabben)
+S14	6501	92.9996951899701	Airport (Hamnerabben)
+S14	6617	93	Airport (Hamnerabben)
+S15	1	0.999999999999953	Airport (Hamnerabben)
+S15	251	147.147172734469	Airport (Hamnerabben)
+S15	501	210.671386434895	Airport (Hamnerabben)
+S15	751	245.412057307063	Airport (Hamnerabben)
+S15	1001	266.748992598259	Airport (Hamnerabben)
+S15	1251	280.920630359311	Airport (Hamnerabben)
+S15	1501	290.886892152515	Airport (Hamnerabben)
+S15	1751	298.210464071296	Airport (Hamnerabben)
+S15	2001	303.785004141862	Airport (Hamnerabben)
+S15	2251	308.153903323554	Airport (Hamnerabben)
+S15	2501	311.663828584276	Airport (Hamnerabben)
+S15	2751	314.544621727227	Airport (Hamnerabben)
+S15	3001	316.953563176181	Airport (Hamnerabben)
+S15	3251	319.001176816671	Airport (Hamnerabben)
+S15	3501	320.766918237927	Airport (Hamnerabben)
+S15	3751	322.309052726585	Airport (Hamnerabben)
+S15	4001	323.671062845936	Airport (Hamnerabben)
+S15	4251	324.8859130468	Airport (Hamnerabben)
+S15	4501	325.978952526847	Airport (Hamnerabben)
+S15	4751	326.969930803341	Airport (Hamnerabben)
+S15	5001	327.874422173528	Airport (Hamnerabben)
+S15	5251	328.704848472678	Airport (Hamnerabben)
+S15	5501	329.471223920128	Airport (Hamnerabben)
+S15	5751	330.181704555928	Airport (Hamnerabben)
+S15	6001	330.842998250245	Airport (Hamnerabben)
+S15	6251	331.460673893795	Airport (Hamnerabben)
+S15	6501	332.039396804798	Airport (Hamnerabben)
+S15	6751	332.583109541089	Airport (Hamnerabben)
+S15	7001	333.095171913581	Airport (Hamnerabben)
+S15	7251	333.578470232352	Airport (Hamnerabben)
+S15	7501	334.035503158413	Airport (Hamnerabben)
+S15	7751	334.468449631465	Airport (Hamnerabben)
+S15	8001	334.879222967122	Airport (Hamnerabben)
+S15	8251	335.269514214234	Airport (Hamnerabben)
+S15	8501	335.640827119357	Airport (Hamnerabben)
+S15	8751	335.994506495174	Airport (Hamnerabben)
+S15	9001	336.331761376804	Airport (Hamnerabben)
+S15	9251	336.653684036228	Airport (Hamnerabben)
+S15	9501	336.961265689987	Airport (Hamnerabben)
+S15	9751	337.255409552466	Airport (Hamnerabben)
+S15	10001	337.536941747856	Airport (Hamnerabben)
+S15	10251	337.806620486752	Airport (Hamnerabben)
+S15	10501	338.065143828805	Airport (Hamnerabben)
+S15	10751	338.313156288167	Airport (Hamnerabben)
+S15	11001	338.551254486358	Airport (Hamnerabben)
+S15	11251	338.779992017862	Airport (Hamnerabben)
+S15	11501	338.999883661251	Airport (Hamnerabben)
+S15	11751	339.211409043698	Airport (Hamnerabben)
+S15	12001	339.415015846158	Airport (Hamnerabben)
+S15	12251	339.611122621116	Airport (Hamnerabben)
+S15	12501	339.80012128159	Airport (Hamnerabben)
+S15	12751	339.982379309171	Airport (Hamnerabben)
+S15	13001	340.158241721964	Airport (Hamnerabben)
+S15	13251	340.32803283492	Airport (Hamnerabben)
+S15	13501	340.49205784039	Airport (Hamnerabben)
+S15	13751	340.650604232673	Airport (Hamnerabben)
+S15	14001	340.803943095545	Airport (Hamnerabben)
+S15	14251	340.952330269449	Airport (Hamnerabben)
+S15	14501	341.096007412969	Airport (Hamnerabben)
+S15	14751	341.235202969887	Airport (Hamnerabben)
+S15	15001	341.370133052838	Airport (Hamnerabben)
+S15	15251	341.501002252146	Airport (Hamnerabben)
+S15	15501	341.628004377703	Airport (Hamnerabben)
+S15	15751	341.751323140626	Airport (Hamnerabben)
+S15	16001	341.871132780829	Airport (Hamnerabben)
+S15	16251	341.987598645127	Airport (Hamnerabben)
+S15	16501	342.100877721386	Airport (Hamnerabben)
+S15	16751	342.211119131785	Airport (Hamnerabben)
+S15	17001	342.318464589668	Airport (Hamnerabben)
+S15	17251	342.42304882262	Airport (Hamnerabben)
+S15	17501	342.524999965018	Airport (Hamnerabben)
+S15	17751	342.624439922547	Airport (Hamnerabben)
+S15	18001	342.721484710982	Airport (Hamnerabben)
+S15	18251	342.816244771442	Airport (Hamnerabben)
+S15	18501	342.908825264075	Airport (Hamnerabben)
+S15	18751	342.999326341682	Airport (Hamnerabben)
+S15	19001	343.087843405316	Airport (Hamnerabben)
+S15	19251	343.17446734281	Airport (Hamnerabben)
+S15	19501	343.25928475192	Airport (Hamnerabben)
+S15	19751	343.342378149144	Airport (Hamnerabben)
+S15	20001	343.423826165362	Airport (Hamnerabben)
+S15	20251	343.503703729381	Airport (Hamnerabben)
+S15	20501	343.582082240143	Airport (Hamnerabben)
+S15	20751	343.659029728741	Airport (Hamnerabben)
+S15	21001	343.734611010783	Airport (Hamnerabben)
+S15	21251	343.808887829998	Airport (Hamnerabben)
+S15	21501	343.88191899372	Airport (Hamnerabben)
+S15	21751	343.953760500847	Airport (Hamnerabben)
+S15	22001	344.024465662938	Airport (Hamnerabben)
+S15	22251	344.094085218902	Airport (Hamnerabben)
+S15	22501	344.162667443836	Airport (Hamnerabben)
+S15	22751	344.230258252456	Airport (Hamnerabben)
+S15	23001	344.296901297573	Airport (Hamnerabben)
+S15	23251	344.362638063976	Airport (Hamnerabben)
+S15	23501	344.427507958134	Airport (Hamnerabben)
+S15	23751	344.491548394059	Airport (Hamnerabben)
+S15	24001	344.55479487563	Airport (Hamnerabben)
+S15	24251	344.617281075703	Airport (Hamnerabben)
+S15	24501	344.679038912283	Airport (Hamnerabben)
+S15	24751	344.740098622028	Airport (Hamnerabben)
+S15	25001	344.800488831311	Airport (Hamnerabben)
+S15	25251	344.860236625087	Airport (Hamnerabben)
+S15	25501	344.919367613792	Airport (Hamnerabben)
+S15	25751	344.977905998443	Airport (Hamnerabben)
+S15	25846	345	Airport (Hamnerabben)
+S16	1	1.00000000000026	Airport (Hamnerabben)
+S16	251	158.08980507609	Airport (Hamnerabben)
+S16	501	236.416777589292	Airport (Hamnerabben)
+S16	751	284.32429406676	Airport (Hamnerabben)
+S16	1001	316.555678312259	Airport (Hamnerabben)
+S16	1251	339.581470271817	Airport (Hamnerabben)
+S16	1501	356.758283090321	Airport (Hamnerabben)
+S16	1751	370.00818081628	Airport (Hamnerabben)
+S16	2001	380.508313767237	Airport (Hamnerabben)
+S16	2251	389.016829814833	Airport (Hamnerabben)
+S16	2501	396.041944682084	Airport (Hamnerabben)
+S16	2751	401.935761695409	Airport (Hamnerabben)
+S16	3001	406.949119146242	Airport (Hamnerabben)
+S16	3251	411.265041612169	Airport (Hamnerabben)
+S16	3501	415.019881204172	Airport (Hamnerabben)
+S16	3751	418.31709374368	Airport (Hamnerabben)
+S16	4001	421.236458183455	Airport (Hamnerabben)
+S16	4251	423.840393084951	Airport (Hamnerabben)
+S16	4501	426.178375359344	Airport (Hamnerabben)
+S16	4751	428.290089554896	Airport (Hamnerabben)
+S16	5001	430.207710297204	Airport (Hamnerabben)
+S16	5251	431.957581721182	Airport (Hamnerabben)
+S16	5501	433.561470320071	Airport (Hamnerabben)
+S16	5751	435.037511388795	Airport (Hamnerabben)
+S16	6001	436.400932279094	Airport (Hamnerabben)
+S16	6251	437.664611003832	Airport (Hamnerabben)
+S16	6501	438.839511928929	Airport (Hamnerabben)
+S16	6751	439.93502871363	Airport (Hamnerabben)
+S16	7001	440.959256545262	Airport (Hamnerabben)
+S16	7251	441.919209969008	Airport (Hamnerabben)
+S16	7501	442.820998486498	Airport (Hamnerabben)
+S16	7751	443.669969102931	Airport (Hamnerabben)
+S16	8001	444.470822808286	Airport (Hamnerabben)
+S16	8251	445.227710349996	Airport (Hamnerabben)
+S16	8501	445.944311444395	Airport (Hamnerabben)
+S16	8751	446.623900655966	Airport (Hamnerabben)
+S16	9001	447.2694024772	Airport (Hamnerabben)
+S16	9251	447.883437613236	Airport (Hamnerabben)
+S16	9501	448.468362061324	Airport (Hamnerabben)
+S16	9751	449.026300257972	Airport (Hamnerabben)
+S16	10001	449.559173317954	Airport (Hamnerabben)
+S16	10251	450.068723192087	Airport (Hamnerabben)
+S16	10501	450.556533417071	Airport (Hamnerabben)
+S16	10751	451.024047006525	Airport (Hamnerabben)
+S16	11001	451.472581934728	Airport (Hamnerabben)
+S16	11251	451.903344583813	Airport (Hamnerabben)
+S16	11501	452.317441463336	Airport (Hamnerabben)
+S16	11751	452.715889456603	Airport (Hamnerabben)
+S16	12001	453.099624809029	Airport (Hamnerabben)
+S16	12251	453.469511034793	Airport (Hamnerabben)
+S16	12501	453.826345895047	Airport (Hamnerabben)
+S16	12751	454.170867572084	Airport (Hamnerabben)
+S16	13001	454.503760148138	Airport (Hamnerabben)
+S16	13251	454.825658479103	Airport (Hamnerabben)
+S16	13501	455.137152542623	Airport (Hamnerabben)
+S16	13751	455.438791324011	Airport (Hamnerabben)
+S16	14001	455.731086299709	Airport (Hamnerabben)
+S16	14251	456.014514565995	Airport (Hamnerabben)
+S16	14501	456.289521654768	Airport (Hamnerabben)
+S16	14751	456.556524073834	Airport (Hamnerabben)
+S16	15001	456.815911602578	Airport (Hamnerabben)
+S16	15251	457.068049370443	Airport (Hamnerabben)
+S16	15501	457.31327974354	Airport (Hamnerabben)
+S16	15751	457.551924037994	Airport (Hamnerabben)
+S16	16001	457.784284080285	Airport (Hamnerabben)
+S16	16251	458.010643630205	Airport (Hamnerabben)
+S16	16501	458.231269679764	Airport (Hamnerabben)
+S16	16751	458.446413641786	Airport (Hamnerabben)
+S16	17001	458.656312438236	Airport (Hamnerabben)
+S16	17251	458.861189498789	Airport (Hamnerabben)
+S16	17501	459.061255677567	Airport (Hamnerabben)
+S16	17751	459.256710096398	Airport (Hamnerabben)
+S16	18001	459.447740921605	Airport (Hamnerabben)
+S16	18251	459.634526079666	Airport (Hamnerabben)
+S16	18501	459.817233917925	Airport (Hamnerabben)
+S16	18751	459.996023815219	Airport (Hamnerabben)
+S16	19001	460.171046746289	Airport (Hamnerabben)
+S16	19251	460.342445805213	Airport (Hamnerabben)
+S16	19501	460.510356689713	Airport (Hamnerabben)
+S16	19751	460.674908151207	Airport (Hamnerabben)
+S16	20001	460.836222412255	Airport (Hamnerabben)
+S16	20251	460.994415555104	Airport (Hamnerabben)
+S16	20501	461.149597883042	Airport (Hamnerabben)
+S16	20751	461.301874256601	Airport (Hamnerabben)
+S16	21001	461.451344407641	Airport (Hamnerabben)
+S16	21251	461.598103231593	Airport (Hamnerabben)
+S16	21501	461.742241060888	Airport (Hamnerabben)
+S16	21751	461.883843920021	Airport (Hamnerabben)
+S16	22001	462.02299376462	Airport (Hamnerabben)
+S16	22251	462.159768704398	Airport (Hamnerabben)
+S16	22501	462.294243212752	Airport (Hamnerabben)
+S16	22751	462.426488322751	Airport (Hamnerabben)
+S16	23001	462.556571810864	Airport (Hamnerabben)
+S16	23251	462.684558369895	Airport (Hamnerabben)
+S16	23501	462.810509770832	Airport (Hamnerabben)
+S16	23751	462.934485015289	Airport (Hamnerabben)
+S16	24001	463.056540478806	Airport (Hamnerabben)
+S16	24251	463.176730045594	Airport (Hamnerabben)
+S16	24501	463.295105235413	Airport (Hamnerabben)
+S16	24751	463.411715323295	Airport (Hamnerabben)
+S16	25001	463.526607452114	Airport (Hamnerabben)
+S16	25251	463.639826738823	Airport (Hamnerabben)
+S16	25501	463.751416374979	Airport (Hamnerabben)
+S16	25751	463.861417721272	Airport (Hamnerabben)
+S16	26001	463.969870396957	Airport (Hamnerabben)
+S16	26251	464.076812364537	Airport (Hamnerabben)
+S16	26501	464.182280009483	Airport (Hamnerabben)
+S16	26751	464.286308216035	Airport (Hamnerabben)
+S16	27001	464.388930438649	Airport (Hamnerabben)
+S16	27251	464.490178769727	Airport (Hamnerabben)
+S16	27501	464.590084003742	Airport (Hamnerabben)
+S16	27751	464.688675698116	Airport (Hamnerabben)
+S16	28001	464.785982230759	Airport (Hamnerabben)
+S16	28251	464.882030854617	Airport (Hamnerabben)
+S16	28501	464.976847749652	Airport (Hamnerabben)
+S16	28751	465.070458071911	Airport (Hamnerabben)
+S16	29001	465.16288600008	Airport (Hamnerabben)
+S16	29251	465.254154779987	Airport (Hamnerabben)
+S16	29501	465.344286766454	Airport (Hamnerabben)
+S16	29751	465.433303463379	Airport (Hamnerabben)
+S16	30001	465.521225561679	Airport (Hamnerabben)
+S16	30251	465.608072975341	Airport (Hamnerabben)
+S16	30501	465.693864875778	Airport (Hamnerabben)
+S16	30751	465.778619724366	Airport (Hamnerabben)
+S16	31001	465.862355303548	Airport (Hamnerabben)
+S16	31251	465.945088746293	Airport (Hamnerabben)
+S16	31501	466.026836564163	Airport (Hamnerabben)
+S16	31751	466.107614674113	Airport (Hamnerabben)
+S16	32001	466.187438423824	Airport (Hamnerabben)
+S16	32251	466.266322615924	Airport (Hamnerabben)
+S16	32501	466.344281531147	Airport (Hamnerabben)
+S16	32751	466.421328950176	Airport (Hamnerabben)
+S16	33001	466.497478174618	Airport (Hamnerabben)
+S16	33251	466.57274204685	Airport (Hamnerabben)
+S16	33501	466.647132969112	Airport (Hamnerabben)
+S16	33751	466.72066292145	Airport (Hamnerabben)
+S16	34001	466.793343479111	Airport (Hamnerabben)
+S16	34251	466.865185828826	Airport (Hamnerabben)
+S16	34501	466.936200784536	Airport (Hamnerabben)
+S16	34751	467.006398802334	Airport (Hamnerabben)
+S16	35001	467.075789994636	Airport (Hamnerabben)
+S16	35251	467.144384143841	Airport (Hamnerabben)
+S16	35501	467.212190715184	Airport (Hamnerabben)
+S16	35751	467.279218869148	Airport (Hamnerabben)
+S16	36001	467.345477473197	Airport (Hamnerabben)
+S16	36251	467.410975113022	Airport (Hamnerabben)
+S16	36501	467.475720103284	Airport (Hamnerabben)
+S16	36751	467.539720497769	Airport (Hamnerabben)
+S16	37001	467.602984099214	Airport (Hamnerabben)
+S16	37251	467.665518468557	Airport (Hamnerabben)
+S16	37501	467.727330933851	Airport (Hamnerabben)
+S16	37751	467.788428598713	Airport (Hamnerabben)
+S16	38001	467.848818350437	Airport (Hamnerabben)
+S16	38251	467.908506867666	Airport (Hamnerabben)
+S16	38501	467.967500627782	Airport (Hamnerabben)
+S16	38751	468.025805913914	Airport (Hamnerabben)
+S16	39001	468.083428821656	Airport (Hamnerabben)
+S16	39251	468.140375265409	Airport (Hamnerabben)
+S16	39501	468.196650984527	Airport (Hamnerabben)
+S16	39751	468.252261549087	Airport (Hamnerabben)
+S16	40001	468.307212365454	Airport (Hamnerabben)
+S16	40251	468.361508681539	Airport (Hamnerabben)
+S16	40501	468.415155591828	Airport (Hamnerabben)
+S16	40751	468.468158042185	Airport (Hamnerabben)
+S16	41001	468.520520834391	Airport (Hamnerabben)
+S16	41251	468.572248630488	Airport (Hamnerabben)
+S16	41501	468.623345956894	Airport (Hamnerabben)
+S16	41751	468.673817208321	Airport (Hamnerabben)
+S16	42001	468.723666651486	Airport (Hamnerabben)
+S16	42251	468.772898428628	Airport (Hamnerabben)
+S16	42501	468.821516560852	Airport (Hamnerabben)
+S16	42751	468.869524951271	Airport (Hamnerabben)
+S16	43001	468.91692738799	Airport (Hamnerabben)
+S16	43251	468.963727546905	Airport (Hamnerabben)
+S16	43447	469	Airport (Hamnerabben)
+S17	1	1.00000000000007	Airport (Hamnerabben)
+S17	251	86.4197474655979	Airport (Hamnerabben)
+S17	501	103.418432941527	Airport (Hamnerabben)
+S17	751	109.984231311801	Airport (Hamnerabben)
+S17	1001	113.241551829217	Airport (Hamnerabben)
+S17	1251	115.10615999685	Airport (Hamnerabben)
+S17	1501	116.279535789271	Airport (Hamnerabben)
+S17	1751	117.070981866095	Airport (Hamnerabben)
+S17	2001	117.634939076954	Airport (Hamnerabben)
+S17	2251	118.05562073647	Airport (Hamnerabben)
+S17	2501	118.382071028557	Airport (Hamnerabben)
+S17	2751	118.64438170039	Airport (Hamnerabben)
+S17	3001	118.861834478845	Airport (Hamnerabben)
+S17	3251	119.047249854025	Airport (Hamnerabben)
+S17	3501	119.209424731754	Airport (Hamnerabben)
+S17	3751	119.354555081954	Airport (Hamnerabben)
+S17	4001	119.487096974239	Airport (Hamnerabben)
+S17	4251	119.610306267403	Airport (Hamnerabben)
+S17	4501	119.726588837245	Airport (Hamnerabben)
+S17	4751	119.837735745819	Airport (Hamnerabben)
+S17	5001	119.945086298828	Airport (Hamnerabben)
+S17	5251	120.049644322639	Airport (Hamnerabben)
+S17	5501	120.152162955067	Airport (Hamnerabben)
+S17	5751	120.253207440739	Airport (Hamnerabben)
+S17	6001	120.353202017187	Airport (Hamnerabben)
+S17	6251	120.452464944971	Airport (Hamnerabben)
+S17	6501	120.551234493533	Airport (Hamnerabben)
+S17	6751	120.649687913846	Airport (Hamnerabben)
+S17	7001	120.747954921875	Airport (Hamnerabben)
+S17	7251	120.846126877253	Airport (Hamnerabben)
+S17	7501	120.944262609751	Airport (Hamnerabben)
+S17	7643	121	Airport (Hamnerabben)
+S18	1	1.00000000000001	Airport (Hamnerabben)
+S18	251	86.8256173273392	Airport (Hamnerabben)
+S18	501	104.388117253003	Airport (Hamnerabben)
+S18	751	111.100232724181	Airport (Hamnerabben)
+S18	1001	114.454198093488	Airport (Hamnerabben)
+S18	1251	116.450426606144	Airport (Hamnerabben)
+S18	1501	117.792735175877	Airport (Hamnerabben)
+S18	1751	118.778512276292	Airport (Hamnerabben)
+S18	2001	119.55132347266	Airport (Hamnerabben)
+S18	2251	120.187531123073	Airport (Hamnerabben)
+S18	2501	120.730772478318	Airport (Hamnerabben)
+S18	2751	121.207405906247	Airport (Hamnerabben)
+S18	3001	121.634092040315	Airport (Hamnerabben)
+S18	3251	122.021785666872	Airport (Hamnerabben)
+S18	3501	122.377957123512	Airport (Hamnerabben)
+S18	3751	122.707884521902	Airport (Hamnerabben)
+S18	4001	123.015432949446	Airport (Hamnerabben)
+S18	4251	123.303538223866	Airport (Hamnerabben)
+S18	4501	123.574514434116	Airport (Hamnerabben)
+S18	4751	123.830253289893	Airport (Hamnerabben)
+S18	5001	124.072355432778	Airport (Hamnerabben)
+S18	5251	124.302218108835	Airport (Hamnerabben)
+S18	5501	124.521094407012	Airport (Hamnerabben)
+S18	5751	124.730133751662	Airport (Hamnerabben)
+S18	6001	124.930409945803	Airport (Hamnerabben)
+S18	6251	125.122940926022	Airport (Hamnerabben)
+S18	6501	125.308703012693	Airport (Hamnerabben)
+S18	6751	125.488641530782	Airport (Hamnerabben)
+S18	7001	125.663679066564	Airport (Hamnerabben)
+S18	7251	125.834722212877	Airport (Hamnerabben)
+S18	7497	126	Airport (Hamnerabben)
+S20	1	1.00000000000001	Coal Mining Area
+S20	251	107.388255975867	Coal Mining Area
+S20	501	136.357526950255	Coal Mining Area
+S20	751	148.359280180337	Coal Mining Area
+S20	1001	154.453107636326	Coal Mining Area
+S20	1251	157.977858855821	Coal Mining Area
+S20	1501	160.221487842335	Coal Mining Area
+S20	1751	161.761976180905	Coal Mining Area
+S20	2001	162.886639460653	Coal Mining Area
+S20	2251	163.749548438735	Coal Mining Area
+S20	2501	164.438491685842	Coal Mining Area
+S20	2751	165.006121552521	Coal Mining Area
+S20	3001	165.485460958137	Coal Mining Area
+S20	3251	165.898062973709	Coal Mining Area
+S20	3501	166.258512057713	Coal Mining Area
+S20	3751	166.577011985463	Coal Mining Area
+S20	4001	166.860928783299	Coal Mining Area
+S20	4251	167.115740225181	Coal Mining Area
+S20	4501	167.345636330728	Coal Mining Area
+S20	4751	167.553908180013	Coal Mining Area
+S20	5001	167.7432048529	Coal Mining Area
+S20	5251	167.915706322902	Coal Mining Area
+S20	5501	168.073241754524	Coal Mining Area
+S20	5751	168.217371760188	Coal Mining Area
+S20	6001	168.349446537559	Coal Mining Area
+S20	6251	168.470647669106	Coal Mining Area
+S20	6501	168.582018730638	Coal Mining Area
+S20	6751	168.684488149714	Coal Mining Area
+S20	7001	168.778886635091	Coal Mining Area
+S20	7251	168.865960755513	Coal Mining Area
+S20	7501	168.946383748636	Coal Mining Area
+S20	7751	169.020764305494	Coal Mining Area
+S20	8001	169.089653848421	Coal Mining Area
+S20	8251	169.153552665241	Coal Mining Area
+S20	8501	169.212915156387	Coal Mining Area
+S20	8751	169.268154378623	Coal Mining Area
+S20	9001	169.319646018703	Coal Mining Area
+S20	9251	169.367731895263	Coal Mining Area
+S20	9501	169.412723063043	Coal Mining Area
+S20	9751	169.454902576318	Coal Mining Area
+S20	10001	169.494527956392	Coal Mining Area
+S20	10251	169.531833399399	Coal Mining Area
+S20	10501	169.567031754332	Coal Mining Area
+S20	10751	169.600316296679	Coal Mining Area
+S20	11001	169.631862319528	Coal Mining Area
+S20	11251	169.661828561371	Coal Mining Area
+S20	11501	169.690358487704	Coal Mining Area
+S20	11751	169.717581441766	Coal Mining Area
+S20	12001	169.743613678357	Coal Mining Area
+S20	12251	169.768559293366	Coal Mining Area
+S20	12501	169.792511060543	Coal Mining Area
+S20	12751	169.815551186036	Coal Mining Area
+S20	13001	169.837751990264	Coal Mining Area
+S20	13251	169.859176525845	Coal Mining Area
+S20	13501	169.879879139448	Coal Mining Area
+S20	13751	169.899905984696	Coal Mining Area
+S20	14001	169.919295492475	Coal Mining Area
+S20	14251	169.938078804329	Coal Mining Area
+S20	14501	169.956280173937	Coal Mining Area
+S20	14751	169.973917341051	Coal Mining Area
+S20	15001	169.991001881655	Coal Mining Area
+S20	15136	170	Coal Mining Area
+S21	1	1.00000000000002	Coal Mining Area
+S21	251	85.7047972159941	Coal Mining Area
+S21	501	101.713741406755	Coal Mining Area
+S21	751	107.429305703914	Coal Mining Area
+S21	1001	110.118374252096	Coal Mining Area
+S21	1251	111.621703138615	Coal Mining Area
+S21	1501	112.566775185124	Coal Mining Area
+S21	1751	113.211205438085	Coal Mining Area
+S21	2001	113.676373047718	Coal Mining Area
+S21	2251	114.026099934929	Coal Mining Area
+S21	2501	114.297076719088	Coal Mining Area
+S21	2751	114.511974798667	Coal Mining Area
+S21	3001	114.685630758874	Coal Mining Area
+S21	3251	114.828200868618	Coal Mining Area
+S21	3501	114.94688578562	Coal Mining Area
+S21	3751	115.046933438099	Coal Mining Area
+S21	4001	115.132254303546	Coal Mining Area
+S21	4251	115.205816373079	Coal Mining Area
+S21	4501	115.269908244685	Coal Mining Area
+S21	4751	115.326319602382	Coal Mining Area
+S21	5001	115.37646789767	Coal Mining Area
+S21	5251	115.421488873632	Coal Mining Area
+S21	5501	115.462302174357	Coal Mining Area
+S21	5751	115.499659455137	Coal Mining Area
+S21	6001	115.534180023929	Coal Mining Area
+S21	6251	115.566377503129	Coal Mining Area
+S21	6501	115.59667997302	Coal Mining Area
+S21	6751	115.625445355286	Coal Mining Area
+S21	7001	115.652973304475	Coal Mining Area
+S21	7251	115.679514527517	Coal Mining Area
+S21	7501	115.705278202193	Coal Mining Area
+S21	7751	115.730437985226	Coal Mining Area
+S21	8001	115.755136969665	Coal Mining Area
+S21	8251	115.779491855643	Coal Mining Area
+S21	8501	115.803596528687	Coal Mining Area
+S21	8751	115.827525188665	Coal Mining Area
+S21	9001	115.851335135125	Coal Mining Area
+S21	9251	115.875069287691	Coal Mining Area
+S21	9501	115.898758500642	Coal Mining Area
+S21	9751	115.922423716925	Coal Mining Area
+S21	10001	115.946077997217	Coal Mining Area
+S21	10251	115.969728453171	Coal Mining Area
+S21	10501	115.993378109901	Coal Mining Area
+S21	10571	116	Coal Mining Area
+S22	1	0.999999999999947	Coal Mining Area
+S22	251	54.5560051830276	Coal Mining Area
+S22	501	59.8824256373245	Coal Mining Area
+S22	751	61.4983317921215	Coal Mining Area
+S22	1001	62.2132668404318	Coal Mining Area
+S22	1251	62.6027114130416	Coal Mining Area
+S22	1501	62.8444429805138	Coal Mining Area
+S22	1751	63.0082818195291	Coal Mining Area
+S22	2001	63.1266095240014	Coal Mining Area
+S22	2251	63.2165095437234	Coal Mining Area
+S22	2501	63.2879353392712	Coal Mining Area
+S22	2751	63.3471034377676	Coal Mining Area
+S22	3001	63.3980686563033	Coal Mining Area
+S22	3251	63.4435409185756	Coal Mining Area
+S22	3501	63.4853528096402	Coal Mining Area
+S22	3751	63.5247482681569	Coal Mining Area
+S22	4001	63.5625701386469	Coal Mining Area
+S22	4251	63.5993858964653	Coal Mining Area
+S22	4501	63.6355735178747	Coal Mining Area
+S22	4751	63.671380800397	Coal Mining Area
+S22	5001	63.7069666422895	Coal Mining Area
+S22	5251	63.7424299021619	Coal Mining Area
+S22	5501	63.7778296158122	Coal Mining Area
+S22	5751	63.8131991290773	Coal Mining Area
+S22	6001	63.8485558892969	Coal Mining Area
+S22	6251	63.883908092795	Coal Mining Area
+S22	6501	63.9192590281398	Coal Mining Area
+S22	6751	63.954609728134	Coal Mining Area
+S22	7001	63.9899604072398	Coal Mining Area
+S22	7072	64	Coal Mining Area
+S23	1	1.00000000000001	Coal Mining Area
+S23	251	35.1148621667569	Coal Mining Area
+S23	501	35.894011757281	Coal Mining Area
+S23	751	35.9841258821173	Coal Mining Area
+S23	1001	35.9978471270249	Coal Mining Area
+S23	1251	35.9997588630743	Coal Mining Area
+S23	1501	35.9999792091535	Coal Mining Area
+S23	1751	35.9999987380838	Coal Mining Area
+S23	2001	35.9999999527591	Coal Mining Area
+S23	2251	35.9999999991218	Coal Mining Area
+S23	2501	35.9999999999946	Coal Mining Area
+S23	2751	36	Coal Mining Area
+S23	3001	36	Coal Mining Area
+S23	3251	36	Coal Mining Area
+S23	3282	36	Coal Mining Area
+S25	1	1	Coal Mining Area
+S25	251	13.9821662677621	Coal Mining Area
+S25	501	13.999982010916	Coal Mining Area
+S25	751	13.999999999856	Coal Mining Area
+S25	995	14	Coal Mining Area
+S4	1	0.999999999999955	Kings Bay (Ny-Ålesund)
+S4	251	59.5458737790182	Kings Bay (Ny-Ålesund)
+S4	501	66.4889508133443	Kings Bay (Ny-Ålesund)
+S4	751	69.0139541952644	Kings Bay (Ny-Ålesund)
+S4	1001	70.2939399899688	Kings Bay (Ny-Ålesund)
+S4	1251	71.0354846389079	Kings Bay (Ny-Ålesund)
+S4	1501	71.4967035660612	Kings Bay (Ny-Ålesund)
+S4	1751	71.7986072546835	Kings Bay (Ny-Ålesund)
+S4	2001	72.0053478241147	Kings Bay (Ny-Ålesund)
+S4	2251	72.1533139824419	Kings Bay (Ny-Ålesund)
+S4	2501	72.2640543804283	Kings Bay (Ny-Ålesund)
+S4	2751	72.3507329955699	Kings Bay (Ny-Ålesund)
+S4	3001	72.4215966745111	Kings Bay (Ny-Ålesund)
+S4	3251	72.4819283683032	Kings Bay (Ny-Ålesund)
+S4	3501	72.5351832357668	Kings Bay (Ny-Ålesund)
+S4	3751	72.5836647517018	Kings Bay (Ny-Ålesund)
+S4	4001	72.6289344649946	Kings Bay (Ny-Ålesund)
+S4	4251	72.6720645689947	Kings Bay (Ny-Ålesund)
+S4	4501	72.7137964274727	Kings Bay (Ny-Ålesund)
+S4	4751	72.75464221626	Kings Bay (Ny-Ålesund)
+S4	5001	72.7949518216403	Kings Bay (Ny-Ålesund)
+S4	5251	72.8349583184135	Kings Bay (Ny-Ålesund)
+S4	5501	72.8748101167248	Kings Bay (Ny-Ålesund)
+S4	5751	72.9145947387319	Kings Bay (Ny-Ålesund)
+S4	6001	72.9543573144067	Kings Bay (Ny-Ålesund)
+S4	6251	72.9941157760761	Kings Bay (Ny-Ålesund)
+S4	6288	73	Kings Bay (Ny-Ålesund)
+S5	1	0.999999999999996	Kings Bay (Ny-Ålesund)
+S5	251	75.5710295900611	Kings Bay (Ny-Ålesund)
+S5	501	88.3756761110826	Kings Bay (Ny-Ålesund)
+S5	751	92.6130613006264	Kings Bay (Ny-Ålesund)
+S5	1001	94.4260410351873	Kings Bay (Ny-Ålesund)
+S5	1251	95.3421297052712	Kings Bay (Ny-Ålesund)
+S5	1501	95.8644227035732	Kings Bay (Ny-Ålesund)
+S5	1751	96.192816007878	Kings Bay (Ny-Ålesund)
+S5	2001	96.4178158431987	Kings Bay (Ny-Ålesund)
+S5	2251	96.5842342105465	Kings Bay (Ny-Ålesund)
+S5	2501	96.7156884726876	Kings Bay (Ny-Ålesund)
+S5	2751	96.8252213868527	Kings Bay (Ny-Ålesund)
+S5	3001	96.9203206327155	Kings Bay (Ny-Ålesund)
+S5	3251	97.0054397294659	Kings Bay (Ny-Ålesund)
+S5	3501	97.0833194245879	Kings Bay (Ny-Ålesund)
+S5	3751	97.1557027801377	Kings Bay (Ny-Ålesund)
+S5	4001	97.2237326277899	Kings Bay (Ny-Ålesund)
+S5	4251	97.2881782509585	Kings Bay (Ny-Ålesund)
+S5	4501	97.3495683055847	Kings Bay (Ny-Ålesund)
+S5	4751	97.4082712281471	Kings Bay (Ny-Ålesund)
+S5	5001	97.4645455914186	Kings Bay (Ny-Ålesund)
+S5	5251	97.5185728271369	Kings Bay (Ny-Ålesund)
+S5	5501	97.5704792969043	Kings Bay (Ny-Ålesund)
+S5	5751	97.6203517095374	Kings Bay (Ny-Ålesund)
+S5	6001	97.6682482218699	Kings Bay (Ny-Ålesund)
+S5	6251	97.7142066184972	Kings Bay (Ny-Ålesund)
+S5	6501	97.7582504229733	Kings Bay (Ny-Ålesund)
+S5	6751	97.8003934757777	Kings Bay (Ny-Ålesund)
+S5	7001	97.8406433289189	Kings Bay (Ny-Ålesund)
+S5	7251	97.879003700255	Kings Bay (Ny-Ålesund)
+S5	7501	97.9154761714331	Kings Bay (Ny-Ålesund)
+S5	7751	97.9500612826098	Kings Bay (Ny-Ålesund)
+S5	8001	97.9827591626453	Kings Bay (Ny-Ålesund)
+S5	8139	98	Kings Bay (Ny-Ålesund)
+S6	1	1.00000000000015	Kings Bay (Ny-Ålesund)
+S6	251	126.545707164104	Kings Bay (Ny-Ålesund)
+S6	501	173.229073249819	Kings Bay (Ny-Ålesund)
+S6	751	197.100271497383	Kings Bay (Ny-Ålesund)
+S6	1001	211.074972263437	Kings Bay (Ny-Ålesund)
+S6	1251	219.97454323743	Kings Bay (Ny-Ålesund)
+S6	1501	225.993885745778	Kings Bay (Ny-Ålesund)
+S6	1751	230.26173276917	Kings Bay (Ny-Ålesund)
+S6	2001	233.408421589128	Kings Bay (Ny-Ålesund)
+S6	2251	235.807524688439	Kings Bay (Ny-Ålesund)
+S6	2501	237.69073375631	Kings Bay (Ny-Ålesund)
+S6	2751	239.207101728641	Kings Bay (Ny-Ålesund)
+S6	3001	240.455521347294	Kings Bay (Ny-Ålesund)
+S6	3251	241.503397988436	Kings Bay (Ny-Ålesund)
+S6	3501	242.39780109297	Kings Bay (Ny-Ålesund)
+S6	3751	243.172335755635	Kings Bay (Ny-Ålesund)
+S6	4001	243.851491300818	Kings Bay (Ny-Ålesund)
+S6	4251	244.453458051012	Kings Bay (Ny-Ålesund)
+S6	4501	244.991990382789	Kings Bay (Ny-Ålesund)
+S6	4751	245.477662756367	Kings Bay (Ny-Ålesund)
+S6	5001	245.918731662396	Kings Bay (Ny-Ålesund)
+S6	5251	246.321737057344	Kings Bay (Ny-Ålesund)
+S6	5501	246.691928668893	Kings Bay (Ny-Ålesund)
+S6	5751	247.033572697974	Kings Bay (Ny-Ålesund)
+S6	6001	247.35017561252	Kings Bay (Ny-Ålesund)
+S6	6251	247.644649652298	Kings Bay (Ny-Ålesund)
+S6	6501	247.919436798415	Kings Bay (Ny-Ålesund)
+S6	6751	248.176602765329	Kings Bay (Ny-Ålesund)
+S6	7001	248.417909091487	Kings Bay (Ny-Ålesund)
+S6	7251	248.64486904264	Kings Bay (Ny-Ålesund)
+S6	7501	248.858791417629	Kings Bay (Ny-Ålesund)
+S6	7751	249.060815217237	Kings Bay (Ny-Ålesund)
+S6	8001	249.251937342354	Kings Bay (Ny-Ålesund)
+S6	8251	249.433034922277	Kings Bay (Ny-Ålesund)
+S6	8501	249.604883468091	Kings Bay (Ny-Ålesund)
+S6	8751	249.768171750977	Kings Bay (Ny-Ålesund)
+S6	9001	249.923514089551	Kings Bay (Ny-Ålesund)
+S6	9251	250.071460570349	Kings Bay (Ny-Ålesund)
+S6	9501	250.21250560627	Kings Bay (Ny-Ålesund)
+S6	9751	250.34709514857	Kings Bay (Ny-Ålesund)
+S6	10001	250.47563279957	Kings Bay (Ny-Ålesund)
+S6	10251	250.598485021752	Kings Bay (Ny-Ålesund)
+S6	10501	250.715985598642	Kings Bay (Ny-Ålesund)
+S6	10751	250.828439472332	Kings Bay (Ny-Ålesund)
+S6	11001	250.93612605814	Kings Bay (Ny-Ålesund)
+S6	11251	251.039302118141	Kings Bay (Ny-Ålesund)
+S6	11501	251.138204260407	Kings Bay (Ny-Ålesund)
+S6	11751	251.233051118918	Kings Bay (Ny-Ålesund)
+S6	12001	251.324045259752	Kings Bay (Ny-Ålesund)
+S6	12251	251.411374851459	Kings Bay (Ny-Ålesund)
+S6	12501	251.495215131618	Kings Bay (Ny-Ålesund)
+S6	12751	251.575729696317	Kings Bay (Ny-Ålesund)
+S6	13001	251.653071635599	Kings Bay (Ny-Ålesund)
+S6	13251	251.727384534275	Kings Bay (Ny-Ålesund)
+S6	13501	251.798803354889	Kings Bay (Ny-Ålesund)
+S6	13751	251.867455217342	Kings Bay (Ny-Ålesund)
+S6	14001	251.933460087716	Kings Bay (Ny-Ålesund)
+S6	14251	251.996931387255	Kings Bay (Ny-Ålesund)
+S6	14501	252.057976530969	Kings Bay (Ny-Ålesund)
+S6	14751	252.116697404428	Kings Bay (Ny-Ålesund)
+S6	15001	252.173190785946	Kings Bay (Ny-Ålesund)
+S6	15251	252.227548720762	Kings Bay (Ny-Ålesund)
+S6	15501	252.279858852985	Kings Bay (Ny-Ålesund)
+S6	15751	252.330204720347	Kings Bay (Ny-Ålesund)
+S6	16001	252.378666016297	Kings Bay (Ny-Ålesund)
+S6	16251	252.425318823474	Kings Bay (Ny-Ålesund)
+S6	16501	252.470235822066	Kings Bay (Ny-Ålesund)
+S6	16751	252.513486476251	Kings Bay (Ny-Ålesund)
+S6	17001	252.555137201488	Kings Bay (Ny-Ålesund)
+S6	17251	252.595251515184	Kings Bay (Ny-Ålesund)
+S6	17501	252.633890172896	Kings Bay (Ny-Ålesund)
+S6	17751	252.671111292056	Kings Bay (Ny-Ålesund)
+S6	18001	252.706970464937	Kings Bay (Ny-Ålesund)
+S6	18251	252.741520862388	Kings Bay (Ny-Ålesund)
+S6	18501	252.774813329702	Kings Bay (Ny-Ålesund)
+S6	18751	252.806896475818	Kings Bay (Ny-Ålesund)
+S6	19001	252.837816756894	Kings Bay (Ny-Ålesund)
+S6	19251	252.867618555223	Kings Bay (Ny-Ålesund)
+S6	19501	252.896344254298	Kings Bay (Ny-Ålesund)
+S6	19751	252.924034310767	Kings Bay (Ny-Ålesund)
+S6	20001	252.95072732395	Kings Bay (Ny-Ålesund)
+S6	20251	252.97646010349	Kings Bay (Ny-Ålesund)
+S6	20488	253	Kings Bay (Ny-Ålesund)
+S7	1	1.00000000000002	Gruvebadet Atmospheric Lab
+S7	251	152.356786936252	Gruvebadet Atmospheric Lab
+S7	501	223.965468728552	Gruvebadet Atmospheric Lab
+S7	751	266.001540020388	Gruvebadet Atmospheric Lab
+S7	1001	293.29146774869	Gruvebadet Atmospheric Lab
+S7	1251	312.171664941666	Gruvebadet Atmospheric Lab
+S7	1501	325.842911909817	Gruvebadet Atmospheric Lab
+S7	1751	336.100454978282	Gruvebadet Atmospheric Lab
+S7	2001	344.024748555767	Gruvebadet Atmospheric Lab
+S7	2251	350.299781892981	Gruvebadet Atmospheric Lab
+S7	2501	355.375612228401	Gruvebadet Atmospheric Lab
+S7	2751	359.55778693847	Gruvebadet Atmospheric Lab
+S7	3001	363.059342705921	Gruvebadet Atmospheric Lab
+S7	3251	366.032343259417	Gruvebadet Atmospheric Lab
+S7	3501	368.587651857322	Gruvebadet Atmospheric Lab
+S7	3751	370.807669548082	Gruvebadet Atmospheric Lab
+S7	4001	372.754735145727	Gruvebadet Atmospheric Lab
+S7	4251	374.476780289002	Gruvebadet Atmospheric Lab
+S7	4501	376.011209324248	Gruvebadet Atmospheric Lab
+S7	4751	377.38760867118	Gruvebadet Atmospheric Lab
+S7	5001	378.629670573674	Gruvebadet Atmospheric Lab
+S7	5251	379.75658076226	Gruvebadet Atmospheric Lab
+S7	5501	380.78403450389	Gruvebadet Atmospheric Lab
+S7	5751	381.724991145063	Gruvebadet Atmospheric Lab
+S7	6001	382.590241953634	Gruvebadet Atmospheric Lab
+S7	6251	383.388842802644	Gruvebadet Atmospheric Lab
+S7	6501	384.128447705992	Gruvebadet Atmospheric Lab
+S7	6751	384.815568696895	Gruvebadet Atmospheric Lab
+S7	7001	385.455780328898	Gruvebadet Atmospheric Lab
+S7	7251	386.053882074829	Gruvebadet Atmospheric Lab
+S7	7501	386.614028375776	Gruvebadet Atmospheric Lab
+S7	7751	387.139833590542	Gruvebadet Atmospheric Lab
+S7	8001	387.634457293079	Gruvebadet Atmospheric Lab
+S7	8251	388.100674053753	Gruvebadet Atmospheric Lab
+S7	8501	388.540930872028	Gruvebadet Atmospheric Lab
+S7	8751	388.957394714609	Gruvebadet Atmospheric Lab
+S7	9001	389.351992068098	Gruvebadet Atmospheric Lab
+S7	9251	389.726442011312	Gruvebadet Atmospheric Lab
+S7	9501	390.082283995897	Gruvebadet Atmospheric Lab
+S7	9751	390.420901284069	Gruvebadet Atmospheric Lab
+S7	10001	390.74354080442	Gruvebadet Atmospheric Lab
+S7	10251	391.051330039592	Gruvebadet Atmospheric Lab
+S7	10501	391.345291444504	Gruvebadet Atmospheric Lab
+S7	10751	391.626354800209	Gruvebadet Atmospheric Lab
+S7	11001	391.895367837045	Gruvebadet Atmospheric Lab
+S7	11251	392.153105400058	Gruvebadet Atmospheric Lab
+S7	11501	392.400277383907	Gruvebadet Atmospheric Lab
+S7	11751	392.637535623844	Gruvebadet Atmospheric Lab
+S7	12001	392.865479899567	Gruvebadet Atmospheric Lab
+S7	12251	393.084663182793	Gruvebadet Atmospheric Lab
+S7	12501	393.295596237393	Gruvebadet Atmospheric Lab
+S7	12751	393.498751664205	Gruvebadet Atmospheric Lab
+S7	13001	393.694567468508	Gruvebadet Atmospheric Lab
+S7	13251	393.883450215477	Gruvebadet Atmospheric Lab
+S7	13501	394.065777829174	Gruvebadet Atmospheric Lab
+S7	13751	394.241902082869	Gruvebadet Atmospheric Lab
+S7	14001	394.412150820186	Gruvebadet Atmospheric Lab
+S7	14251	394.576829942514	Gruvebadet Atmospheric Lab
+S7	14501	394.736225191397	Gruvebadet Atmospheric Lab
+S7	14751	394.890603751666	Gruvebadet Atmospheric Lab
+S7	15001	395.040215696887	Gruvebadet Atmospheric Lab
+S7	15251	395.185295295861	Gruvebadet Atmospheric Lab
+S7	15501	395.326062196805	Gruvebadet Atmospheric Lab
+S7	15751	395.462722502599	Gruvebadet Atmospheric Lab
+S7	16001	395.595469749824	Gruvebadet Atmospheric Lab
+S7	16251	395.724485802048	Gruvebadet Atmospheric Lab
+S7	16501	395.84994166637	Gruvebadet Atmospheric Lab
+S7	16751	395.971998241759	Gruvebadet Atmospheric Lab
+S7	17001	396.090807005523	Gruvebadet Atmospheric Lab
+S7	17251	396.206510645044	Gruvebadet Atmospheric Lab
+S7	17501	396.319243639323	Gruvebadet Atmospheric Lab
+S7	17751	396.429132795668	Gruvebadet Atmospheric Lab
+S7	18001	396.53629774575	Gruvebadet Atmospheric Lab
+S7	18251	396.640851404354	Gruvebadet Atmospheric Lab
+S7	18501	396.742900394751	Gruvebadet Atmospheric Lab
+S7	18751	396.842545443257	Gruvebadet Atmospheric Lab
+S7	19001	396.939881745694	Gruvebadet Atmospheric Lab
+S7	19251	397.034999308191	Gruvebadet Atmospheric Lab
+S7	19501	397.127983264462	Gruvebadet Atmospheric Lab
+S7	19751	397.218914171335	Gruvebadet Atmospheric Lab
+S7	20001	397.307868284414	Gruvebadet Atmospheric Lab
+S7	20251	397.394917815315	Gruvebadet Atmospheric Lab
+S7	20501	397.480131171862	Gruvebadet Atmospheric Lab
+S7	20751	397.563573182709	Gruvebadet Atmospheric Lab
+S7	21001	397.645305307275	Gruvebadet Atmospheric Lab
+S7	21251	397.725385832245	Gruvebadet Atmospheric Lab
+S7	21501	397.803870055534	Gruvebadet Atmospheric Lab
+S7	21751	397.880810458647	Gruvebadet Atmospheric Lab
+S7	22001	397.956256868174	Gruvebadet Atmospheric Lab
+S7	22251	398.030256607177	Gruvebadet Atmospheric Lab
+S7	22501	398.102854637272	Gruvebadet Atmospheric Lab
+S7	22751	398.174093691883	Gruvebadet Atmospheric Lab
+S7	23001	398.244014401366	Gruvebadet Atmospheric Lab
+S7	23251	398.312655410496	Gruvebadet Atmospheric Lab
+S7	23501	398.380053488823	Gruvebadet Atmospheric Lab
+S7	23751	398.446243634382	Gruvebadet Atmospheric Lab
+S7	24001	398.511259171202	Gruvebadet Atmospheric Lab
+S7	24251	398.575131840998	Gruvebadet Atmospheric Lab
+S7	24501	398.63789188938	Gruvebadet Atmospheric Lab
+S7	24751	398.699568147047	Gruvebadet Atmospheric Lab
+S7	25001	398.76018810618	Gruvebadet Atmospheric Lab
+S7	25251	398.819777992393	Gruvebadet Atmospheric Lab
+S7	25501	398.878362832517	Gruvebadet Atmospheric Lab
+S7	25751	398.935966518509	Gruvebadet Atmospheric Lab
+S7	26001	398.992611867671	Gruvebadet Atmospheric Lab
+S7	26251	399.048320679503	Gruvebadet Atmospheric Lab
+S7	26501	399.103113789355	Gruvebadet Atmospheric Lab
+S7	26751	399.15701111906	Gruvebadet Atmospheric Lab
+S7	27001	399.210031724838	Gruvebadet Atmospheric Lab
+S7	27251	399.262193842524	Gruvebadet Atmospheric Lab
+S7	27501	399.313514930426	Gruvebadet Atmospheric Lab
+S7	27751	399.364011709849	Gruvebadet Atmospheric Lab
+S7	28001	399.413700203532	Gruvebadet Atmospheric Lab
+S7	28251	399.462595772091	Gruvebadet Atmospheric Lab
+S7	28501	399.5107131486	Gruvebadet Atmospheric Lab
+S7	28751	399.558066471484	Gruvebadet Atmospheric Lab
+S7	29001	399.604669315764	Gruvebadet Atmospheric Lab
+S7	29251	399.650534722856	Gruvebadet Atmospheric Lab
+S7	29501	399.695675228963	Gruvebadet Atmospheric Lab
+S7	29751	399.740102892185	Gruvebadet Atmospheric Lab
+S7	30001	399.783829318457	Gruvebadet Atmospheric Lab
+S7	30251	399.826865686372	Gruvebadet Atmospheric Lab
+S7	30501	399.869222771011	Gruvebadet Atmospheric Lab
+S7	30751	399.910910966835	Gruvebadet Atmospheric Lab
+S7	31001	399.951940309728	Gruvebadet Atmospheric Lab
+S7	31251	399.992320498268	Gruvebadet Atmospheric Lab
+S7	31299	400	Gruvebadet Atmospheric Lab
+S8	1	0.999999999999766	Gruvebadet Atmospheric Lab
+S8	251	150.25414479245	Gruvebadet Atmospheric Lab
+S8	501	213.499746581686	Gruvebadet Atmospheric Lab
+S8	751	247.510500029541	Gruvebadet Atmospheric Lab
+S8	1001	268.406024750184	Gruvebadet Atmospheric Lab
+S8	1251	282.420275798631	Gruvebadet Atmospheric Lab
+S8	1501	292.425415435219	Gruvebadet Atmospheric Lab
+S8	1751	299.911273040405	Gruvebadet Atmospheric Lab
+S8	2001	305.720745657659	Gruvebadet Atmospheric Lab
+S8	2251	310.363428347632	Gruvebadet Atmospheric Lab
+S8	2501	314.163931006621	Gruvebadet Atmospheric Lab
+S8	2751	317.33794476189	Gruvebadet Atmospheric Lab
+S8	3001	320.033882089714	Gruvebadet Atmospheric Lab
+S8	3251	322.3569194837	Gruvebadet Atmospheric Lab
+S8	3501	324.383507552835	Gruvebadet Atmospheric Lab
+S8	3751	326.170460338204	Gruvebadet Atmospheric Lab
+S8	4001	327.760832653333	Gruvebadet Atmospheric Lab
+S8	4251	329.187826106003	Gruvebadet Atmospheric Lab
+S8	4501	330.477447955422	Gruvebadet Atmospheric Lab
+S8	4751	331.650359805165	Gruvebadet Atmospheric Lab
+S8	5001	332.723187634811	Gruvebadet Atmospheric Lab
+S8	5251	333.70946621631	Gruvebadet Atmospheric Lab
+S8	5501	334.620330729082	Gruvebadet Atmospheric Lab
+S8	5751	335.465030616977	Gruvebadet Atmospheric Lab
+S8	6001	336.251316519799	Gruvebadet Atmospheric Lab
+S8	6251	336.985735278925	Gruvebadet Atmospheric Lab
+S8	6501	337.673857482936	Gruvebadet Atmospheric Lab
+S8	6751	338.320454895864	Gruvebadet Atmospheric Lab
+S8	7001	338.929640216903	Gruvebadet Atmospheric Lab
+S8	7251	339.504978220608	Gruvebadet Atmospheric Lab
+S8	7501	340.049574928471	Gruvebadet Atmospheric Lab
+S8	7751	340.566149750785	Gruvebadet Atmospheric Lab
+S8	8001	341.057094308926	Gruvebadet Atmospheric Lab
+S8	8251	341.524520745745	Gruvebadet Atmospheric Lab
+S8	8501	341.970301673684	Gruvebadet Atmospheric Lab
+S8	8751	342.396103417565	Gruvebadet Atmospheric Lab
+S8	9001	342.803413841639	Gruvebadet Atmospheric Lab
+S8	9251	343.193565771337	Gruvebadet Atmospheric Lab
+S8	9501	343.567756808381	Gruvebadet Atmospheric Lab
+S8	9751	343.927066175474	Gruvebadet Atmospheric Lab
+S8	10001	344.272469099076	Gruvebadet Atmospheric Lab
+S8	10251	344.604849141897	Gruvebadet Atmospheric Lab
+S8	10501	344.925008818361	Gruvebadet Atmospheric Lab
+S8	10751	345.233678765459	Gruvebadet Atmospheric Lab
+S8	11001	345.531525693275	Gruvebadet Atmospheric Lab
+S8	11251	345.819159299379	Gruvebadet Atmospheric Lab
+S8	11501	346.097138301013	Gruvebadet Atmospheric Lab
+S8	11751	346.365975712848	Gruvebadet Atmospheric Lab
+S8	12001	346.626143477239	Gruvebadet Atmospheric Lab
+S8	12251	346.878076537602	Gruvebadet Atmospheric Lab
+S8	12501	347.122176430634	Gruvebadet Atmospheric Lab
+S8	12751	347.358814462286	Gruvebadet Atmospheric Lab
+S8	13001	347.588334521949	Gruvebadet Atmospheric Lab
+S8	13251	347.811055582123	Gruvebadet Atmospheric Lab
+S8	13501	348.027273923545	Gruvebadet Atmospheric Lab
+S8	13751	348.237265119932	Gruvebadet Atmospheric Lab
+S8	14001	348.441285812481	Gruvebadet Atmospheric Lab
+S8	14251	348.639575299348	Gruvebadet Atmospheric Lab
+S8	14501	348.832356962439	Gruvebadet Atmospheric Lab
+S8	14751	349.019839550652	Gruvebadet Atmospheric Lab
+S8	15001	349.202218336471	Gruvebadet Atmospheric Lab
+S8	15251	349.379676160291	Gruvebadet Atmospheric Lab
+S8	15501	349.55238437532	Gruvebadet Atmospheric Lab
+S8	15751	349.72050370441	Gruvebadet Atmospheric Lab
+S8	16001	349.884185018257	Gruvebadet Atmospheric Lab
+S8	16251	350.043570043883	Gruvebadet Atmospheric Lab
+S8	16501	350.198792010923	Gruvebadet Atmospheric Lab
+S8	16751	350.349976242285	Gruvebadet Atmospheric Lab
+S8	17001	350.497240695296	Gruvebadet Atmospheric Lab
+S8	17251	350.640696458325	Gruvebadet Atmospheric Lab
+S8	17501	350.780448207794	Gruvebadet Atmospheric Lab
+S8	17751	350.916594629319	Gruvebadet Atmospheric Lab
+S8	18001	351.049228806908	Gruvebadet Atmospheric Lab
+S8	18251	351.178438583256	Gruvebadet Atmospheric Lab
+S8	18501	351.304306893962	Gruvebadet Atmospheric Lab
+S8	18751	351.426912078309	Gruvebadet Atmospheric Lab
+S8	19001	351.546328168654	Gruvebadet Atmospheric Lab
+S8	19251	351.662625160509	Gruvebadet Atmospheric Lab
+S8	19501	351.775869265017	Gruvebadet Atmospheric Lab
+S8	19751	351.88612314527	Gruvebadet Atmospheric Lab
+S8	20001	351.993446137937	Gruvebadet Atmospheric Lab
+S8	20251	352.097894461257	Gruvebadet Atmospheric Lab
+S8	20501	352.199521410527	Gruvebadet Atmospheric Lab
+S8	20751	352.298377541937	Gruvebadet Atmospheric Lab
+S8	21001	352.394510845588	Gruvebadet Atmospheric Lab
+S8	21251	352.487966908377	Gruvebadet Atmospheric Lab
+S8	21501	352.578789067379	Gruvebadet Atmospheric Lab
+S8	21751	352.667018554272	Gruvebadet Atmospheric Lab
+S8	22001	352.752694631297	Gruvebadet Atmospheric Lab
+S8	22251	352.835854719187	Gruvebadet Atmospheric Lab
+S8	22501	352.916534517456	Gruvebadet Atmospheric Lab
+S8	22751	352.994768117416	Gruvebadet Atmospheric Lab
+S8	22768	353	Gruvebadet Atmospheric Lab
