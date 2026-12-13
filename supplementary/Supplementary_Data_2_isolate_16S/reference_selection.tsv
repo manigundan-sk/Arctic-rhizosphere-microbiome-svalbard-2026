@@ -1,0 +1,21 @@
+Accession	Organism	Selected_for	Identity_to_contig_pct	GTDB_taxonomy
+GCF_000023205.1	Micrococcus luteus NCTC 2665	S1-16	96.5	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Micrococcus;s__Micrococcus luteus
+GCF_014205115.1	Micrococcus endophyticus	S1-16	96.2	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Micrococcus;s__Micrococcus endophyticus
+GCF_014204815.1	Micrococcus flavus	S1-16	95.3	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Micrococcus;s__Micrococcus flavus
+GCF_900116905.1	Micrococcus terreus	S1-16	95.2	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Citricoccus;s__Citricoccus terreus
+GCF_001570885.1	Micrococcus lylae NBRC 15355	S1-16	95.1	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Micrococcus;s__Micrococcus lylae
+GCF_014205175.1	Micrococcus cohnii	S1-16	94.9	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Micrococcus;s__Micrococcus cohnii
+GCF_000348945.1	Paeniglutamicibacter gangotriensis Lz1y	S1-16	94.3	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Paeniglutamicibacter;s__Paeniglutamicibacter gangotriensis
+GCF_020097155.1	Micrococcus sp. KD337-16	S1-16	96.1	d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Micrococcus;s__Micrococcus sp020097155
+GCF_014836495.1	Cytobacillus stercorigallinarum	S8-16	95.1	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Cytobacillus;s__Cytobacillus stercorigallinarum
+GCF_005280205.1	Bacillus yapensis	S8-16	94.3	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Robertmurraya;s__Robertmurraya yapensis
+GCF_002835735.1	Cytobacillus horneckiae	S8-16	93.5	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Cytobacillus;s__Cytobacillus horneckiae
+GCF_001636345.1	Cytobacillus gottheilii	S8-16	92.9	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Cytobacillus;s__Cytobacillus gottheilii
+GCF_005116465.1	Robertmurraya kyonggiensis	S8-16	92.9	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Robertmurraya;s__Robertmurraya kyonggiensis
+GCF_001420595.1	Cytobacillus solani	S8-16	92.9	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Cytobacillus;s__Cytobacillus solani
+GCF_017874625.1	Cytobacillus eiseniae	S8-16	92.8	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Cytobacillus;s__Cytobacillus eiseniae
+GCF_008364765.1	Bacillus sp. CH30_1T	S8-16	94.4	d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae_B;g__Rossellomorea;s__Rossellomorea sp008364765
+GCF_006094695.1	Kocuria rosea	anchor		d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Kocuria;s__Kocuria rosea
+GCF_000238915.1	Arthrobacter globiformis NBRC 12137	anchor		d__Bacteria;p__Actinomycetota;c__Actinomycetia;o__Actinomycetales;f__Micrococcaceae;g__Arthrobacter;s__Arthrobacter globiformis
+GCF_008764245.1	Bacillus subtilis	anchor		d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__Bacillaceae_C;g__Lederbergia;s__Lederbergia ruris
+GCF_001591465.1	Cytobacillus firmus NBRC 15306	anchor		d__Bacteria;p__Bacillota;c__Bacilli;o__Bacillales;f__DSM-18226;g__Cytobacillus;s__Cytobacillus firmus

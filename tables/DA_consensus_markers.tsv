@@ -1,0 +1,49 @@
+Feature	Location	Method	n_methods	Kings Bay (Ny-Ålesund)	Gruvebadet Atmospheric Lab	Airport (Hamnerabben)	Coal Mining Area	Phylum	Family
+IS-44	Airport (Hamnerabben)	LEfSe, RF	2	0.321	0.376	0.92	0.077	Proteobacteria	Nitrosomonadaceae
+RB41	Airport (Hamnerabben)	LEfSe, RF	2	1.711	3.16	5.031	0.405	Acidobacteriota	Pyrinomonadaceae
+Solirubrobacter	Airport (Hamnerabben)	LEfSe, RF	2	3.729	5.572	6.598	1.066	Actinobacteriota	Solirubrobacteraceae
+Unclassified PLTA13	Airport (Hamnerabben)	LEfSe, RF	2	0.11	0.295	0.558	0	Proteobacteria	Un_classified
+Unclassified Rokubacteriales	Airport (Hamnerabben)	LEfSe, RF	2	0.097	0.786	1.521	0.613	Methylomirabilota	Un_classified
+Unclassified Subgroup 17	Airport (Hamnerabben)	LEfSe, RF	2	0.445	1.102	1.363	0	Acidobacteriota	Un_classified
+Defluviicoccus	Airport (Hamnerabben)	LEfSe	1	0	0.568	1.016	0	Proteobacteria	Defluviicoccaceae
+Unclassified 11-24	Airport (Hamnerabben)	LEfSe	1	0.115	0.444	0.537	0	Acidobacteriota	Un_classified
+Unclassified Methyloligellaceae	Airport (Hamnerabben)	LEfSe	1	0.119	0.441	0.625	0.103	Proteobacteria	Methyloligellaceae
+Unclassified NB1-j	Airport (Hamnerabben)	LEfSe	1	0	0.073	0.37	0	NB1-j	Un_classified
+Unclassified OM190	Airport (Hamnerabben)	LEfSe	1	0.103	0.375	0.393	0	Planctomycetota	Un_classified
+Unclassified Rhizobiales	Airport (Hamnerabben)	LEfSe	1	0.719	1.595	2.167	0.34	Proteobacteria	Un_classified
+Unclassified Roseiflexaceae	Airport (Hamnerabben)	LEfSe	1	0.462	1.118	1.177	0	Chloroflexi	Roseiflexaceae
+Unclassified Vicinamibacterales	Airport (Hamnerabben)	LEfSe	1	1.923	4.787	5.093	1.621	Acidobacteriota	Un_classified
+Unclassified JG36-TzT-191	Coal Mining Area	LEfSe, LinDA	2	0	0	0	0.485	Proteobacteria	Un_classified
+Acidothermus	Coal Mining Area	LinDA	1	0	0	0.01	1.475	Actinobacteriota	Acidothermaceae
+Unclassified Acidobacteriales	Coal Mining Area	LinDA	1	0.044	0	0	1.327	Acidobacteriota	Un_classified
+Pseudaminobacter	Gruvebadet Atmospheric Lab	ALDEx2, LEfSe, LinDA, RF	4	0.101	0.418	0.025	0	Proteobacteria	Rhizobiaceae
+Phytoactinopolyspora	Gruvebadet Atmospheric Lab	LEfSe, RF	2	0.035	1.594	1.174	0.309	Actinobacteriota	Propionibacteriaceae
+Pseudonocardia	Gruvebadet Atmospheric Lab	LEfSe, RF	2	0.206	2.05	1.038	1.393	Actinobacteriota	Pseudonocardiaceae
+Unclassified Actinobacteria	Gruvebadet Atmospheric Lab	LEfSe, RF	2	0.001	0.167	0.14	0	Actinobacteriota	Un_classified
+Unclassified Hyphomicrobiaceae	Gruvebadet Atmospheric Lab	LEfSe, RF	2	0.006	0.067	0.055	0	Proteobacteria	Hyphomicrobiaceae
+Unclassified KD4-96	Gruvebadet Atmospheric Lab	LEfSe, RF	2	3.543	6.56	6.231	1.856	Chloroflexi	Un_classified
+Unclassified Sutterellaceae	Gruvebadet Atmospheric Lab	LEfSe, RF	2	0.159	0.905	0.869	0.065	Proteobacteria	Sutterellaceae
+Actinoplanes	Gruvebadet Atmospheric Lab	LEfSe	1	0.216	0.385	0.339	0	Actinobacteriota	Micromonosporaceae
+Luedemannella	Gruvebadet Atmospheric Lab	LEfSe	1	0	0.762	0.293	0	Actinobacteriota	Micromonosporaceae
+Nordella	Gruvebadet Atmospheric Lab	LEfSe	1	0	0.22	0.115	0.024	Proteobacteria	Rhizobiales Incertae Sedis
+Rhodomicrobium	Gruvebadet Atmospheric Lab	LEfSe	1	0.154	1.287	1.003	0.534	Proteobacteria	Rhodomicrobiaceae
+Unclassified 67-14	Gruvebadet Atmospheric Lab	LEfSe	1	1.066	6.808	6.38	2.13	Actinobacteriota	67-14
+Unclassified Ardenticatenales	Gruvebadet Atmospheric Lab	LEfSe	1	0.041	0.341	0.265	0	Chloroflexi	Un_classified
+Unclassified Blastocatellaceae	Gruvebadet Atmospheric Lab	LEfSe	1	0.042	0.288	0.076	0	Acidobacteriota	Blastocatellaceae
+Unclassified Thermoleophilia	Gruvebadet Atmospheric Lab	LEfSe	1	0	0.038	0.025	0	Actinobacteriota	Un_classified
+Acetobacterium	Kings Bay (Ny-Ålesund)	ALDEx2, LEfSe, LinDA, RF	4	0.461	0.01	0	0	Firmicutes	Eubacteriaceae
+Devosia	Kings Bay (Ny-Ålesund)	ALDEx2, LEfSe, LinDA, RF	4	0.92	0.138	0	0	Proteobacteria	Devosiaceae
+Clostridium sensu stricto 13	Kings Bay (Ny-Ålesund)	ALDEx2, LEfSe, RF	3	3.782	0.838	0.477	0.335	Firmicutes	Clostridiaceae
+Pir4 lineage	Kings Bay (Ny-Ålesund)	ALDEx2, LEfSe, RF	3	1.173	0.342	0.79	0	Planctomycetota	Pirellulaceae
+Hyphomicrobium	Kings Bay (Ny-Ålesund)	LEfSe, RF	2	1.098	0.529	0.898	0.129	Proteobacteria	Hyphomicrobiaceae
+Nakamurella	Kings Bay (Ny-Ålesund)	LEfSe, RF	2	3.075	0.742	1.688	0.615	Actinobacteriota	Nakamurellaceae
+Terrimonas	Kings Bay (Ny-Ålesund)	LEfSe, LinDA	2	0.4	0	0	0	Bacteroidota	Chitinophagaceae
+Unclassified Rhizobiales Incertae Sedis	Kings Bay (Ny-Ålesund)	LEfSe, RF	2	3.881	2.183	3.066	0.782	Proteobacteria	Rhizobiales Incertae Sedis
+Amaricoccus	Kings Bay (Ny-Ålesund)	LEfSe	1	0.31	0.073	0.024	0	Proteobacteria	Rhodobacteraceae
+Iamia	Kings Bay (Ny-Ålesund)	LEfSe	1	1.13	0.798	1.152	0.266	Actinobacteriota	Iamiaceae
+Kineosporia	Kings Bay (Ny-Ålesund)	LEfSe	1	0.262	0.158	0	0	Actinobacteriota	Kineosporiaceae
+Massilia	Kings Bay (Ny-Ålesund)	LEfSe	1	0.851	0.165	0.325	0.091	Proteobacteria	Oxalobacteraceae
+SWB02	Kings Bay (Ny-Ålesund)	LEfSe	1	0.112	0.006	0	0	Proteobacteria	Hyphomonadaceae
+Unclassified A4b	Kings Bay (Ny-Ålesund)	LEfSe	1	1.131	0.247	0.754	0.153	Chloroflexi	A4b
+Unclassified Intrasporangiaceae	Kings Bay (Ny-Ålesund)	LEfSe	1	1.187	0	0	0.061	Actinobacteriota	Intrasporangiaceae
+Unclassified RBG-13-54-9	Kings Bay (Ny-Ålesund)	LEfSe	1	0.11	0.012	0	0	Chloroflexi	Un_classified

@@ -1,0 +1,25 @@
+Metric	Group1	Group2	p_adj_BH
+Observed ASVs	Gruvebadet Atmospheric Lab	Kings Bay (Ny-Ålesund)	0.228571428571429
+Observed ASVs	Airport (Hamnerabben)	Kings Bay (Ny-Ålesund)	0.609523809523809
+Observed ASVs	Coal Mining Area	Kings Bay (Ny-Ålesund)	0.285714285714286
+Observed ASVs	Airport (Hamnerabben)	Gruvebadet Atmospheric Lab	0.422857142857143
+Observed ASVs	Coal Mining Area	Gruvebadet Atmospheric Lab	0.155844155844156
+Observed ASVs	Coal Mining Area	Airport (Hamnerabben)	0.155844155844156
+Shannon index	Gruvebadet Atmospheric Lab	Kings Bay (Ny-Ålesund)	0.228571428571429
+Shannon index	Airport (Hamnerabben)	Kings Bay (Ny-Ålesund)	0.476190476190476
+Shannon index	Coal Mining Area	Kings Bay (Ny-Ålesund)	0.285714285714286
+Shannon index	Airport (Hamnerabben)	Gruvebadet Atmospheric Lab	0.308571428571429
+Shannon index	Coal Mining Area	Gruvebadet Atmospheric Lab	0.0952380952380952
+Shannon index	Coal Mining Area	Airport (Hamnerabben)	0.228571428571429
+Gini-Simpson index	Gruvebadet Atmospheric Lab	Kings Bay (Ny-Ålesund)	0.228571428571429
+Gini-Simpson index	Airport (Hamnerabben)	Kings Bay (Ny-Ålesund)	0.476190476190476
+Gini-Simpson index	Coal Mining Area	Kings Bay (Ny-Ålesund)	0.285714285714286
+Gini-Simpson index	Airport (Hamnerabben)	Gruvebadet Atmospheric Lab	0.422857142857143
+Gini-Simpson index	Coal Mining Area	Gruvebadet Atmospheric Lab	0.0952380952380952
+Gini-Simpson index	Coal Mining Area	Airport (Hamnerabben)	0.228571428571429
+Pielou's evenness	Gruvebadet Atmospheric Lab	Kings Bay (Ny-Ålesund)	0.342857142857143
+Pielou's evenness	Airport (Hamnerabben)	Kings Bay (Ny-Ålesund)	0.914285714285714
+Pielou's evenness	Coal Mining Area	Kings Bay (Ny-Ålesund)	0.514285714285714
+Pielou's evenness	Airport (Hamnerabben)	Gruvebadet Atmospheric Lab	0.342857142857143
+Pielou's evenness	Coal Mining Area	Gruvebadet Atmospheric Lab	0.0952380952380952
+Pielou's evenness	Coal Mining Area	Airport (Hamnerabben)	0.514285714285714
